@@ -1,0 +1,1040 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="70de84ef-da2a-4993-b99a-d7bffe6b1e5c" name="更改" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/LLMPlatform.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/git_toolbox_blame.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.gitattributes" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.github/ISSUE_TEMPLATE/bug_report.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.github/ISSUE_TEMPLATE/config.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.github/ISSUE_TEMPLATE/feature_request.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.github/ISSUE_TEMPLATE/general_issue.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.github/dependabot.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.github/pull_request_template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.github/workflows/gh-pages.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.github/workflows/issues-autoresolve.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.github/workflows/python-ci.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.github/workflows/python-integration-tests.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.github/workflows/python-notebook-tests.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.github/workflows/python-publish.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.github/workflows/python-smoke-tests.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.github/workflows/semver.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.github/workflows/spellcheck.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.semversioner/0.1.0.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.semversioner/0.2.0.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.semversioner/0.2.1.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.semversioner/0.2.2.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.semversioner/0.3.0.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.semversioner/0.3.1.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.semversioner/0.3.2.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.semversioner/0.3.3.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.semversioner/0.3.4.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.semversioner/0.3.5.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.semversioner/0.3.6.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.semversioner/0.4.0.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.semversioner/0.4.1.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.semversioner/0.5.0.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.semversioner/0.9.0.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.semversioner/1.0.0.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.semversioner/1.0.1.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.semversioner/1.1.0.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.semversioner/1.1.1.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.semversioner/1.1.2.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.semversioner/1.2.0.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.semversioner/2.0.0.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.semversioner/2.1.0.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.semversioner/2.2.0.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.semversioner/2.2.1.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.semversioner/2.3.0.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.semversioner/2.4.0.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.semversioner/2.5.0.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.semversioner/2.6.0.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.semversioner/2.7.0.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.vscode/extensions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.vscode/launch.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.vscode/settings.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/.vsts-ci.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/CHANGELOG.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/CODEOWNERS" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/CODE_OF_CONDUCT.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/CONTRIBUTING.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/DEVELOPING.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/LICENSE" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/RAI_TRANSPARENCY.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/SECURITY.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/SUPPORT.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/breaking-changes.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/cspell.config.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/dictionary.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/blog_posts.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/cli.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/config/env_vars.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/config/init.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/config/models.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/config/overview.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/config/yaml.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/data/operation_dulce/ABOUT.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/data/operation_dulce/Operation Dulce v2 1 1.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/data/operation_dulce/dataset.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/developing.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/api_overview.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/custom_vector_store.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/drift_search.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/global_search.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/global_search_with_dynamic_community_selection.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/index_migration_to_v1.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/index_migration_to_v2.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/input_documents.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/ABOUT.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/Operation Dulce v2 1 1.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/communities.parquet" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/community_reports.parquet" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/covariates.parquet" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/documents.parquet" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/entities.parquet" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/lancedb/default-community-full_content.lance/_transactions/0-2fed1d8b-daac-41b0-a93a-e115cda75be3.txn" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/lancedb/default-community-full_content.lance/_transactions/1-61dbb7c2-aec3-4796-b223-941fc7cc93cc.txn" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/lancedb/default-community-full_content.lance/_transactions/2-60012692-a153-48f9-8f4e-c479b44cbf3f.txn" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/lancedb/default-community-full_content.lance/_transactions/3-0d2dc9a1-094f-4220-83c7-6ad6f26fac2b.txn" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/lancedb/default-community-full_content.lance/_versions/1.manifest" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/lancedb/default-community-full_content.lance/_versions/2.manifest" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/lancedb/default-community-full_content.lance/_versions/3.manifest" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/lancedb/default-community-full_content.lance/_versions/4.manifest" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/lancedb/default-community-full_content.lance/data/1e7b2d94-ed06-4aa0-b22e-86a71d416bc6.lance" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/lancedb/default-community-full_content.lance/data/1ed9f301-ce30-46a8-8c0b-9c2a60a3cf43.lance" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/lancedb/default-entity-description.lance/_transactions/0-92c031e5-7558-451e-9d0f-f5514db9616d.txn" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/lancedb/default-entity-description.lance/_transactions/1-7b3cb8d8-3512-4584-a003-91838fed8911.txn" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/lancedb/default-entity-description.lance/_transactions/2-7de627d2-4c57-49e9-bf73-c17a9582ead4.txn" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/lancedb/default-entity-description.lance/_transactions/3-9ad29d69-9a69-43a8-8b26-252ea267958d.txn" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/lancedb/default-entity-description.lance/_versions/1.manifest" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/lancedb/default-entity-description.lance/_versions/2.manifest" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/lancedb/default-entity-description.lance/_versions/3.manifest" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/lancedb/default-entity-description.lance/_versions/4.manifest" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/lancedb/default-entity-description.lance/data/a34575c4-5260-457f-bebe-3f40bc0e2ee3.lance" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/lancedb/default-entity-description.lance/data/eabd7580-86f5-4022-8aa7-fe0aff816d98.lance" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/lancedb/default-text_unit-text.lance/_transactions/0-fd0434ac-e5cd-4ddd-9dd5-e5048d4edb59.txn" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/lancedb/default-text_unit-text.lance/_transactions/1-14bb4b1d-cc00-420b-9b14-3626f0bd8c0b.txn" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/lancedb/default-text_unit-text.lance/_transactions/2-8e74264c-f72d-44f5-a6f4-b3b61ae6a43b.txn" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/lancedb/default-text_unit-text.lance/_transactions/3-7516fb71-9db3-4666-bdef-ea04c1eb9697.txn" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/lancedb/default-text_unit-text.lance/_versions/1.manifest" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/lancedb/default-text_unit-text.lance/_versions/2.manifest" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/lancedb/default-text_unit-text.lance/_versions/3.manifest" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/lancedb/default-text_unit-text.lance/_versions/4.manifest" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/lancedb/default-text_unit-text.lance/data/2794bf5b-de3d-4202-ab16-e76bc27c8e6a.lance" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/lancedb/default-text_unit-text.lance/data/2f74c8e8-3f35-4209-889c-a13cf0780eb3.lance" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/relationships.parquet" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/inputs/operation dulce/text_units.parquet" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/local_search.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/examples_notebooks/multi_index_search.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/get_started.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/img/GraphRag-Figure1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/img/auto-tune-diagram.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/img/drift-search-diagram.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/img/pipeline-running.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/img/viz_guide/gephi-appearance-pane.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/img/viz_guide/gephi-initial-graph-example.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/img/viz_guide/gephi-layout-forceatlas2-pane.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/img/viz_guide/gephi-layout-pane.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/img/viz_guide/gephi-network-overview-settings.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/index.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/index/architecture.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/index/byog.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/index/default_dataflow.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/index/inputs.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/index/methods.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/index/outputs.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/index/overview.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/prompt_tuning/auto_prompt_tuning.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/prompt_tuning/manual_prompt_tuning.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/prompt_tuning/overview.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/query/drift_search.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/query/global_search.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/query/local_search.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/query/multi_index_search.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/query/notebooks/overview.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/query/overview.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/query/question_generation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/scripts/create_cookie_banner.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/stylesheets/extra.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/docs/visualization_guide.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/examples_notebooks/community_contrib/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/examples_notebooks/community_contrib/neo4j/graphrag_import_neo4j_cypher.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/examples_notebooks/community_contrib/yfiles-jupyter-graphs/graph-visualization.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/_latest.manifest" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/_transactions/0-498c6e24-dd0a-42b9-8f7e-5e3d2ab258b0.txn" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/_transactions/1-bf5aa024-a229-461f-8d78-699841a302fe.txn" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/_versions/1.manifest" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/_versions/2.manifest" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/examples_notebooks/inputs/operation dulce/lancedb/entity_description_embeddings.lance/data/fe64774f-5412-4c9c-8dea-f6ed55c81119.lance" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/__main__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/api/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/api/index.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/api/prompt_tune.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/api/query.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/cache/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/cache/factory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/cache/json_pipeline_cache.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/cache/memory_pipeline_cache.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/cache/noop_pipeline_cache.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/cache/pipeline_cache.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/callbacks/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/callbacks/console_workflow_callbacks.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/callbacks/llm_callbacks.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/callbacks/noop_query_callbacks.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/callbacks/noop_workflow_callbacks.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/callbacks/query_callbacks.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/callbacks/workflow_callbacks.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/callbacks/workflow_callbacks_manager.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/cli/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/cli/index.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/cli/initialize.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/cli/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/cli/prompt_tune.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/cli/query.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/create_graphrag_config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/defaults.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/embeddings.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/enums.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/environment_reader.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/errors.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/get_embedding_settings.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/init_content.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/load_config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/models/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/models/basic_search_config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/models/cache_config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/models/chunking_config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/models/cluster_graph_config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/models/community_reports_config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/models/drift_search_config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/models/embed_graph_config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/models/extract_claims_config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/models/extract_graph_config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/models/extract_graph_nlp_config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/models/global_search_config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/models/graph_rag_config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/models/input_config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/models/language_model_config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/models/local_search_config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/models/prune_graph_config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/models/reporting_config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/models/snapshots_config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/models/storage_config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/models/summarize_descriptions_config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/models/text_embedding_config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/models/umap_config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/models/vector_store_config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/models/vector_store_schema_config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/config/read_dotenv.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/data_model/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/data_model/community.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/data_model/community_report.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/data_model/covariate.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/data_model/document.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/data_model/entity.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/data_model/identified.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/data_model/named.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/data_model/relationship.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/data_model/schemas.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/data_model/text_unit.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/data_model/types.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/factory/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/factory/factory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/input/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/input/csv.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/input/factory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/input/json.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/input/text.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/input/util.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/build_noun_graph/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/build_noun_graph/build_noun_graph.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/build_noun_graph/np_extractors/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/build_noun_graph/np_extractors/base.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/build_noun_graph/np_extractors/cfg_extractor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/build_noun_graph/np_extractors/factory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/build_noun_graph/np_extractors/np_validator.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/build_noun_graph/np_extractors/regex_extractor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/build_noun_graph/np_extractors/resource_loader.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/build_noun_graph/np_extractors/stop_words.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/build_noun_graph/np_extractors/syntactic_parsing_extractor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/chunk_text/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/chunk_text/bootstrap.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/chunk_text/chunk_text.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/chunk_text/strategies.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/chunk_text/typing.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/cluster_graph.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/compute_degree.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/compute_edge_combined_degree.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/create_graph.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/embed_graph/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/embed_graph/embed_graph.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/embed_graph/embed_node2vec.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/embed_graph/typing.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/embed_text/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/embed_text/embed_text.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/embed_text/strategies/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/embed_text/strategies/mock.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/embed_text/strategies/openai.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/embed_text/strategies/typing.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/extract_covariates/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/extract_covariates/claim_extractor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/extract_covariates/extract_covariates.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/extract_covariates/typing.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/extract_graph/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/extract_graph/extract_graph.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/extract_graph/graph_extractor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/extract_graph/graph_intelligence_strategy.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/extract_graph/typing.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/finalize_community_reports.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/finalize_entities.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/finalize_relationships.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/graph_to_dataframes.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/layout_graph/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/layout_graph/layout_graph.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/layout_graph/typing.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/layout_graph/umap.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/layout_graph/zero.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/prune_graph.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/snapshot_graphml.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/summarize_communities/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/summarize_communities/build_mixed_context.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/summarize_communities/community_reports_extractor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/summarize_communities/explode_communities.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/summarize_communities/graph_context/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/summarize_communities/graph_context/context_builder.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/summarize_communities/graph_context/sort_context.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/summarize_communities/strategies.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/summarize_communities/summarize_communities.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/summarize_communities/text_unit_context/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/summarize_communities/text_unit_context/context_builder.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/summarize_communities/text_unit_context/prep_text_units.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/summarize_communities/text_unit_context/sort_context.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/summarize_communities/typing.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/summarize_communities/utils.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/summarize_descriptions/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/summarize_descriptions/description_summary_extractor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/summarize_descriptions/graph_intelligence_strategy.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/summarize_descriptions/summarize_descriptions.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/operations/summarize_descriptions/typing.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/run/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/run/run_pipeline.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/run/utils.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/text_splitting/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/text_splitting/check_token_limit.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/text_splitting/text_splitting.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/typing/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/typing/context.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/typing/error_handler.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/typing/pipeline.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/typing/pipeline_run_result.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/typing/state.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/typing/stats.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/typing/workflow.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/update/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/update/communities.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/update/entities.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/update/incremental_index.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/update/relationships.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/utils/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/utils/dataframes.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/utils/derive_from_rows.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/utils/dicts.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/utils/graphs.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/utils/hashing.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/utils/is_null.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/utils/stable_lcc.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/utils/string.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/utils/uuid.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/validate_config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/workflows/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/workflows/create_base_text_units.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/workflows/create_communities.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/workflows/create_community_reports.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/workflows/create_community_reports_text.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/workflows/create_final_documents.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/workflows/create_final_text_units.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/workflows/extract_covariates.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/workflows/extract_graph.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/workflows/extract_graph_nlp.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/workflows/factory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/workflows/finalize_graph.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/workflows/generate_text_embeddings.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/workflows/knolewdge_graph_embedding.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/workflows/load_input_documents.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/workflows/load_update_documents.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/workflows/prune_graph.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/workflows/update_clean_state.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/workflows/update_communities.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/workflows/update_community_reports.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/workflows/update_covariates.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/workflows/update_entities_relationships.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/workflows/update_final_documents.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/workflows/update_text_embeddings.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/index/workflows/update_text_units.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/cache/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/cache/base.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/events/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/events/base.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/factory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/manager.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/protocol/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/protocol/base.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/providers/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/providers/fnllm/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/providers/fnllm/cache.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/providers/fnllm/events.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/providers/fnllm/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/providers/fnllm/utils.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/providers/litellm/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/providers/litellm/chat_model.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/providers/litellm/embedding_model.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/providers/litellm/get_cache_key.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/providers/litellm/request_wrappers/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/providers/litellm/request_wrappers/with_cache.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/providers/litellm/request_wrappers/with_logging.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/providers/litellm/request_wrappers/with_rate_limiter.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/providers/litellm/request_wrappers/with_retries.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/providers/litellm/services/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/providers/litellm/services/rate_limiter/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/providers/litellm/services/rate_limiter/rate_limiter.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/providers/litellm/services/rate_limiter/rate_limiter_factory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/providers/litellm/services/rate_limiter/static_rate_limiter.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/providers/litellm/services/retry/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/providers/litellm/services/retry/exponential_retry.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/providers/litellm/services/retry/incremental_wait_retry.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/providers/litellm/services/retry/native_wait_retry.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/providers/litellm/services/retry/random_wait_retry.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/providers/litellm/services/retry/retry.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/providers/litellm/services/retry/retry_factory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/providers/litellm/types.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/response/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/response/base.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/language_model/response/base.pyi" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/logger/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/logger/blob_workflow_logger.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/logger/factory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/logger/progress.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/logger/standard_logging.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompt_tune/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompt_tune/defaults.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompt_tune/generator/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompt_tune/generator/community_report_rating.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompt_tune/generator/community_report_summarization.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompt_tune/generator/community_reporter_role.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompt_tune/generator/domain.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompt_tune/generator/entity_relationship.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompt_tune/generator/entity_summarization_prompt.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompt_tune/generator/entity_types.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompt_tune/generator/extract_graph_prompt.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompt_tune/generator/language.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompt_tune/generator/persona.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompt_tune/loader/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompt_tune/loader/input.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompt_tune/prompt/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompt_tune/prompt/community_report_rating.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompt_tune/prompt/community_reporter_role.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompt_tune/prompt/domain.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompt_tune/prompt/entity_relationship.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompt_tune/prompt/entity_types.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompt_tune/prompt/language.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompt_tune/prompt/persona.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompt_tune/template/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompt_tune/template/community_report_summarization.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompt_tune/template/entity_summarization.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompt_tune/template/extract_graph.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompt_tune/types.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompts/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompts/index/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompts/index/community_report.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompts/index/community_report_text_units.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompts/index/extract_claims.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompts/index/extract_graph.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompts/index/summarize_descriptions.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompts/query/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompts/query/basic_search_system_prompt.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompts/query/drift_search_system_prompt.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompts/query/global_search_knowledge_system_prompt.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompts/query/global_search_map_system_prompt.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompts/query/global_search_reduce_system_prompt.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompts/query/local_search_system_prompt.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/prompts/query/question_gen_system_prompt.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/py.typed" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/context_builder/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/context_builder/builders.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/context_builder/community_context.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/context_builder/conversation_history.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/context_builder/dynamic_community_selection.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/context_builder/entity_extraction.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/context_builder/local_context.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/context_builder/rate_prompt.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/context_builder/rate_relevancy.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/context_builder/source_context.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/factory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/indexer_adapters.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/input/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/input/loaders/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/input/loaders/dfs.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/input/loaders/utils.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/input/retrieval/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/input/retrieval/community_reports.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/input/retrieval/covariates.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/input/retrieval/entities.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/input/retrieval/relationships.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/input/retrieval/text_units.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/llm/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/llm/text_utils.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/question_gen/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/question_gen/base.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/question_gen/local_gen.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/structured_search/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/structured_search/base.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/structured_search/basic_search/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/structured_search/basic_search/basic_context.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/structured_search/basic_search/search.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/structured_search/drift_search/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/structured_search/drift_search/action.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/structured_search/drift_search/drift_context.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/structured_search/drift_search/primer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/structured_search/drift_search/search.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/structured_search/drift_search/state.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/structured_search/global_search/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/structured_search/global_search/community_context.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/structured_search/global_search/search.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/structured_search/local_search/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/structured_search/local_search/mixed_context.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/query/structured_search/local_search/search.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/storage/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/storage/blob_pipeline_storage.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/storage/cosmosdb_pipeline_storage.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/storage/factory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/storage/file_pipeline_storage.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/storage/memory_pipeline_storage.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/storage/pipeline_storage.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/tokenizer/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/tokenizer/get_tokenizer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/tokenizer/litellm_tokenizer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/tokenizer/tiktoken_tokenizer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/tokenizer/tokenizer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/utils/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/utils/api.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/utils/cli.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/utils/storage.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/vector_stores/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/vector_stores/azure_ai_search.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/vector_stores/base.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/vector_stores/cosmosdb.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/vector_stores/factory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/graphrag/vector_stores/lancedb.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/mkdocs.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/pyproject.toml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/python" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/scripts/semver-check.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/scripts/spellcheck.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/scripts/start-azurite.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/conftest.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/fixtures/azure/config.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/fixtures/azure/input/ABOUT.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/fixtures/azure/input/dulce.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/fixtures/azure/settings.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/fixtures/min-csv/config.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/fixtures/min-csv/input/ABOUT.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/fixtures/min-csv/input/dulce.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/fixtures/min-csv/settings.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/fixtures/text/config.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/fixtures/text/input/ABOUT.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/fixtures/text/input/dulce.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/fixtures/text/prompts/community_report.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/fixtures/text/settings.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/integration/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/integration/cache/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/integration/cache/test_factory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/integration/language_model/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/integration/language_model/test_factory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/integration/logging/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/integration/logging/test_factory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/integration/logging/test_standard_logging.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/integration/storage/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/integration/storage/test_blob_pipeline_storage.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/integration/storage/test_cosmosdb_storage.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/integration/storage/test_factory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/integration/storage/test_file_pipeline_storage.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/integration/vector_stores/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/integration/vector_stores/test_azure_ai_search.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/integration/vector_stores/test_cosmosdb.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/integration/vector_stores/test_factory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/integration/vector_stores/test_lancedb.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/mock_provider.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/notebook/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/notebook/test_notebooks.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/smoke/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/smoke/test_fixtures.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/config/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/config/fixtures/minimal_config/settings.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/config/fixtures/minimal_config_missing_env_var/settings.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/config/fixtures/timestamp_dirs/20240812-120000/empty.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/config/prompt-a.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/config/prompt-b.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/config/prompt-c.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/config/prompt-d.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/config/test_config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/config/utils.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/cache/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/cache/test_file_pipeline_cache.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/graph/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/graph/extractors/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/graph/extractors/community_reports/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/graph/extractors/community_reports/test_sort_context.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/graph/utils/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/graph/utils/test_stable_lcc.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/input/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/input/data/multiple-csvs/input1.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/input/data/multiple-csvs/input2.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/input/data/multiple-csvs/input3.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/input/data/multiple-jsons/input1.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/input/data/multiple-jsons/input2.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/input/data/multiple-txts/input1.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/input/data/multiple-txts/input2.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/input/data/one-csv/input.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/input/data/one-json-multiple-objects/input.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/input/data/one-json-one-object/input.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/input/data/one-txt/input.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/input/test_csv_loader.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/input/test_json_loader.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/input/test_txt_loader.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/operations/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/operations/chunk_text/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/operations/chunk_text/test_chunk_text.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/operations/chunk_text/test_strategies.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/test_init_content.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/text_splitting/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/text_splitting/test_text_splitting.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/verbs/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/verbs/entities/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/verbs/entities/extraction/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/verbs/entities/extraction/strategies/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/verbs/entities/extraction/strategies/graph_intelligence/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/verbs/entities/extraction/strategies/graph_intelligence/test_gi_entity_extraction.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/verbs/helpers/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/indexing/verbs/helpers/mock_llm.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/litellm_services/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/litellm_services/test_rate_limiter.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/litellm_services/test_retries.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/litellm_services/utils.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/query/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/query/context_builder/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/query/context_builder/test_entity_extraction.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/query/data/defaults/output/20240812-120000/empty.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/query/data/defaults/output/20240812-121000/empty.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/query/data/empty/something-else/empty.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/query/data/hidden/output/.another/empty.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/query/data/hidden/output/.hidden" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/query/data/hidden/output/20240812-120000/empty.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/query/data/hidden/output/20240812-121000/empty.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/query/data/non-numeric/output/20240812-120000/empty.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/query/data/non-numeric/output/20240812-121000/empty.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/query/data/non-numeric/output/something-else/empty.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/query/input/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/query/input/retrieval/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/query/input/retrieval/test_entities.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/utils/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/utils/test_embeddings.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/unit/utils/test_encoding.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/verbs/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/verbs/data/communities.parquet" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/verbs/data/community_reports.parquet" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/verbs/data/covariates.parquet" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/verbs/data/documents.parquet" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/verbs/data/entities.parquet" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/verbs/data/relationships.parquet" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/verbs/data/text_units.parquet" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/verbs/data/text_units_metadata.parquet" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/verbs/data/text_units_metadata_included_chunk.parquet" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/verbs/test_create_base_text_units.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/verbs/test_create_communities.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/verbs/test_create_community_reports.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/verbs/test_create_final_documents.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/verbs/test_create_final_text_units.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/verbs/test_extract_covariates.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/verbs/test_extract_graph.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/verbs/test_extract_graph_nlp.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/verbs/test_finalize_graph.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/verbs/test_generate_text_embeddings.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/verbs/test_pipeline_state.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/verbs/test_prune_graph.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/tests/verbs/util.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/unified-search-app/.vsts-ci.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/unified-search-app/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/unified-search-app/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/unified-search-app/app/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/unified-search-app/app/app_logic.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/unified-search-app/app/data_config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/unified-search-app/app/home_page.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/unified-search-app/app/knowledge_loader/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/unified-search-app/app/knowledge_loader/data_prep.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/unified-search-app/app/knowledge_loader/data_sources/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/unified-search-app/app/knowledge_loader/data_sources/blob_source.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/unified-search-app/app/knowledge_loader/data_sources/default.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/unified-search-app/app/knowledge_loader/data_sources/loader.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/unified-search-app/app/knowledge_loader/data_sources/local_source.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/unified-search-app/app/knowledge_loader/data_sources/typing.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/unified-search-app/app/knowledge_loader/model.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/unified-search-app/app/rag/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/unified-search-app/app/rag/typing.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/unified-search-app/app/state/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/unified-search-app/app/state/query_variable.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/unified-search-app/app/state/session_variable.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/unified-search-app/app/state/session_variables.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/unified-search-app/app/ui/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/unified-search-app/app/ui/full_graph.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/unified-search-app/app/ui/questions_list.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/unified-search-app/app/ui/report_details.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/unified-search-app/app/ui/report_list.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/unified-search-app/app/ui/search.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/unified-search-app/app/ui/sidebar.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/unified-search-app/images/image-1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/unified-search-app/images/image-2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/unified-search-app/images/image-3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/unified-search-app/images/image-4.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/unified-search-app/pyproject.toml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/unified-search-app/uv.lock" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/graphrag/uv.lock" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my_component/chunk.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my_component/extract_fact.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my_component/finalize_graph.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my_component/norm_relationships.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my_component/sum_relationships.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my_component/visualize_knowledge_graph.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/note.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/prompts/extract_fact_prompt.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/prompts/extract_graph_prompt.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/static/css/tailwind.min.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/static/js/axios.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/static/js/vue.global.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/catalog.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/chat.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/database.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_201不锈钢带断裂失效分析_朱延闯_20260312_1849.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_UPS供配电系统的可靠性及可测试性_黄敏_20260312_1851.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_Vibration, shock and impact analyses of a_20260312_1851.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_一种基于TMAS的射频系统测试性仿真应用技术_欧爱军_20260312_1851.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_一种考虑多因素影响的非线性测试性分配方法_张宁_20260312_1851.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_一起换流站GIS断路器设备内部放电故障分析_赵希洋_20260312_1849.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_不等宽车道环境下车辆并行轨迹安全性分析_韩宝睿_20260312_1851.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_中小型高速无人机安全性评估_滕建鑫_20260312_1851.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_动车组牵引传动系统动态可靠性分析_吴赛_20260312_1849.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_印制板组件的三防涂覆及其去除工艺_张立明_20260312_1851.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_印制电路板防潮防霉防盐雾涂料三防性能筛选和研究_朱振荣_20260312_1851.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_双流自适应时空特征融合网络的机械设备剩余寿命预测方法_朱江艳_20260312_1849.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_可靠性模型中故障检测率研究述评_张策_20260312_1852.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_城市轨道车辆用直流断路器振动冲击仿真及优化_朱圣瑞_20260312_1852.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_基于BIT和测试性建模的测试性设计方法_叶爽怡_20260312_1852.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_基于CMOS_忆阻器的混合电路研究及可测试性设计_罗文瑶_20260312_1852.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_基于GaN器件的本质安全型有源箝位反激变换器研究_李书昊_20260312_1852.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_基于IWPA-AK-SS的钢筋混凝土拱桥抗震动力可靠度分析_张基进_20260312_1849.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_基于Informer-BiGRU概率剩余寿命预测与强化学习的预测性维护方法_谢锋云_20260312_1849.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_基于TEAMS的直升机发动机减速箱可测试性分析_金小强_20260312_1852.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_基于二项分布的航空装备测试性试验技术优化设计_郑少军_20260312_1852.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_基于函数型数据分析算法的本质安全电路电弧放电模型研究_朱冉_20260312_1852.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_基于多领域统一建模的卫星测试性设计与优化_刘一帆 (1)_20260312_1853.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_基于振动测试的钻井泵故障诊断测试点优选_于雷_20260312_1853.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_基于改进YOLOv3算法的电力基建施工区域危险源自动识别_肖哲_20260312_1853.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_基于故障-测试相关模型的运载火箭测试点优化设计方法_周虎_20260312_1853.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_基于故障树与贝叶斯网络的汽车线束开发风险管理_张婉婷_20260312_1849.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_基于故障树分析的煤矿液压支架全寿命周期预防性维修策略研究_李令军_20260312_1849.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_基于故障注入的可靠性测试性综合验证技术_马玉林_20260312_1853.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_基于数据融合的火箭橇振动冲击现场校准技术_黄相华_20260312_1853.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_基于时间序列和I-V输出特性比较的光伏组串故障特性分析_陆挺_20260312_1849.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_基于条件高斯PAC-Bayes的机载CNN分类器安全性评估_马赞 (1)_20260312_1853.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_大坝安全评价中的风险分析模型优化_徐德兰_20260312_1853.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_巡检无人机在变电站运维中的安全风险分析及预控措施_段意强_20260312_1853.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_故障树–贝叶斯网络耦合的车辙风险监测与养护决策_董侨_20260312_1849.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_故障检测率综合评估方法研究_吴超_20260312_1854.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_施工阶段压型钢板-混凝土组合楼板可靠度分析_朱韫晟_20260312_1849.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_无人机振动冲击下的结构数据研究_闫伟_20260312_1854.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_无人机锂离子电池高低温极端环境适应性研究_李念思_20260312_1854.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_机载控制设备热设计与环境适应性实验研究_叶敏_20260312_1854.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_某型导弹发射装置故障检测率的Bayes估计_周昊_20260312_1854.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_某核电站上充泵齿轮箱供油压力故障分析及处理_毛亚军_20260312_1849.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_某电厂发电机导电螺杆断裂失效分析_叶煜_20260312_1849.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_某重型柴油机机油泵失效分析及优化_曹冰_20260312_1849.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_民用飞机机载系统环境试验要求探究_肖君_20260312_1854.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_民航安全“危险源”判定的六维标准与五大误区探析_童尧青_20260312_1854.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_气体检测报警器检定校准中的安全性控制与标准化实践_鲜小波_20260312_1854.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_氢能客机低温液氢储罐装机环境适应性研究进展_张永杰_20260312_1854.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_水利工程建筑施工危险源辨识技术分析_张敬谦_20260312_1854.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_测控装备机内测试设备计量校准技术研究_张亮_20260312_1854.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_深度调峰下热网循泵驱动汽源的安全性改造_吴德俊_20260312_1854.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_湿热环境下复合绝缘子伞裙老化快速检测及评价技术研究_陈林聪_20260312_1854.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_湿热环境下大型光伏电站SVG综合防潮技改与运行验证_陈学刚_20260312_1854.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_湿热环境下脂环族环氧树脂绝缘子和硅橡胶复合绝缘子芯棒-护套界面老化特性研究_孟祥龙_20260312_1854.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_滑动轴承风电齿轮箱时变可靠性研究_李垚_20260312_1849.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_满足故障隔离率指标的测试序列优化差分进化算法_邱晓红_20260312_1854.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_用于谐波减速器性能试验的空间真空高低温环境模拟试验装置_米雄伟_20260312_1854.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_电力系统故障诊断与电气运行安全预警技术研究_温瑞洁_20260312_1854.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_电气自动化设备安全监测与故障诊断技术分析_周毅忠_20260312_1854.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_直升机低温环境适应性设计与保障技术研究_温青山_20260312_1854.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_直流控制保护板卡可靠性检测技术研究及应用_李骏_20260312_1849.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_磁集成串联电容Buck-Cuk高降压DC-DC本质安全型变换器_李洪珠_20260312_1854.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_结合测试点质量的混合测试点集合约简方法_欧阳丹彤_20260312_1855.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_考虑安全性评估的无人机集群鸽群优化避碰决策_彭雅兰_20260312_1855.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_考虑长程依赖性的永磁同步电机滚动轴承可靠性评估_牛峰_20260312_1849.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_航空装备隐身涂层体系环境试验设计及展望_李旭_20260312_1855.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_舰船综合电力系统机内测试研究_蒋超利_20260312_1855.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_船用双燃料发动机电控系统机内测试技术研究_刘振_20260312_1855.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_融合多重不确定性的小样本复杂系统寿命自适应预测_牛翠萍_20260312_1849.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_计及新能源发电不确定性及频率安全的机组优化调度模型_常越_20260312_1855.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_起重及冶金用绕线转子三相异步电动机用电刷可靠性试验研究_王安国_20260312_1849.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_输油管道目标可靠度确定方法对比_赵子涵_20260312_1849.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_锂电池环境试验设备原理概述_王志鹏_20260312_1855.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_面向云端拜占庭故障的列控应用安全计算架构_芦泽和_20260312_1855.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_面向可靠性试验的拖拉机作业信息智能监测系统研究_赵子豪_20260312_1849.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_飞机火力控制系统的防潮、防霉、防盐雾措施_李明昭_20260312_1855.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_txt/[OCR]_高低温环境下电线电缆耐候性检测探究——构建完整保障体系，全面提升检测数据的可靠性与时效性_王显儒_20260312_1855.txt" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Flask Main" />
+        <option value="JavaScript File" />
+        <option value="HTML File" />
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="3Ao0C852d88GW9CMk5GmTH1vDcT" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;Flask 服务器.Flask (app.py).executor&quot;: &quot;Run&quot;,
+    &quot;Python.chunk.executor&quot;: &quot;Run&quot;,
+    &quot;Python.extract_fact.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/LLMPlatform&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;D:\\Pycharm2024\\PyCharm 2024.3.1.1\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;mysql&quot;
+    ]
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\LLMPlatform" />
+      <recent name="D:\LLMPlatform\prompts" />
+      <recent name="D:\LLMPlatform\my_component" />
+      <recent name="D:\LLMPlatform\extracted\[OCR]_城市轨道车辆用直流断路器振动冲击仿真及优化_朱圣瑞_20260312_1852" />
+      <recent name="D:\LLMPlatform\extracted\[OCR]_UPS供配电系统的可靠性及可测试性_黄敏_20260312_1851" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\LLMPlatform" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Python.finalize_graph">
+    <configuration name="chunk" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="LLMPlatform" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/my_component" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/my_component/chunk.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="extract_fact" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="LLMPlatform" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/my_component" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/my_component/extract_fact.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="finalize_graph" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="LLMPlatform" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/my_component" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/my_component/finalize_graph.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Flask (app.py)" type="Python.FlaskServer" temporary="true" nameIsGenerated="true">
+      <module name="LLMPlatform" />
+      <option name="target" value="$PROJECT_DIR$/app.py" />
+      <option name="targetType" value="PATH" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="launchJavascriptDebuger" value="false" />
+      <method v="2" />
+    </configuration>
+    <configuration name="LLMPlatform" type="Python.FlaskServer">
+      <module name="LLMPlatform" />
+      <option name="target" value="$PROJECT_DIR$/app.py" />
+      <option name="targetType" value="PATH" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="launchJavascriptDebuger" value="false" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.finalize_graph" />
+        <item itemvalue="Python.extract_fact" />
+        <item itemvalue="Python.chunk" />
+        <item itemvalue="Flask 服务器.Flask (app.py)" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-deb605915726-JavaScript-PY-243.22562.220" />
+        <option value="bundled-python-sdk-0fc6c617c4bd-9a18a617cbe4-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-243.22562.220" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="应用程序级" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="70de84ef-da2a-4993-b99a-d7bffe6b1e5c" name="更改" comment="" />
+      <created>1773243485745</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1773243485745</updated>
+      <workItem from="1773243486818" duration="4935000" />
+      <workItem from="1773299510571" duration="4314000" />
+      <workItem from="1773312733664" duration="3495000" />
+      <workItem from="1773325440032" duration="1530000" />
+      <workItem from="1773364398832" duration="600000" />
+      <workItem from="1773630546773" duration="1256000" />
+      <workItem from="1773764383778" duration="9000" />
+      <workItem from="1773764432153" duration="928000" />
+      <workItem from="1773766753847" duration="74000" />
+      <workItem from="1773816437666" duration="2928000" />
+      <workItem from="1774104340233" duration="42000" />
+      <workItem from="1774104639579" duration="340000" />
+      <workItem from="1775049504400" duration="4108000" />
+      <workItem from="1775113801208" duration="7775000" />
+      <workItem from="1775459666075" duration="16156000" />
+      <workItem from="1775528193093" duration="1042000" />
+      <workItem from="1775537609505" duration="34000" />
+      <workItem from="1775539899377" duration="1810000" />
+      <workItem from="1775571266066" duration="7085000" />
+      <workItem from="1775610629729" duration="717000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/LLMPlatform$extract_fact.coverage" NAME="extract_fact 覆盖结果" MODIFIED="1775580247110" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/my_component" />
+    <SUITE FILE_PATH="coverage/LLMPlatform$Flask__app_py_.coverage" NAME="Flask (app.py) 覆盖结果" MODIFIED="1775578600262" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/LLMPlatform$chunk.coverage" NAME="chunk 覆盖结果" MODIFIED="1775580206598" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/my_component" />
+  </component>
+</project>

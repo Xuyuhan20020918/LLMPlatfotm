@@ -1,0 +1,2946 @@
+2026-03-12 18:52:36
+
+≦ 1 ≧
+ 
+业所
+PTECHNOLOGY
+AND MINING 1909 OF
+CHNA UNIVERSTY
+ 
+ 
+能源动力硕士专业学位论文 
+ 
+ 
+ 
+基于GaN 器件的本质安全型有源箝位反激
+变换器研究 
+Research on Intrinsically Safe Active-clamp 
+Flyback Converter Based on GaN  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+作  者：李书昊 
+    导  师：谭国俊教授 
+            张  晓教授 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+中国矿业大学 
+二〇二三年五月 
+ 
+ 
+
+≦ 2 ≧
+ 
+ 
+中图分类号    TM46                  学校代码     10290       UDC       621.3                    密    级     公开       
+中国矿业大学 
+能源动力硕士专业学位论文 
+   
+基于GaN 器件的本质安全型有源箝位反激变换
+器研究 
+ Research on intrinsically safe active-clamp flyback 
+converter based on GaN 
+       
+作    者    李书昊             导    师    谭国俊、张晓      申请学位 能源动力硕士专业学位  培养单位    电气工程学院      学科专业    电气工程           研究方向     本安电源         答辩委员会主席   邓先明        评 阅 人       盲审          
+     
+二○二三年五月 
+ 
+
+≦ 3 ≧
+ 
+摘  要 
+由于煤矿井下等作业区域存在大量易燃易爆气体，本质安全型用电设备越来越多地应用于充满危险气体的环境中。因此，本质安全开关电源也广泛地在该环境中使用。这对本安电源的安全性和可靠性都提出了严格的挑战。同时，随着煤矿井下的监控设备以及一些传感器的增多，对本质安全型电源的功率和电压等级要求也越来越高。因此，研发出一款安全可靠性高、输出功率大的本质安全型开关电源具有十分重要的意义。 
+通过对现有市面上的本安电源产品以及相关论文调查发现，现在设计的本安电源大多功率很小，输出电压不超过18V，功率不超过30W。受到煤矿井下的火花放电能量限制，想要进一步提高其输出电压等级或输出功率的难度将大大提高。针对这种问题，本文以本质安全型开关电源作为研究对象，通过使用GaN 功率器件提高本安电源的开关频率，在规定纹波允许的范围内减少变换器输出端储能元件的容值来减少输出端短路时的火花能量。采取这样的措施可以有效提高本安电源的输出电压和输出功率。因此，本文从提高本安电源的功率及减小变换器体积出发，设计出两款分别基于GaN 功率器件与Si MOSFET 的有源箝位反激变换器，其输出电压为24V，满载电流为1A。 
+首先，本文对GaN 功率器件的自身特性与Si MOSFET 进行对比，得出使用 GaN 功率器件能够提高变换器开关频率的原因。分析了本安电源的类型和保护方式，确定了本文设计的本安电源采用一次本安、后端截流型保护的模式。其次，对有源箝位反激拓扑的基本原理进行分析，推导出有源箝位反激变换器的基本工作模式、能量传输过程以及输出短路释放火花能量。根据GB3836.4 中的电容电路的最小点燃曲线，给出有源箝位反激拓扑输出本安性能的非爆炸评价判据。 
+接着，分别对基于GaN 的本质安全型有源箝位反激变换器及基于Si  MOSFET 的有源箝位反激变换器的控制电路和功率电路进行了设计，并设计出一款截流型保护电路。对设计的两款变换器进行本安性能验证，得出了在相同设计指标的情况下，基于GaN 的变换器能够实现输出本安，而基于Si MOSFET 的变换器不能实现输出本安。 
+通过仿真与制作的实验样机表明，两款变换器的主开关管和辅助开关管均能实现软开关。通过短路实验得到了基于GaN 变换器的火花放电能量。根据非爆炸评价判据，得出基于GaN 的功率器件设计的样机达到了输出本质安全的要求，证明了本文所设计的本安电源理论分析和设计的正确性。 
+本论文有图59 幅，表10 张，参考文献84 篇。 
+关键词：本质安全型；氮化镓；开关电源；有源箝位反激变换器 
+I 
+ 
+
+≦ 4 ≧
+ 
+Abstract 
+Due to the presence of a large amount of flammable and explosive gas in the  working areas of coal mines and other underground operations, intrinsically safe  electrical equipment is increasingly required to be used in hazardous gas environments.  Therefore, intrinsically safe switch power supplies are also increasingly applied in such  environments. This poses strict challenges to the safyty and reliability of intrinsically  safe power supplies. At the same time, with the increase in monitoring equipment and  sensors in coal mines, the requirements for the power and voltage level of intrinsically  safe power supplies are also increasing. Therefore, it is of great significance to develop  an intrinsically safe switch power supply that is safe, reliable, and capable of delivering  high output power. 
+Through investigation of existing intrinsically safe power supply products and  related literature on the market, it was found that most of the intrinsically safe power  supplies currently designed have low power and an output voltage of no more that 18V,  with a power of no more than 30W. Due to the limitaion of spark discharge energy in  underground coal mines, it will be much more difficult to further increase the output  voltage level or output power. To address this issue, this thesis takes the intrinsically  safe type switch power supply as the research object and uses GaN power devices to  increase the switching frequency of intrinsically safe power supplies. In addition, the  capacity of the energy storage element at the output of the converter is reduced within  the allowable range of ripple to reduce the spark energy when a short circuit occurs at  the output end. These measures can effectively improve the voltage level and output  power of intrinsically safe power supplies. Therefore, this thesis designs two active-clamp flyback converters based on GaN power devices and Si MOSFET respectively,  starting from improving the power and reducing the volume of intrinsically safe power  supplies. 
+Firstly, this thesis compares the self-characteristics of GaN power and Si MOSFET  and concludes that the use of GaN power devices can increase the switching frequency  of the converter. The type and protection methods of intrinsically safe power supplies  are analyzed, and it is determined that the intrinsically safe power supply designed in  this thesis adopts a one-time intrinsically safe and back-end current-limiting protection  method. Secondly, the basic principle of active-clamp flyback topology is analyzed, and  the basic working mode, energy transfer process and spark energy release during output  short-circuiting of the active-clamp flyback converter are derived. According to the 
+II 
+
+≦ 5 ≧
+ 
+minimum ignition curve of the capacitance circuit in GB3836.4, the non-explosion  evaluation critera of the output intrinsically safe performance of the active-clamp  flyback topology are given. 
+Subsequently, the power circuits and control circuits of the intrinsically safe  active-clamp flyback converters based on GaN and Si MOSFETs were designed  respectively, and a current limiting protection circuit was also designed. The  intrinsically safe performance of the two designed converters was verified, and it was  found that under the same design specifications, the converter based on GaN can  achieve output intrinsically safe, while the converter based on Si MOSFET cannot not  achieve output intrinsically safe. 
+Simulation and prototype experiments shown that the main and auxiliary switches  of the two converters can soft switching. Spark discharge experiments were conducted  to obtain the spark discharge energy of the GaN-based converter. According to the non-explosive evaluation criteria, it was found that the prototype designed based on GaN  power devices met the requirements of output intrinsically safe, proving the correctness  of its theoretical analysis and design. 
+There are 59 figures, 10 tables and 84 references in this thesis. 
+Keywords: Intrinsically safe; GaN; Switch Power Supply; Active-clamp flyback 
+converter;  
+III 
+ 
+
+≦ 6 ≧
+目  录 
+1 绪论 ......................................................................................................... 1  1.1 课题研究背景及意义 ....................................................................... 1  1.2 本质安全基础理论 ........................................................................... 1  1.3 国内外研究现状 ............................................................................... 4  1.4 本文主要研究内容 ........................................................................... 8  2 基于GaN 的本质安全型有源箝位反激变换器原理 ......................... 10  2.1 GaN 功率器件的原理和结构 ......................................................... 10  2.2 GaN 功率器件的性能特点 ............................................................. 11  2.3 本安防爆系统的构成及特点 ........................................................ 13  2.4 本安电源的性能指标和其限能保护方式 .................................... 15  2.5 有源箝位反激变换器的基本原理分析 ........................................ 18  2.6 有源箝位反激的本安特性分析 .................................................... 28  2.7 本章小结 ......................................................................................... 33  3 本质安全型有源箝位反激变换器的设计 .......................................... 35  3.1 设计指标 ......................................................................................... 35  3.2 本安电源功率电路参数设计 ........................................................ 35  3.3 本安电源控制电路设计................................................................. 41  3.4 截流型保护电路设计 ..................................................................... 46  3.5 输出本质安全性能验证................................................................. 49  3.6 本章小结 ......................................................................................... 50  4 本安电源仿真与实验验证 .................................................................. 51  4.1 有源箝位反激变换器仿真波形 .................................................... 51  4.2 有源箝位反激变换器实验波形 .................................................... 54  4.3 输出保护测试结果 ......................................................................... 57  4.4 效率测试 ......................................................................................... 59  4.5 本章小结 ......................................................................................... 60  5 总结与展望........................................................................................... 61  5.1 本文工作总结 ................................................................................. 61  5.2 展望 ................................................................................................. 62  参考文献 ................................................................................................... 63 
+
+≦ 7 ≧
+图序号  图2-1  Figure 2-1  图2-2  Figure 2-2  图2-3  Figure 2-3  图2-4  Figure 2-4  图2-5  Figure 2-5  图2-6  Figure 2-6  图2-7  Figure 2-7  图2-8  Figure 2-8  图2-9  Figure 2-9  图2-10  Figure 2-10  图2-11  Figure 2-11  图2-12  Figure 2-12  图2-13  Figure 2-13  图2-14  Figure 2-14  图2-15  Figure 2-15  图2-16  Figure 2-16  图2-17  Figure 2-17  图2-18  Figure 2-18  图2-19  Figure 2-19 
+ 
+图清单 
+图名称 
+eGaN HEMT 的基本结构  Basic structure of eGaN HEMT 
+GaN 器件与Si MOSFET 的伏安特性曲线 
+Voltage and current characteristic curve of GaN device and Si MOSFET 
+GaN 功率器件等效模型 
+Equivalent model of GaN power device  GaN 器件和Si MOSFET 等效示意图 
+Equivalent schematic diagram of GaN device and Si MOSFET 
+本质安全防爆电源结构一 
+The first structure of intrinsically safe power supply 
+本质安全防爆电源结构二 
+The second structure of intrinsically safe power supply 
+本质安全防爆电源结构三 
+The third structure of intrinsically safe power supply 
+本质安全防爆电源结构四 
+The fourth structure of intrinsically safe power supply 
+三种保护方式示意图 
+Schematic diagram of three protection modes 
+前端保护模式 
+Front-end protection mode 
+后端保护模式 
+Back-end protection mode  有源箝位反激变换器拓扑图 
+Topology diagram of active clamp flyback converter 
+CCM 模式电流波形图 
+Current waveform of CCM mode 
+CrCM 模式电流波形图 
+Current waveform of CrCM mode 
+DCM 模式电流波形图 
+Current waveform of DCM mode  第一阶段等效电路及波形图 
+Equivalent circuit and waveform diagram of the first stage 
+第二阶段等效电路及波形图 
+Equivalent circuit and waveform diagram of the second stage 
+第三阶段等效电路及波形图 
+Equivalent circuit and waveform diagram of the third stage 
+第四阶段等效电路及波形图 
+Equivalent circuit and waveform diagram of the fourth stage 
+VIII 
+页码  10  10  11  11  12  12  13  13  13  13  14  14  14  14  15  15  17  17  17  17  17  17  18  18  19  19  20  20  21  21  22  22  23  23  23  23  24  24 
+
+≦ 8 ≧
+图2-20  Figure 2-20  图2-21  Figure 2-21  图2-22  Figure 2-22  图2-23  Figure 2-23  图2-24  Figure 2-24  图2-25 
+Figure 2-25  图2-26  Figure 2-26  图2-27  Figure 2-27  图3-1 
+Figure 3-1  图3-2  Figure 3-2  图3-3  Figure 3-3  图3-4  Figure 3-4  图3-5  Figure 3-5  图3-6  Figure 3-6  图3-7  Figure 3-7  图3-8  Figure 3-8  图3-9  Figure 3-9  图3-10  Figure 3-10  图3-11 
+ 
+第五阶段等效电路及波形图 
+Equivalent circuit and waveform diagram of the fifth stage 
+第六阶段等效电路及波形图 
+Equivalent circuit and waveform diagram of the sixth stage 
+第七阶段等效电路及波形图 
+Equivalent circuit and waveform diagram of the seventh stage 
+第八阶段等效电路及波形图 
+Equivalent circuit and waveform diagram of the eighth stage 
+变换器等效电路和波形图 
+Equivalent circuit and waveform diagram of converter 
+输出本安型有源箝位反激变换器原理图 
+Schematic diagram of output intrinsically safe active clamp flyback 
+converter 
+副边电流Id 和电压Vo 波形 
+Waveform of secondary current Id and voltage Vo 
+输出短路时副边等效电路 
+Equivalent circuit of secondary side in case of output short circuit 
+铁氧体PC40 和N49 型号磁芯对比图 
+Comparison diagram of PC40 and N49 magnetic cores made of ferrite 
+material 
+变压器RM8 电感和漏感测量图 
+Measurement diagram of inductance and leakage inductance of 
+transformer RM8 
+变压器EE25 电感和漏感测量图 
+Measurement diagram of inductance and leakage inductance of 
+transformer EE25 
+基于GaN 变换器的驱动部分原理图 
+Schematic diagram of driving part of GaN-based power device converter 
+NV6115 和NV6117 芯片原理图 
+Chip schematic diagram of NV6115 and NV6117 
+启动电路原理图 
+Schematic diagram of starting circuit 
+启动电路波形图 
+Waveform diagram of starting circuit 
+ZVS 感知电路等效示意图 
+Equivalent schematic diagram of ZVS sensing circuit 
+截流型保护电路原理框图 
+Principle block diagram of current cut-off protection circuit 
+截流型保护电路原理图 
+Schematic diagram of cut-off protection circuit 
+本安电源原理框图 
+IX 
+24  24  25  25  26  26  26  26  27  27  28 
+28  28  28  30  30  36 
+36  39  39  39  39  42  42  43  43  44  44  45  45  46  46  47  47  47  47  49 
+
+≦ 9 ≧
+Figure 3-11  图4-1 
+Figure 4-1  图4-2  Figure 4-2  图4-3  Figure 4-3  图4-4  Figure 4-4  图4-5  Figure 4-5  图4-6  Figure 4-6  图4-7  Figure 4-7  图4-8  Figure 4-8  图4-9  Figure 4-9  图4-10  Figure 4-10  图4-11  Figure 4-11  图4-12 
+Figure 4-12  图4-13  Figure 4-13  图4-14  Figure 4-14  图4-15  Figure 4-15  图4-16  Figure 4-16  图4-17 
+ 
+Schematic diagram of intrunsically safe power supply 
+基于Si MOSFET 的变换器主开关管和辅助管的Vgs 仿真电压波形  Vgs simulation voltage waveform of the main switch and auxiliary switch 
+of the converter based on Si MOSFET 
+基于GaN 的变换器主开关管和辅助管的Vgs 仿真电压波形 
+Vgs simulation voltage waveform of main switch and auxiliary switch of 
+the converter based on GaN 
+基于Si MOSFET 的变换器软开关仿真波形 
+Simulation Waveforms of Soft Switching in Converter Based on Si 
+MOSFET 
+基于GaN 的变换器软开关仿真波形 
+Simulation Waveforms of Soft Switching in Converter Based on GaN 
+两种变换器的励磁电流和漏感电流仿真波形图 
+Simulation waveforms of excitation current and leakage inductance 
+current for two types of converters  两种变换器的副边电流仿真波形图 
+Simulation waveforms of secondary current for two types of converters 
+基于Si MOSFET 的变换器输出电压仿真波形图 
+Simulation waveform of converter output voltage based on Si MOSFET 
+基于GaN 的变换器输出电压仿真波形图 
+Simulation waveform of converter output voltage based on Si MOSFET 
+软启动仿真波形图 
+Simulation waveform of soft start  两种有源箝位反激变换器样机 
+Two Kinds of Active-clamp Flyback Converter Prototypes 
+两种有源箝位反激变换器实验平台 
+Two Experimental Platforms for Active-clamp Flyback Converters 
+两种变换器开关管PWML 和PWMH 的实验波形 
+Experimental Waveforms of Two Kinds of Converter Switching 
+Transistors PWML and PWMH 
+两种变换器的主开关管S1 软开关实验波形 
+Experimental Waveforms of Main Switch S1 Soft Switching for Two 
+Types of Converters 
+两种变换器漏感电流ILr 实验波形 
+Experimental waveform of leakage current ILr  两种变换器副边电流Id 实验波形图 
+Experimental Waveforms of Secondary Current Id for Two Types of 
+Converters 
+基于Si MOSFET 的变换器输出电压实验波形 
+Experimental waveform of converter output voltage based on Si 
+MOSFET 
+基于GaN 的变换器输出电压实验波形 
+X 
+49  51 
+51  51  51  52  52  52  52  53  53  53  53  53  53  54  54  54  54  55  55  55  55  55 
+55  56  56  56  56  57  57  57  57  57 
+
+≦ 10 ≧
+ 
+Figure 4-17  图4-18  Figure 4-18  图4-19 
+Figure 4-19  图4-20  Figure 4-20  图4-21  Figure 4-21 
+ 
+Experimental waveform of converter output voltage based on GaN 
+截流型保护实验接线图 
+Wiring diagram for current cut off protection experiment 
+比较器输出电压及截流开关管Q0 的驱动电压Vgs 实验波形图  Experimental waveform of the output voltage of the comparator and the 
+driving voltage Vgs of the cutoff MOSFET Q0  电路火花放电电流、电压实验波形 
+Experimental waveform diagram of spark discharge current and voltage in 
+circuit  效率测量图 
+Diagram of efficiency measurement   
+XI 
+57  57  57  58 
+58  58  58  60  60 
+
+≦ 11 ≧
+ 
+表序号  表1-1  Table 1-1  表1-2  Table 1-2  表1-3  Table 1-3  表1-4  Table 1-4  表1-5  Table 1-5  表2-1 
+Table 2-1  表 2-2  Table 2-2  表3-1  Table 3-1  表3-2  Table 3-2  表4-1  Table 4-1 
+  表清单  表名称 
+我国及IEC 标准的爆炸性气体分级 
+Explosive gas groups in China and IEC standard 
+我国及IEC 标准的爆炸性气体分组 
+Explosive gas groups in China and IEC standard 
+防爆型式与技术措施的对应关系 
+Correspondence between explosion-proof forms and measures 
+典型半导体材料物理属性特性比较 
+Comparison of physical properties of typical semiconductor materials 
+主要GaN 厂商的器件参数 
+Device parameters of major GaN manufacturers 
+增强型GaN 器件与Si MOSFET 主要电气参数对比表 
+Comparison table of main electrical parameters of E-mode GaN device 
+and Si MOSFET 
+电容电路不同电压情况下允许最大火花释放能量 
+The maximum allowable spark discharge energy under different voltage 
+in capacitance circuit 
+两种变换器的器件型号比较 
+Comparison of device types of two converters  两种有源箝位反激变换器主要参数比较 
+Comparison of main parameters of two active clamp flyback converters 
+效率测量数据表 
+Efficiency Measurement Data Sheet   
+XII 
+页码  2  2  2  2  3  3  6  6  8  8  12 
+12  33  33  41  41  49  49  59  59 
+
+≦ 12 ≧
+Cg  Vs  Lg  g  Vin  Vo 
+Np、Ns  Nps 
+Vds_s1、Vds_s2  Vgs_s1、Vgs_s2 
+D  ic  Vcc 
+Cr、Cs 
+Cc  Rds(on)  Qg 
+iLm、iLr  Lm、Lr 
+id  isec  T 
+Ton、Toff 
+Ro  RL 
+Romin、Romax  Fsw 
+Vinmin、Vinmax 
+Ipp  Isp 
+Vcomin、Vcomax 
+Vpp  Io 
+WLs、WCo 
+Wmax  Id  uc  ic  W`Ls 
+ 
+变量注释表 
+晶体管寄生电容 
+载流子饱和漂移速度  晶体管栅极长度 
+晶体管跨导  输入电压  输出电压 
+变压器原边、副边绕组  变压器匝比 
+主开关管和辅助管的漏源电压  主开关管和辅助管的栅源电压  变压器占空比 
+流经箝位电容电流  箝位电容两端电压 
+主开关管和辅助管的寄生电容  箝位电容 
+功率器件等效导通电阻  功率器件栅极电荷 
+励磁电感电流和漏感电流 
+励磁电感和漏感  变压器副边电流 
+流经副边整流管电流  开关周期 
+主开关管导通、关断时间  负载电阻 
+短路回路等效电阻  最小、最大负载电阻  开关频率 
+最小、最大输入电压  原边最大励磁电感电流  副边最大励磁电感电流 
+输出滤波电容Co 上最小、最大电压 
+输出电压纹波  输出电流 
+输出滤波电容Co 储能  变换器中储存的最大能量  火花电流 
+短路期间滤波电容的瞬时电压 
+短路期间流经滤波电容的瞬时电流 
+截止放电模式下副边电感向短路处释放的能量 
+XIII 
+
+≦ 13 ≧
+W`Co  W`max     Pv  B  Cm  i  Bs  Br 
+Npsmax、Npsmin 
+Vf  Vdiode  Po  Dmax 
+Iprms、Isrms 
+Sp、Ss  dp、ds  VD3_max  ID3_peak  Viacmax  VBR  IBR  Cin  tc 
+Vcc_max  Ls 
+ΔVdrop 
+ 
+截止放电模式下输出滤波电容向短路处释放的能量 
+截止放电模式下向短路处释放的最大能量  变换器效率 
+单位体积的磁芯损耗 
+磁通密度  经验参数  初始磁导率  饱和磁通密度  剩余磁通密度 
+最大、最小变压器匝比  副边二极管的管压降  副边二极管的耐压值 
+输出功率  最大占空比 
+原边、副边电感电流有效值  变压器原边、副边导线截面积  变压器原边、副边导线直径  副边二极管最大电压应力  流经副边二极管的峰值电流 
+交流最大输入电压  整流桥反向击穿电压  整流桥额定电流  输入滤波电容 
+整流桥的导通响应时间 
+箝位电容电压最大直流分量  变压器副边电感 
+输出电压的最大下降量 
+XIV 
+
+≦ 14 ≧
+1 绪论 
+1 Introduction 
+1 绪论 
+1.1 课题研究背景及意义(Research Background and Significance)  作为能源产量和消耗大国，我国每年的煤炭消耗占所有能源消耗的70%。我国目前的煤炭资源可采集量位居世界第三，煤炭的消耗量位居世界第一位[1]。但是，由于煤炭的开采是一件危险的事情，在煤矿井下约有2/3 的区域为危险区域，而且煤炭的开采条件比较复杂，其中会存在很多易燃易爆的混合物。在这种环境中的用电设备，如果产生电火花、短路、漏电等电气事故，则有很大的可能会造成严重的后果[2]。所以，提高煤炭开采的安全性成为了一个至关重要的课题。其中本质安全技术凭借其简单高效的特点成为了煤矿防爆领域的首选。因此，研究本质安全技术具有重大的现实意义，能够给煤炭行业的发展保驾护航[3]。 
+目前，煤炭企业的安全意识越来越高，对本质安全型设备的需求也在逐年增加。因此，电力电子设备在石油化工、核电站以及煤矿领域的安全运行愈发凸显其重要性[4]。 
+1.2 本质安全基础理论(Basic Theory of Intrinsically Safe)  1.2.1 防爆技术 
+电气设备在易燃易爆的危险场所中安全稳定的运行是一件十分重要的事情，当用电设备在使用的过程中发生短路、接触不良以及过热等故障时，会产生由电火花、高温等引起的电气灾害。因此在这些危险场所中使用的电气设备必须满足防爆的要求。 
+普通的用电设备因其在日常使用中很容易产生电火花而变成一种强点燃源，在存在很多易燃易爆混合物的危险场所中是无法使用的，但这些电气设备可以依据防爆技术，采取相应的措施，使用规定的防爆保护方式，设计成适合用于危险环境下的防爆电气设备。 
+（1）爆炸性物质的分类 
+目前，国际上对爆炸性物质的分类大致可以分为两种，我国采用的是国际电工委员会（IEC）划分的方法[5]。依据这种现行标准，爆炸物可以分为三类： 
+Ⅰ类：矿井甲烷； 
+Ⅱ类：爆炸性气体混合物；  Ⅲ类：爆炸性粉尘和纤维。 
+从上述中可以看出，Ⅰ类和Ⅱ类的爆炸物都是以气体的形式存在，按照点燃
+1 
+
+≦ 15 ≧
+工程硕士专业学位论文 
+特性对爆炸性气体进行分级。依据我们国家及IEC 标准爆炸性气体分级如表1-1 所示。 
+表1-1 我国及IEC 标准的爆炸性气体分级 
+Table 1-1 Explosive gas groups in China and IEC standard 
+典型气体  甲烷  丙烷  乙烯  氢气  乙炔 
+中国、IEC 标准 
+Ⅰ  ⅡA  ⅡB 
+ⅡC 
+最易引燃浓度  8.3%（±0.3%）  5.3%（±0.3%）  7.8%（±0.3%）  21%（±0.3%）  2.5%（±0.3%） 
+点燃特性  难 
+易 
+引燃温度也是一个十分重要的考虑因素，每种爆炸性气体都有各自的引燃温度[6]。一旦到达其引燃温度，爆炸性气体就会自发性引燃。可以依据引燃温度对爆炸性气体进行分组，我国沿用IEC 标准对爆炸性气体进行分组，如表1-2 所示。 
+表1-2 我国及IEC 标准的爆炸性气体分组 
+Table 1-2 Explosive gas groups in China and IEC standard 
+中国、IEC 标准 
+T1  T2  T3  T4  T5  T6 
+t ℃ 
+引燃温度/
+450
+300 200 135 100
+85
+
+t
+  t
+
+450
+215
+＜ t
+160
+＜ t
+ 
+120
+＜ t
+100
+＜ t
+ 
+   
+ 
+点燃特性  难   
+易 
+表1-1 中的Ⅰ级甲烷气体、ⅡA 级丙烷气体和ⅡC 级氢气气体属于T1 组别， ⅡB 级乙烯气体和ⅡC 级乙炔气体属于T2 组别[1]。 
+（2）爆炸三要素
+ 
+爆炸的产生需要满足三个条件：（1）引燃源；（2）爆炸性物质；（3）氧气。三个条件缺一不可，否则不能引发爆炸。 
+（3）电气设备防爆 
+在易燃易爆的场合使用的所有设备都必须满足防爆要求。目前，我国采用的防爆类型有：本质安全型、增安型、充砂型、隔爆型、正压外壳型、油浸型等[1]。其中，本质安全型的电气设备通过将有可能暴露于潜在爆炸性环境的连接导线产生的电火花能量限制在不能被点燃的范围内来达到防爆的目的，常用于弱电设备（如传感器、控制器等）[7]。 
+本质安全型这种防爆型式的设备凭借其结构相对简单、重量轻、体积小等诸多优点，已经越来越多的使用于煤矿领域，因而相关的理论研究具有相当重要的价值。下表1-3 为各种防爆类型及其对应的国家标准和技术措施。 
+2 
+
+≦ 16 ≧
+序号  1  2  3  4  5  6  7  8 
+1 绪论 
+表1-3 防爆型式与技术措施的相应关系 
+Table 1-3 Correspondence between explosion-proof forms and measures 
+防爆型式  隔爆型  增安型  本质安全型  正压外壳型  油浸型  充砂型 “n”型  浇封型 
+代号  d  e  i  p  o  q  n  m 
+标准体系  GB3836.2  GB3836.3  GB3836.4  GB3836.5  GB3836.6  GB3836.7  GB3836.8  GB3836.9 
+1.2.2 本质安全电路的放电形式 
+技术措施 
+隔离存在的点燃源  防止产生点燃源  限制点火源能量  隔开危险物质与点火源  隔开危险物质与点火源  隔开危险物质与点火源  减少能量或防止产生点火源  隔开危险物质与点火源 
+根据国标GB3836.4 对本质安全型设备的要求，在进行本安性能验证时，电气设备产生的任何电火花均不能点燃对应的爆炸性气体[1]。而火花是由电路放电产生的，根据火花放电机理的不同，可以将火花放电分为三种不同的放电形式：（1）电弧放电；（2）火花放电；（3）辉光放电。 
+（1）电弧放电 
+当电路发生不稳定放电时，就很有可能产生电弧放电。电弧放电的机理是由于电路放电时其两端的金属会在其达到熔点后融化成液态金属桥，此液态金属桥会因其热量过于集中而被引爆之后断开。在此期间产生的高温可能会引燃环境中的爆炸性气体。 
+（2）火花放电 
+火花放电是电路上的储能元件（如电容、电感）在进行状态变换时，放电间隙被击穿，因此导致电子雪崩的物理现象。火花放电在充满易燃易爆气体的情况下是非常危险的，所以在本质安全型电气设备的设计过程中必须考虑火花放电的可能，并使用一些方法加以限制。电路发生火花放电时有三个阶段，分别为火花形成、火花放电以及火花衰减阶段[9]。 
+（3）辉光放电 
+辉光放电通常是发生在电压高而电流小的情况下。因其电流密度小，放电能量大部分消耗在电极上，一般不会引燃爆炸性气体。所以本质安全型电气设备中一般不考虑辉光放电的情况。 
+本安电源的输出端需要放置电容进行滤波，得到平滑的输出电压和输出电流，所以属于容性电路，因此本质安全型开关电源首要考虑的放电形式为火花放电。 
+     
+3 
+
+≦ 17 ≧
+工程硕士专业学位论文 
+1.3 国内外研究现状(Research Status at Home and Abroad)  1.3.1 本质安全理论及标准的发展与现状 
+本质安全型设备的研究距今已有一百多年的历史，最早是由亚琛工业大学（RWTH Aachen）在1886 年进行的瓦斯爆炸方面的基础性实验。 
+二十世纪初，由英国SMRE（Safety in Mines Research Establishment）领衔，和一些其他科研机构逐步研究发展形成防爆技术[10]。在此之后，英国学者 W.M.Thoronton 提出了本质安全型电铃电路的研发方法。之后，本质安全的概念被建立了起来[11]。在本安防爆理论形成之后，越来越多的学者开始对本安电路及其理论进行研究。早期主要的科研目标在于火花实验装置和安全火花电路的研发。 
+在此之后，二十世纪五十年代前苏联、德国、英国的学者率先投入到本质安全理论和实际应用的研究中，本质安全技术得到了快速的发展。六十年代末，其余各国也纷纷投入到本质安全技术的研究当中[12]。其中，前苏联为了验证本安理论以及为了设计合理的火花实验装置，进行了大量的实验[13]。1985 年英国的 J.R.Hall 结合前人对本安理论的研究，出版了专著《Intrinsic Safety》[15]一书。书中详细的描述了本质安全电路的原理，介绍了如何设计火花试验装置以及如何安全地进行火花实验的内容。英国矿业研究院的研发人员们最早研究了电弧放电[16] 的特性。文献[14]第一次阐明了电路放电有弧光放电、辉光放电及火花放电三种放电形式，并对其中的弧光放电进行了数学模型的推导。除此之外，国外的一些研究员还进一步研究了电容电路的本安特性[17]，以及频率对本安电路的影响、组合本安电路的输出短路特性和安全栅的使用可靠性等[18]。 
+而我国的本质安全理论发展较晚。上世纪六十年代，我国设计出了第一台本安型设备，但由于其使用领域十分有限，所以未得到广泛的应用。而后七十年代，我国研制出的本安型设备开始在石化领域中运用。到了八十年代，我国对于本安型设备的研究越来越全面。文献[19]提出了一种本质安全电路的最小点燃能量的测试方法，文献[20]介绍了本质安全电路的设计方法，文献[21-23]分别对电阻、电容以及电感等简单电路的放电特性进行了研究并建立了各自的数学模型。 
+对于本质安全型开关电源，我国的学者也做了一些研究： 
+文献[4]推导得出了Buck、Boost 以及Buck-Boost 拓扑三种基础的非隔离型 DC/DC 拓扑的最大短路释放能量。得出了开关电源输出本质安全以及内部本质安全的非爆炸评价判据，设计了一种截止型输出短路保护电路，通过推导得出了满足以上三种变换器拓扑的内部本质安全和输出本质安全要求的电容和电感参数的取值范围。 
+文献[2]推导出了输出型本质安全单端反激变换器的非爆炸评价判据，并通过设定在满足电源的输出纹波要求以及本安要求下，阐述了其设计方法。 
+4 
+
+≦ 18 ≧
+1 绪论 
+文献[59]针对本质安全系统的结构体系在原有的研究基础上进行了整理，并由此提出一次本安和二次本安结构的概念。通过分析影响火花放电的因素，提出了通过提高开关频率来降低输出端储能元件在短路时储存的能量、采用虚拟软开关来降低短路释放能量以及加快输出端保护电路关断时间等措施提高本安电源功率的方法。 
+文献[24]在本安电源中引入Power-i 技术，通过在电源输出端引入一个可以识别电气系统故障的快速关断功能，在短路或过流发生之初的非常短时间内切断电路，保障能量处于安全范围之内。 
+文献[25]在本安电源多是恒压型输出的情况下，设计出一款恒流型本安电源，拓展了本安电源的类型。并且通过检测输出端电流的变化率和使用图腾柱驱动的方式来加快发生故障时保护电路的保护速度，从而减小火花放电时间，提高了本安电源的输出功率。 
+文献[26]通过比较分析电弧放电的四种数学模型，得出电弧放电瞬间的变化特性不应用放电电流的抛物线模型来描述的观点。这对本安电源的非爆炸评价判据有着十分关键的补充作用。 
+文献[27]研究了内部本质安全Buck 变换器电感断开时的放电过程，并定义了基于等效电感的等效简单电感电路。依据电流等效和能量等效的等效简单电感电路，得出了等效电感的数学表达式。除此之外，文献还深入研究了电路中的储能元件、输入电压以及负载对等效电感的影响，得出了等效电感分别随着以上储能元件、输入电压以及负载数值的增加而增大，得到了基于等效电感的内部本安 Buck 变换器的本质安全判据和其优化设计。 
+文献[28]设计了一种电容电流脉冲串（CC-PT）的控制策略，能够提高DC/DC 变换器的动态响应，由此提高了本质安全型电源的安全性。除此之外，还提出了一种基于正交频分复用（OFDM）方法来提高信号同步传输（PSST）的通信速度。
+借此设计出了一款响应速度快、通信可靠的本质安全型Buck 变换器。  1.3.2 氮化镓器件的发展与现状 
+随着时代的进步，开关电源的发展逐渐趋向于高频化、小型化和高效率的方向[29]。而限制开关电源小型化的最重要的因素就是无源器件的尺寸。随着变换器的开关频率的升高，虽然可以减小滤波电容、变压器等一些器件的体积，但同时也增加了开关器件的损耗（如Si MOSFET），严重时可能会导致开关器件上产生的热损耗太大而导致器件过热烧毁。 
+目前电力电子变换器主要使用的开关器件为Si MOSFET，其中的重要材料硅晶体（Si）是构成功率器件最重要的组成部分。从上世纪70 年代第一个Si  MOSFET 器件研发成功，由于其具有开关速度快、驱动损耗小、控制容易等诸多
+5 
+
+≦ 19 ≧
+工程硕士专业学位论文 
+优点，在市场上受到了工程师们的广泛欢迎，迅速取代了双极性晶体管成为主流的功率器件[30]。但是随着时代的发展，变换器向着高频化和小型化发展过程中，由于Si MOSFET 器件的结电容和导通电阻较大的原因，其开关频率已经达到了其理论的极限值。因此在很多高压高频的场合中其寄生参数对变换器效率的影响已经不能忽略，在很多需要开关电源高频化的场合已经不再适用。寻找一种性能更加优越的开关器件来代替传统Si MOSFET 已经成为开关电源行业的普遍共识。在这种时代下，宽禁带半导体器件随之而生[31]。 
+宽禁带半导体器件，也被称作第三代半导体器件。因其禁带宽度远大于Si 而闻名。宽禁带半导体材料诸如SiC、GaN 以及GaAs 均有着相比于Si 更加优越的性能，下表是半导体材料的特性比较[32]。 
+表1-4 典型半导体材料物理属性特性比较 
+Table 1-4 Comparison of physical properties of typical semiconductor materials 
+材料属性 
+禁带宽度
+E
+g
+(
+eV
+介电常数 
+击穿场强
+E
+BR
+(
+mV
+载流子饱和漂移速度
+电子迁移率
+导热率
+V s
+(  e cm
+/
+)
+ 
+) cm  
+(10
+2
+/
+7
+/ ) cm s  
+Vs
+2
+(/ 
+W cm K
+)
+)
+ 
+ 
+Si  1.12  11.9  0.3 
+1.0  1350  1.7 
+GaAs  1.43  13.18  0.5 
+1.0  8500  0.5 
+SiC  3.26  10.1  2.2 
+2.0  650  4.9 
+GaN  3.42  9  3.3 
+2.8  2000  2.2 
+从表中可知，宽禁带半导体材料相比较于Si 拥有更高的禁带宽度，禁带宽度代表了原子中的电子想要脱离共价键的难易程度，禁带宽度越高也就代表着电子想要脱离共价键的束缚时需要更多的能量，这就决定了器件的耐热与耐压能力。从上表中可以看出宽禁带半导体材料（如SiC、GaN）的禁带宽度为Si 材料的 2~3 倍，所以宽禁带半导体材料器件理论上具有比Si MOSFET 更强的耐高温和高压的性能，在高温高压场合有着更为广泛的前景[33]。其中，SiC 功率器件凭借其更优异的热导率，在新能源汽车以及航空航天领域应用更广泛。而GaN 功率器件因其有着更低的导通电阻和结电容，使其能有着更高的开关频率。因此常常使用在类似于手机充电器、射频等中小功率的高频场合[34]。 
+从上表中可以看出，GaN 材料的电子迁移率与Si 材料相比较高，因此其在给定的电场作用下的电子漂移速度更快。也就是说，在其他条件都相同的情况下 GaN 功率器件有着比Si MOSFET 更快的开关速度，因此基于这种高dV/dt 特性，使用GaN 功率器件的开关频率能够达到1Mhz 以上，从而取代传统的Si MOSFET
+6 
+
+≦ 20 ≧
+应用于高频场合[31]。 
+1 绪论 
+此外，导通电阻也是限制开关频率提高的一个重要因素。功率器件的导通电阻Rds(on)与材料的禁带宽度、击穿电压、电子迁移率以及相对介电常数都有关，而GaN 材料的电子迁移率高于Si 和SiC，所以在其他条件相同的情况下，GaN 功率器件相比于其他两种功率器件具有更低的导通电阻[36]。 
+而且GaN 功率器件的结温也比传统的Si MOSFET 要高，传统的Si MOSFET 的极限工作温度为175℃，而目前研发出来的GaN 功率器件的极限工作温度已经达到200℃，未来还有可能会更高。因此GaN 功率器件比传统的Si MOSFET 要更适用于一些工作温度高的环境下，例如采矿、航空航天以及电动汽车中[37]。 
+由以上的研究可以发现，氮化镓作为一种宽禁带半导体材料，在高频高压的场合相比较于Si 材料有着不小的优势[38]。因此被看作是实现高频率高功率密度开关电源的关键。 
+GaN 功率器件最开始是被制作为常开型器件，用于功率放大领域作为放大器使用。随着GaN 器件的不断发展和时代对于功率器件性能要求的不断提升，增强型GaN HEMT 器件的工艺也越来越先进。2002 年，国外一研究团队将GaN  HEMT 的阈值电压从-7V 提升到了-2V。2005 年，我国一高校进一步将GaN HEMT 的阈值电压提升到了0.9V。随后，在2007 年 Y.Uemoto 等人研制出P 型栅GaN  HEMT，其阈值电压为1V。2012 年，美国的Transphorm 公司推出了Cascode 型 GaN 器件，从此以后，Cascode 型GaN 器件成为了市场上的主流技术模式[39]。 
+随着GaN 器件的设计工艺和制造产业的逐渐完善，国外各公司相继推出了各种不同型号的增强型GaN 功率器件。EPC 公司首当其冲推出了第一款增强型 GaN 器件，但是其耐压值不足200V，只能使用在低压的相关领域。其后的2012 年，美国Transphorm 公司也推出了两款增强型GaN 器件，耐压值分别为600V 和900V。而加拿大的芯片公司GaN Systems 也于2014 年推出了自己的P 型栅 GaN 功率器件。随后，Navitas、三星等诸多厂商都推出了自己的GaN 器件产品。 
+我国国内在宽禁带半导体器件领域的发展稍慢于国外，但我国已经意识到这方面的差距，在不停的追赶。在2015 年发布的《中国制造2025》中就曾多次提到了要大力发展GaN、SiC 等宽禁带半导体。之后在2018 年，我国又在十三五规划中再次强调要大力进行宽禁带半导体器件的研发。目前，我国的英诺赛科、苏州维纳科技、东莞中晶半导体等公司在这方面的研发已经取得了不小的进展，相信未来我国的宽禁带半导体也能迎头赶上国外的先进半导体技术。 
+目前主要GaN 器件产品的参数如下表所示，以下的GaN 器件均为国际知名 GaN 器件研发公司。从表中可知，目前GaN 器件的额定电压大多不超过650V，且多为增强型模式，适用于手机充电器等中小电压的应用场合。不适用于高压的
+7 
+
+≦ 21 ≧
+场合。 
+公司 
+GaN Systems  Transphorm 
+EPC  Navitas 
+工程硕士专业学位论文 
+表1-5 主要GaN 厂商的器件参数 
+Table 1-5 Device parameters of major GaN manufacturers 
+器件型号  GS66508T  GS61008T  TP90H108PS  TP65H035WSQA  EPC2022  EPC2034  NV6115 
+额定电压/V 
+650  100  900  650  100  200  650 
+额定电流/A 
+30  90  15  47  90  48  12 
+结构类型  E-mode 
+Cascode  E-mode  E-mode 
+1.4 本文主要研究内容(Main Research Contents of this Paper) 
+本文选取有源箝位反激变换器作为研究对象，对其工作原理及能量传输过程进行分析。并根据所要求的设计指标进行方案设计和实验验证。分别设计出基于传统Si MOSFET 设计的有源箝位反激变换器及基于GaN 器件设计的本安型有源箝位反激变换器。各章节的详细内容如下所示： 
+第一章为绪论部分，先从防爆技术、放电形式以及本安类型对本质安全的理论进行了介绍，对宽禁带半导体的发展和现状进行了叙述，对其相较于Si 的优势进行了分析。分别对防爆技术和GaN 功率器件的课题研究背景进行介绍。 
+第二章对GaN 功率器件的内部结构进行简要的分析，对比增强型（E-mode） GaN 功率器件和Si MOSFET 的电气特性、热稳定性以及导通特性等参数，得出在高频率的区间增强型（E-mode）GaN 功率器件有着比Si MOSFET 更加优越的性能。对本安防爆系统、本安电源的性能参数以及保护模式进行了介绍，确定输出型本安电源的结构和保护模式。对有源箝位反激变换器的工作原理及其输出短路释放能量的过程进行分析以及推导。得出了输出型有源箝位反激变换器的非爆炸评价判据。分析了本安电源提高输出电压以及输出功率的难点以及三种本安电源提高输出功率的办法。选择从提高开关频率的角度来提高本安电源输出电压，并确定使用软开关技术和将传统Si MOSFET 替换为GaN 功率器件来提高变换器的开关频率。 
+第三章根据设计指标分别对基于Si MOSFET 的有源箝位反激变换器以及基于增强型（E-mode）GaN 功率器件的本安型有源箝位反激变换器进行设计，包括变压器设计、功率管的选型、滤波电容的选型、驱动电路设计、启动电路及ZVS 感知电路设计。验证了所设计的基于GaN 的本质安全型有源箝位反激变换器符合非爆炸评价判据，能够实现输出本安的要求。而基于Si MOSFET 的变换器因其开关频率和输出电压纹波的要求限制导致其输出端储能元件的容值过大而无
+8 
+
+≦ 22 ≧
+1 绪论 
+法实现输出本安，验证了本文理论的正确性。 
+第四章对基于Si MOSFET 的有源箝位反激变换器进行仿真，设计出实验样机。根据实验结果，对变换器的电气性能进行验证，并对其进行了短路实验。对基于GaN 功率器件的有源箝位反激变换器进行仿真，并设计出实验样机。根据实验结果，对变换器的电气性能和本安性能进行验证并进行了效率测量。通过对比两种变换器，可以得出通过提高变换器的开关频率来减小变换器输出端的储能元件的容量来降低短路释放能量，从而提高本安电源的输出电压等级和输出功率是可行的。 
+第五章总结了全文内容，提出了本文的不足和还尚待改进的工作，对本安电源的未来进行了展望。 
+9 
+
+≦ 23 ≧
+能源动力硕士专业学位论文 
+2 基于GaN 的本质安全型有源箝位反激变换器原理  2 Principle of Intrinsically Safe Active-clamp Flyback  Converter Based on GaN 
+本章从GaN 功率器件的结构开始分析，从工作原理来分析GaN 功率器件与传统Si MOSFET 的异同，分析其电气特性的区别。从而得出在高频高压的应用场合中，GaN 功率器件相比较于传统Si MOSFET 的优势和特点。其次，对本安电源的基本结构和种类进行了阐述，对有源箝位反激变换器的基本工作模式进行了分析。最后，对有源箝位反激变换器的输出短路释放能量进行了电路的分析和公式的推导，得到了其输出本质安全性能的非爆炸评价判据。 
+2.1 GaN 功率器件的原理和结构(Principle and Structure of GaN  Power device) 
+AlGaN
+电介质层
+S
+G
+GaN AlN 衬底
+D 2DEG
+ 
+图2-1 eGaN HEMT 的基本结构 
+Figure 2-1 Basic structure of eGaN HEMT 
+eGaN 功率器件的基本结构如图2-1 所示，从上图中可以看出以Si、SiC 或蓝宝石材料为衬底，在其上生长出高阻性的GaN 晶体层。在这两者之间加入AlN 绝缘层用于隔离器件和衬底。在GaN 晶体层之上为AlGaN 晶体层，在AlGaN 晶体层之上经过处理构成金属电极与半导体材料之间的接触，形成了eGaN 的三个电极：栅极、源极和漏极[40]。目前衬底层的材料有三种：蓝宝石、SiC 以及Si，其中SiC 材料虽然散热性不错，但是价格昂贵。其次蓝宝石材料的散热率不好而且导电能力也不够，所以不适合作为GaN 功率器件的衬底，综合来说Si 的各项性能比较综合，适合作为GaN 功率器件的衬底层， AlGaN 晶体层的电子会被沟道层和势垒层吸引至两层之间形成二维电子气沟道（2DEG）[41]。而这个二维电子气沟道具有高的电子迁移率，给GaN 功率器件带来了高导电性能。但是，基础结构的GaN HEMT 是常开型器件[42]，不符合现在时代发展对于功率器件的要
+10 
+
+≦ 24 ≧
+2 基于GaN 的本质安全型有源箝位反激变换器原理 
+求，所以需要在此基础上进行改良。 
+为了使GaN HEMT 变成常关型器件，国内外各大研究机构相继研发了 Cascode、P 型栅、氟离子注入型和凹槽型四种类型[41]。这几种类型都是对GaN 功率器件的栅极进行改造，使GaN 功率器件具有增强型器件的效果，通常将这几种都统称为增强型器件。其中氟离子注入型和凹槽型会对器件造成一些不利的影响，而Cascode 型会因其内部的MOS 管限制其开关频率，因此本文采用Navitas 的NV6117 和NV6115 作为实验样机的功率器件，其结构类型为P 型栅增强型。  2.2 GaN 功率器件的性能特点(Performance Characteristics of GaN  Power devices) 
+本文以Navitas 公司生产的NV6115 作为研究对象，与传统的Si MOSFET 进行对比。 
+2.2.1 GaN 功率器件的电气特性 
+GaN 功率器件和Si MOSFET 一样同属于电压型器件，通过控制栅源极电压 Vgs 来控制功率器件的通断以及流过其上的电流。区别是两者的阈值电压有所不同[44]。图2-2 给出了增强型GaN 功率器件和Si MOSFET 的伏安特性曲线。 
+100 75 50
+Ids(A) 25
+0-25-50
+Vgs=0V Vgs=1V
+Vgs=5V
+-3.0 -2.5 -2.0-1.5-1.0-0.5
+Vds(V)
+0
+Vgs=3V Vgs=4V Vgs=2V
+0.5 1.0 1.5 2.0
+100 100
+75 75
+50 50
+Ids(A)
+25 25
+0 0
+-25-25
+-50-50
+-1.0
+Vgs=10V
+Vgs=4V
+Vgs=0V
+-0.5
+0
+Vgs=5V
+0.5 Vds(V)
+1.0
+Vgs=3V
+1.5
+(a)增强型GaN 功率器件的伏安特性曲线        (b)Si MOSFET 的伏安特性曲线 
+图2-2 GaN 器件与Si MOSFET 的伏安特性曲线 
+2.0  
+Figure 2-2 Voltage and current characteristic curve of GaN device and Si MOSFET 
+从上图中可以看出，GaN 功率器件和Si MOSFET 的完全导通电压不同，前者一般在5V 左右完全导通，而后者是10V 之后才能完全导通。Si MOSFET 的栅极驱动电压的最大值为20V，所以一般将其设定为15V 左右，而考虑到GaN 功率器件的最大栅源电压为6V，所以一般将GaN 功率器件的栅极驱动电压设定为4.5-5.5V。由于GaN 的栅极阈值电压低，对dv/dt 和di/dt 的噪声以及寄生参数十分敏感，如果没有比较良好的抗干扰性能，会产生串扰等一些问题，导致在半桥结构中其中一个开关管的导通电压会给另一个开关管的栅源电荷充电而误导通发生两个开关管同时导通而短路，危害电路系统的安全性[45]。针对这一特性，
+11 
+
+≦ 25 ≧
+能源动力硕士专业学位论文 
+需要设计良好的驱动电路来抑制串扰效应。两者的其他电气特性的差异如下表2-1 所示。 
+表2-1 增强型GaN 功率器件与Si MOSFET 的主要电气参数对比表 
+Table 2-1 Comparison table of main electrical parameters of E-mode GaN device and Si 
+MOSFET 
+器件类型  GaN 器件 
+器件型号  NV6117 
+Si MOSFET IPD60R280P7S 
+Vds(V) Io(A) Rds(on)( m) Qrr( C) Qg(nC) 
+650  650 
+12  12 
+120  280 
+0  1.1 
+8  38 
+Vgs(V) -5.5-6.5 -20-20 
+表中可以看出，GaN 功率器件与传统Si MOSFET 相比，导通电阻Rds(on)和栅极电荷Qg 均比Si MOSFET 要小。导通电阻小可以减小导通损耗，而栅极电荷小意味着驱动损耗小，可以提高变换器的开关频率。这两者可以使GaN 功率器件在工作过程中的损耗减小，发热也减小。此外，从上表中可知，由于GaN 功率器件是一种横向器件，所以其反向恢复电荷为零，因此不存在反向恢复问题，
+这是GaN 功率器件和传统Si MOSFET 的一个明显的区别[41]。  2.2.2 GaN 功率器件的反向特性 
+从图2-2 中可以看出，传统Si MOSFET 在Vgs 为0 时，有一个反向电压Vds。这是由于Si MOSFET 的内部由于制造工艺的原因存在一个固有的体二极管，当电路中的电流反向经过功率器件时，电流会通过器件内部的体二极管续流，由于体二极管内部存在少数载流子，因此器件存在反向恢复电荷。这限制了Si  MOSFET 的开关速度，因此决定了传统Si MOSFET 不能应用于高频场合。而 GaN 功率器件的机制则与传统Si MOSFET 不同，GaN 功率器件是对称结构，所以不存在体二极管，可以直接在GaN 功率器件内部的沟道里进行反向传导[46]。 GaN 功率器件的等效模型如下图2-3 所示。 
+D
+Cgd
+G Cgs
+S
+Cds
+ 
+图2-3 GaN 功率器件等效模型 
+Chart 2-3 Equivalent model of GaN power device 
+增强型GaN 功率器件反向导通的原理是：当器件的栅极驱动信号尚未建立时，GaN 功率器件的栅极输入电压Vgs 为零，电流从源极流向漏极时分别给电容
+12 
+
+≦ 26 ≧
+2 基于GaN 的本质安全型有源箝位反激变换器原理 
+Cgs 和Cgd 充电[31]。因此当栅源极电压达到功率器件的阈值电压VTH（ON）时，GaN 功率器件就会开始反向导通。其导通电压比Si MOSFET 的反向导通导通电压高[42]。正是因为GaN 功率器件的反向导通电压高，所以GaN 功率器件的反向导通损耗也会比Si MOSFET 的反向导通损耗高。在导通过程中，GaN 功率器件正向导通和反向导通都可以视作一个等效电阻；当GaN 功率器件关断时，反向导通可以看作一个可变二极管和一个漏源等效电阻Rds(on)的串联。因此，GaN 功率器件的反向导通特性与Si MOSFET 的反向导通特性并不相同[47]。 
+将传统Si MOSFET 与GaN 功率器件的反向导通特性进行对比，可知其反向导通示意图如图2-3 所示。对比GaN 功率器件和Si MOSFET 的正向导通A、反向导通B 以及在关断的情况下的反向导通C 的情况[48]。 
+E-mode GaN D
+A:Gate-ON B:Gate-ON C:Gate-OFF
+G G G
+S D
+S D
+S
+Rds(on) Rds(on)
+VTH+Vgs(off) Rds(on)
+Si MOSFET
+D G
+S D
+G
+S D
+G
+S
+图2-4 GaN 器件和Si MOSFET 等效示意图 
+ 
+Chart 2-4 Equivalent schematic diagram of GaN device and Si MOSFET 
+2.3 本安防爆系统的构成及特点(Composition and Characteristics  of Intrinsically Safe Explosion-proof System) 
+根据本质安全型开关电源的类型和其适应场景，可将其分为四种类型[49]。第一种如下图所示。 
+供电系统
+安全环境
+关联设备(安
+全栅)
+现场本安设
+备
+危险环境
+图2-5 本质安全防爆电源结构一 
+Figure 2-5 The first structure of intrinsically safe power supply 
+ 
+图2-5中的供电系统因为处在安全的环境中，所以可以是交流或者直流供电。
+13 
+
+≦ 27 ≧
+能源动力硕士专业学位论文 
+安全环境中的供电系统通过关联设备（安全栅）连接到危险环境中的现场本安设备，通过这个安全栅对危险环境中现场本安设备中的能量进行限制，通过这样的措施，能够使现场本安设备在危险环境中也不会被引燃而发生爆炸。而现场本安设备因为处在危险的环境中，所以需要依据本安防爆设计的要求进行设计，满足本安性能。但是由于安全栅的使用会限制本安设备的距离，所以这种结构一般使用在供电系统与危险环境较近的场合中。 
+AC/DC本安电
+源
+安全环境
+直流本安
+现场本安设备
+危险环境
+图2-6 本质安全防爆电源结构二 
+Figure 2-6 The second structure of intrinsically safe power supply 
+ 
+上图结构二中的供电系统为AC/DC 本安电源，其本安电源输出端的保护电路模块可使其输出本质安全的直流电。因为该本安电源置于安全的环境中，所以不需要额外使用隔爆外壳保护，仅仅使用普通外壳即可。这种本安电源输出的功率一般小于20W。由于如果长距离传输，会存在线路的压降和线路的损耗等问题，所以第二种结构同样不适用于长距离传输的场合。因此该结构也一般在供电系统与危险环境较近的场景下。例如石油化工行业的工控防爆。 
+直流本安
+隔爆电缆
+供电系统AC 安全环境
+AC/DC本安电
+源
+危险环境
+图2-7 本质安全防爆电源结构三 
+现场本安设备
+ 
+Figure 2-7 The third structure of intrinsically safe power supply 
+第三种结构如图2-7 所示，供电系统采用的是非本安交流电，经过隔爆电缆连接到危险环境中的本安电源中。因为本安电源处于危险环境中，所以需要额外添加隔爆外壳来防止发生爆炸。最后输出端经过双重保护电路模块，输出本安直流电。这种结构与第二种结构的不同在于该种结构的本安电源放置于危险环境中，所以需要外加隔爆外壳，但是由于就处于危险环境中，所以供电系统和现场本安设备可以相距很远，中间用隔爆电缆连接即可。 
+14 
+
+≦ 28 ≧
+安全环境供电系统
+AC
+2 基于GaN 的本质安全型有源箝位反激变换器原理 
+直流
+危险环境
+隔爆电缆
+AC/DC本安电源
+一次本安电源
+本安
+DC/DC DC/DC
+二次本安电源 DC/DC
+图2-8 本质安全防爆电源结构四 
+现场本安设备
+现场本安设备
+现场本安设备
+Figure 2-8 The fourth structure of intrinsically safe power supply 
+ 
+上图为第四种本安防爆结构，是属于在第三种结构上的延展，适合于分布式监测系统，结构四和三的区别在于在AC/DC 本安电源后增添了一级DC/DC 的二次本安电源，即把AC/DC 本安电源的直流输出转化为另一种本质安全的直流输出，二次本安电源一般安装于一次本安电源或者在蓄电池之后，因其特点，可以在一次本安电源之后接多个二次本安电源，满足不同功率与电压等级的要求。这种结构一般应用在煤矿井下的检测监控系统[50]。 
+本文设计的本安电源采用一次本安结构。 
+2.4 本安电源的性能指标和其限能保护方式(Performance Index of  Intrinsically Safe Power Supply and Energy Limiting Protection  Mode) 
+2.4.1 本安电源的性能指标 
+一次本安电源一般是将输入的交流电转变为输出直流电，称作AC/DC 电源，因其输出本安而输入非本安，所以常常将其设计成隔爆兼本安型，在一些文献中也会将其称作输出型本质安全电源。从技术规范的角度看，在煤矿井下工作的一次本质安全电源需要满足以下的性能指标[49]： 
+（1）输出需要限能保护 
+一次本安电源的交流输入侧并非本质安全型，输出为本安型。功率较小的本安电源不需要添加额外的保护电路。但是对于功率较大的本安电源，由于其输出端的能量也比较大，所以需要额外添加过流、过压以及短路等保护电路来使其达到本质安全的要求。 
+（2）保护需要多重化 
+按照GB 3836.4-2010，本质安全设备被分为ia，ib 两个等级。在煤矿井下的
+15 
+
+≦ 29 ≧
+能源动力硕士专业学位论文 
+本质安全设备基本上都属于“ib”等级。对于这种等级的设备，保护电路需要双重化。 
+（3）小体积 
+由于本安电源需要额外的隔爆外壳，而隔爆外壳比较厚重，所以一次本安电源需要高功率密度以及模块化。方便携带。 
+（4）高效率 
+由于GB 3836.4-2010 对于本质安全型设备的限制，所以一次本安电源的功率会被火花电压所限制，因此为了提高本安电源的利用率，应选择高开关频率、高效率的一次本安电源。 
+（5）其他要求 
+本质安全电源在满足输出本安的前提条件下，还应该尽可能增大本安电源的输出功率。 
+2.4.2 本安电源的限能保护模式 
+在一次本安电源输出端短路后，根据输出端的短路电流特性，限能模式可分为截流型、减流型以及恒流型[52-54]。如下图2-9 所示。 
+图2-9（a）为截流型，截流型保护主要是在变换器发生过流或者短路故障后直接将输出端断开，使输出端电流为零。 
+图2-9（b）为减流型，当输出端出现故障后，将电流减小到一个低于设定值的较小数值。一般为过流保护设定值的1/3~1/5，减流型在带负载的能力以及输出端保护速度等方面的能力都强于恒流型保护方式，但是由于其输出端电流仍未减小到零，所以依旧存在一定的隐患[50]。 
+图2-9（c）为恒流型，这种保护方式的工作原理是在电源的输出端发生输出过压、过流或者短路故障时，将火花电流限制在额定电流值附近。恒流型保护方式具有较强的抗干扰特性，但是由于其固有的特点，所以存在效率低、动作慢和发热严重等缺点。 
+三种保护电路中，截流型保护电路凭借其动作快、保护性能好等优点，常常在大功率输出的电源场合中使用。但是相对于减流型和恒流型的保护模式，电路更为复杂，而且需要额外添加自恢复电路。但是截流型保护电路能够通过调节放电时间来降低火花放电能量，从而能够适当的增高本质安全型开关电源的输出功率，因此适合于大功率电源的应用场合。所以本文采用截流型的保护方式来作为本安电源的保护方式。 
+16 
+
+≦ 30 ≧
+2 基于GaN 的本质安全型有源箝位反激变换器原理 
+Vo Vo Vo
+Io  (c)恒流型 0 Io(b)减流型 0 Io
+(a)截流型 0
+图2-9 三种保护方式示意图 
+Figure 2-9 Schematic diagram of three protection modes 
+此外，还可以将保护模式分为前端保护和后端保护两种保护模式。对于前端
+保护，其工作原理是通过控制变换器主电路的功率器件，当检测到故障信号后，
+传输控制信号让变换器的功率器件关断实现限能保护，但是因为前端保护模式只
+切断了本安电源的能量，并未切断输出端储能元件的能量释放路径，增加了易燃
+易爆混合气体被引燃的可能，不适用于本安电源输出功率的提高[50]。下图所示是
+前端保护模式。 
+Ro Co
+T
+Vin
+保护检测 S
+及驱动电
+路
+ 
+图2-10 前端保护模式 
+Figure 2-10 Front-end protection mode 
+Ro Q Co
+T
+Vin
+保护检测及驱动电路
+S
+  图2-11 后端保护模式 
+Figure 2-11 Back-end protection mode 
+除前端保护外，还有一种后端保护模式。其工作原理是在输出端接保护模块，
+与前端的主开关管S 相互独立互相不干扰，保护电路的控制信号驱动的是截流
+17 
+
+≦ 31 ≧
+能源动力硕士专业学位论文 
+开关管Q，后端保护模式仅仅切断电源输出端和负载之间的连接通道，前端电源
+正常工作，而且本安电源的启停问题也无需考虑。后端保护可以同时切断输出端
+的储能元件以及本安电源向短路处释放能量的通道，因此如果短路保护的动作时
+间足够短，就可以达到良好的限能效果，提高本安电源的功率[50]。 
+经过以上的分析可得，相比较于前端保护的模式，后端保护在安全性、功率
+提高等方面都存在十分显著的优势。因此，本文对基于GaN 的本质安全型有源
+箝位反激变换器采用后端截流型保护的模式，能够有效提高其本安输出功率。 
+2.5 有源箝位反激变换器的基本原理分析(Basic Principle of 
+Active-clamp Flyback Converter) 
+2.5.1 有源箝位反激变换器基本拓扑结构 
+有源箝位反激根据辅助管位置的不同可分为高边箝位和低边箝位两种拓扑
+结构[55]，如图2-12 所示。辅助开关管S2 和一个箝位电容Cc 构成有源箝位电路，
+用于将变压器漏感的能量回收再利用。 
+Ro Co D3
+Ns T Np
+Lm
+iLm
+iLr
+Cs
+Lr
+Cc Vcc
+ic
+D2 Vin
+S2
+ 
+Ro Co D3
+(a)高边有源箝位反激拓扑  Ns
+Cr
+T Np
+D1
+iLm Lm
+iLr
+S1
+Lr
+Cc
+ic Vcc Vin
+ 
+(b)低边有源箝位反激拓扑  Cr
+D1 S1 Cs D2
+S2
+图2-12 有源箝位反激变换器拓扑图 
+Figure 2-12 Topology diagram of active-clamp flyback converter 
+由上图可知，高边有源箝位和低边有源箝位的拓扑不一样，主要区别有以下
+18 
+
+≦ 32 ≧
+几点： 
+2 基于GaN 的本质安全型有源箝位反激变换器原理 
+（1）箝位电路的结构不同。高边有源箝位拓扑是将一个N 沟道的功率器件与一个箝位电容Cc 串联，再将二者共同并联在电源的变压器两端，而低边有源箝位拓扑则是将一个P 沟道的功率器件与箝位电容Cc 进行串联，再将其共同并联在主开关管S1 的两端[83]。 
+（2）箝位电容电压Vcc 不同。根据伏秒平衡原理，得到高边有源箝位电路中的箝位电容电压为： 
+ 
+V cc
+=
+N V
+ps
+o
+L m
++
+L m
+L r
+ 
+(2.1) 
+其中Nps 为变压器原副边匝比，Vo 为输出电压值，Lm 和Lr 分别为变压器励
+磁电感和漏感。 
+同理，低边有源箝位电路中的箝位电压为： 
+ 
+V cc
+=
+N V
+ps
+o
+L m
++
+L m
+L r
++
+V in
+ 
+(2.2) 
+（3）辅助管S2 驱动电路不同。高边箝位和低边箝位电路选择的不同，其辅
+助管S2 的驱动电路也不相同。对于高边箝位拓扑，由于主功率开关管S1 和辅助管S2 的驱动电压信号不能共地[56]，且半桥拓扑驱动上管时需要额外添加自举电路。所以高边箝位电路的驱动需要添加一个隔离驱动芯片加上自举电路来进行驱动[57]。而低边箝位电路的驱动电路相对简单，主管和辅助管的驱动信号可以共地，因此不需要额外添加隔离驱动芯片。 
+考虑到如果使用低边箝位时输入电压过高导致需要选取耐压很高的箝位电容Cc，且N 沟道的功率器件应用更加广泛，因此采用高边箝位拓扑作为本文设计的有源箝位反激变换器拓扑。 
+2.5.2 有源箝位反激变换器的电流工作模式 
+有源箝位反激变换器有三种工作模式，分别为电流连续模式（CCM）、临界连续模式（CrCM）模式以及电流断续模式（DCM）。以下本文对三种工作模式进行简单的叙述[58]。 
+（1）电流连续模式（CCM） 
+图2-13 为CCM 模式下的有源箝位反激变换器励磁电感电流ILm和漏感电流 ILr 的波形图，主开关管S1 的零电压开通（ZVS）是通过漏感上的电流ILr 和主开关管S1 上的寄生电容发生谐振来抽取其上的电荷使主开关管S1 两端的电压降为零来实现的。 
+19 
+
+≦ 33 ≧
+能源动力硕士专业学位论文 
+I Ia1
+im
+Ts Ton 0 ir
+Ir_min
+  图2-13 CCM 模式电流波形图 
+Figure 2-13 Current waveform of CCM mode 
+该模式实现零电压开通的条件为： 
+(2.3)    2 ds_s1 C V r
+ 2
+Lr_min 2 L I r
+1  
+设定励磁电流的斜坡中心值为Ia1，则CCM模式下励磁电感电流平均值Idc_ccm
+为： 
+(2.4)    a1 I = dc_ccm I
+ 
+CCM 模式下励磁电感电流的有效值Irms_ccm 是： 
+(2.5)    a1 I  t dt 2)
+on
+I 
+T
++ I
+2
+ −
+dc_ccm I(
+on T
+0
+
+s
+1
+T
+= rms_ccm I
+ 
+（2）临界连续模式（CrCM） 
+I Ia2
+im
+Ts Ton 0 ir
+Ir_min
+ 
+图2-14 CrCM 模式电流波形图 
+Figure 2-14 Current waveforms of CrCM mode 
+图2-14 为有源箝位反激变换器CrCM 模式的励磁电感电流ILm 和漏感电流
+ILr 波形图，由于在该模式下的励磁电感电流ILm 并没有反向，所以实现该模式零
+电压开通（ZVS）的条件与CCM 模式大致相同。 
+20 
+
+≦ 34 ≧
+2 基于GaN 的本质安全型有源箝位反激变换器原理 
+在CrCM 模式下的励磁电流平均值Idc_crcm 为： 
+(2.6)    a2 I = dc_crcm I
+ 
+在CrCM 模式下的励磁电流有效值Irms_crcm 为： 
+(2.7)    a2 I 
+2
+t dt
+)
+on
+I 
+T
++ I
+2
+ −
+dc_crcm I( on T
+0
+
+s
+1
+T
+= rms_crcm I
+ 
+（3）电流断续模式（DCM） 
+im
+I Ia3
+Im_min
+Ts Ton 0 Ir_min ir
+ 
+图2-15 DCM 模式电流波形图 
+Figure 2-15 Current waveforms of DCM mode 
+图2-15 为有源箝位反激变换器DCM 模式的励磁电感电流ILm和漏感电流ILr
+波形图。在该模式下，漏感电流ILr 与励磁电感电流ILm 一起参与和主开关管的寄
+生电容Cr 的谐振，两者一起将其上的电荷抽取到零，实现零电压开通。其实现
+开通的条件为： 
+(2.8)    2 ds_s1 C V r
+ 2
+Lr_min L I r
+2
+1 + 2
+Lm_min I m L 2
+1  
+双向电流模式下励磁电流的平均值Idc_dcm 为： 
+(2.9)    a3 I = dc_dcm I
+ 
+双向电流模式下励磁电流的有效值Irms_dcm 为： 
+(2.10)    a3 I  t dt 2)
+on
+I 
+T
++ I
+2
+ −
+dc_dcm I( on T
+0
+
+s
+1
+T
+= rms_dcm I
+ 
+根据以上的分析可以得出，在占空比为定值的情况下，双向电流DCM 模式
+与其他两种模式相比，励磁电流的有效值和平均值均最小，且满足零电压开通条
+件的负电流也最小[59]。对开关管的电流应力要求也最小；因此双向电流DCM 模
+式相比于其他两种模式有一定的优势。且在高频的情况下，由于一个周期的时间
+过短，仅凭漏感中的能量不足以实现主开关管的零电压导通（ZVS），因此本文
+的有源箝位反激变换器选用双向电流DCM 模式。 
+21 
+
+≦ 35 ≧
+能源动力硕士专业学位论文 
+2.5.3 有源箝位反激变换器双向电流模式基本原理分析 
+有源箝位反激电路有互补和非互补两种模式[60-63]，其中非互补适合在轻载工
+作时减少开关损耗和循环能量，而互补模式适合重载和开关频率高的场合[64]。本
+文的基于GaN 的本质安全型有源箝位反激变换器的开关频率高达900kHz，因此
+本文采用互补模式进行控制[65]。而CCM 模式的励磁电流ILm 不能反向，无法和
+漏感Lr 一起参与到和主开关管寄生电容的谐振中，可能导致需要在电路中添加
+额外的电感来抽取主开关管的寄生电容。而双向电流模式可以让励磁电感Lm 和
+漏感Lr 一起与寄生电容谐振，抽取其上的电荷[66]。因此本文采用双向电流DCM
+模式。以下本文对有源箝位反激变换器的双向电流模式进行简要的介绍。 
+为了简化分析，首先需要对电路作出如下假设： 
+1)励磁电感Lm 和漏感Lr 上储存的能量可以实现主开关管S1 零电压开通[22]。 
+2)箝位电容Cc 的容值足够大，使其与漏感Lr 的谐振周期远大于变换器的开
+关周期。 
+3)变压器的原副边匝比为Nps，开关管的体二极管以及输出端二极管均为理
+想二极管。 
+4)励磁电感Lm 的参数远大于漏感Lr 的参数。 
+双向电流模式的有源箝位反激电路可以分为8 个工作时区，每个时区的详细
+工作原理如下所示[67-70]。 
+（1）第一阶段：T0~T1 
+Vgs
+ILm
+ILr
+Vcc
+Ro Co
+id
+D3 Ns
+T
+Np
+Lm iLm
+ic
+iLr
+D2
+S2
+Cs
+Lr
+Cc Vcc
+Vin
+Vds_s1 Cr D1 S1
+Id
+t   T1 T0
+(a)阶段一等效电路图                          (b)阶段一电路波形图 
+图2-16 第一阶段等效电路及波形图 
+Figure 2-16 Equivalent circuit and waveforms diagram of the first stage 
+第一阶段电流回路如上图所示。从图中可以看出，在第一阶段主开关管S1 导
+通，辅助管S2 关断。此时励磁电感上的励磁电流ILm 与漏感电流ILr 相等，并一
+同近似线性上升。因为二极管的反向截止，所以这一阶段能量不能从原边传输到
+22 
+
+≦ 36 ≧
+2 基于GaN 的本质安全型有源箝位反激变换器原理 
+副边，副边的负载由输出电容Co 供电[71]。此阶段的电流关系为： 
+(2.11)   ) 0 t − t(
+m
+in
+L
+V +( ) 0
+t
+Lm i =( ) t
+Lr i
+=( ) t
+Lm i
+ 
+第一阶段在T1 时刻结束，主管S1 关断，励磁电感电流ILm 上升到峰值。此
+时变压器原边的励磁电感电流的数值为： 
+(2.12)   ( ) 0 t Lm i +
+r L
+V DT +
+in
+m L
+= Lm_peak I
+ 
+（2）第二阶段：T1~T2 
+S1 Vgs
+ILm
+ILr
+Vcc
+Ro Co
+id
+D3 Ns
+T
+Np
+Lm iLm
+ic
+iLr
+D2
+S2
+Cs
+Lr
+Cc Vcc
+Vin
+Vds_s1 Cr D1 S1
+Id
+  t
+T2 T1
+T0
+(a)阶段二等效电路图                          (b)阶段二电路波形图 
+图2-17 第二阶段等效电路及波形图 
+Figure 2-17 Equivalent circuit and waveforms diagram of the second stage 
+上图为第二阶段的等效电路及波形图。在此阶段开始主管S1 断开，励磁电
+感电流ILm 给主管的寄生电容Cr 充电，给辅助管S2 的寄生电容Cs 放电。此阶段
+时间很短，因此产生一个近似线性的充放电特性。主管两端电压Vds_s1 线性上升
+至最大值Vin+nVo[72, 73]，辅助管S2 上的电压从Vin+nVo 被放电至零。在第二阶段，
+副边的二极管仍未导通。其导通条件为： 
+(2.13)    o V 
+( ) t
+ds_s2 ps
+V
+N
+− cc V
+ 
+（3）第三阶段：T2~T3 
+图2-18 为第三阶段的等效电路和波形图，此阶段为死区延续阶段。辅助管
+S2 上的寄生电容放电完全后由其上的体二极管续流，励磁电感电流ILm 给箝位电
+容Cc 充电。 
+23 
+
+≦ 37 ≧
+能源动力硕士专业学位论文 
+S1 Vgs
+ILm
+ILr
+Ro Co
+id
+D3 Ns
+T
+Np
+Lm iLm
+iLr
+D2 Cs
+Lr
+Cc Vcc
+Vcc ic
+S2
+Vin
+Vds_s1 Cr D1 S1
+Id
+  t
+T3 T2 T1
+T0
+(a)阶段三等效电路图                        (b)阶段三电路波形图 
+图2-18 第三阶段等效电路及波形图 
+Figure 2-18 Equivalent circuit and waveforms diagram of the third stage 
+此阶段的漏感电流ILr 的计算公式为[74, 75]： 
+(2.14)    t  0( )cos 2 t
+Lr i
+=( ) t
+Lr i
+ 
+其中： 
+(2.15)    r C)
+m L
+1
++ r L(
+= 0
+ 
+（4）第四阶段：T3~T4 
+S2 S1 Vgs
+ILm
+Vcc
+ILr
+Ro Co
+id
+D3 Ns
+T
+Np
+Lm iLm
+ic
+iLr
+D2
+S2
+Cs
+Lr
+Cc Vcc
+Vin
+Vds_s1 Cr D1 S1
+Id
+  t
+T4 T3 T2 T1
+T0
+(a)阶段四等效电路图                          (b)阶段四电路波形图 
+图2-19 第四阶段等效电路和波形图 
+Figure 2-19 Equivalent circuit and waveforms diagram of the fourth stage 
+上图为第四阶段的等效电路和波形图。在此阶段，辅助管S2 实现零电压开
+通。励磁电感Lm 以及漏感Lr 继续给箝位电容Cc 充电，直至到箝位电容电压Vcc
+上升至能够使副边二极管D3 导通，此阶段结束 [76, 77]。 
+24 
+
+≦ 38 ≧
+2 基于GaN 的本质安全型有源箝位反激变换器原理 
+（5）第五阶段：T4~T5 
+S2 S1 Vgs
+ILm
+ILr
+Vcc
+Ro Co
+id
+D3 Ns
+T
+Np
+Lm iLm
+ic
+iLr
+D2
+S2
+Cs
+Lr
+Cc Vcc
+Vin
+Vds_s1 Cr D1 S1
+Id
+  t
+T5 T4 T3 T2 T1
+T0
+(a)阶段五等效电路图                          (b)阶段五电路波形图 
+图2-20 第五阶段等效电路和波形图 
+Figure 2-20 Equivalent circuit and waveforms diagram of the fifth stage 
+在此阶段开始，箝位电容上的电压值Vcc 上升至nVo，因此副边二极管导通。
+箝位电容Cc 和漏感Lr 串联谐振，励磁电感Lm 通过变压器给负载Ro 和输出滤波
+电容Co 传递能量，不参与原边谐振。此阶段的漏感电流ILr 计算公式为： 
+(2.16)    t  r
+sin c
+s L
+C( )) 4 t
+cc V − o N V ps
+( + t  r
+( )cos 4
+t
+Lr i
+=( ) i t r
+ 
+其中： 
+(2.17)    c L C 1
+r
+= r
+ 
+（6）第六阶段：T5~T6 
+S2 S1 Vgs
+ILm
+Vcc
+ILr Ro
+id
+C
+o D3 Ns
+T
+Np
+Lm iLm
+ic
+iLr
+D2
+S2
+Cs
+Lr
+Cc Vcc
+Vin
+Vds_s1 Cr D1 S1
+Id
+  t
+T5T6 T4 T3 T2 T1
+T0
+(a)阶段六等效电路图                         (b)阶段六电路波形图 
+图2-21 第六阶段等效电路和波形图 
+Figure 2-21 Equivalent circuit and waveforms diagram of the sixth stage 
+25 
+
+≦ 39 ≧
+能源动力硕士专业学位论文 
+上图为第六阶段的等效电路和波形图。此阶段励磁电感电流ILm 下降到零后
+反向继续增大直至与漏感电流ILr 相遇，而后两者共同与箝位电容Cc 谐振。此阶
+段励磁电感电流ILm 的计算公式为： 
+(2.18)   ) 2 t − t( o
+N V ps
+m L
+−
++( ) 2
+t
+Lr i
+=( ) t
+Lm i
+ 
+（7）第七阶段：T6~T7 
+下图为第七阶段的等效电路和波形图。在此阶段，辅助管S2 关断。励磁电
+感电流ILm 和漏感电流ILr 共同与主开关管上的寄生电容Cr 谐振，反向抽取Cr 上
+的电荷，使主开关管S1 上的电压从Vin+nVo 降至零，为实现零电压开通提供了必
+要的条件。 
+S2 S1 Vgs
+ILm
+ILr
+Ro Co
+id
+D3 Ns
+T
+Np
+Lm iLm
+iLr
+D2
+Lr
+Cs Cc
+Vcc
+Vcc ic
+S2
+Vin
+Vds_s1 Cr
+D1
+S1
+Id
+ 
+t T5T6T7 T4 T3 T2 T1
+T0
+(a)阶段七等效电路图                          (b)阶段七电路波形图 
+图2-22 第七阶段等效电路和波形图 
+Figure 2-22 Equivalent circuit and waveforms diagram of the seventh stage 
+此阶段的漏感电流ILr 的计算公式为： 
+(2.19)    t  0
+cos −( ) 6
+t
+Lr i − t  0
+sin m L
+r C
++ r L
+o
+N V ps
+= −( ) t
+Lr i
+ 
+（8）第八阶段：T7~T8 
+图2-23 为变换器一个周期的最后一个阶段。在此阶段，主开关管S1 上的寄
+生电容Cr 的电荷已经谐振到零。由于电感电流不能突变的原则，因此励磁电感
+电流ILm 和漏感电流ILr 继续反向流动，通过主开关管S1 上的体二极管续流，直
+至主开关管S1 开通，电感电流正向流动。主开关管S1 需要在励磁电感电流正向
+流动之前开通，不然励磁电感会重新给主开关管S1 上的寄生电容Cr 充电，使其
+无法实现零电压开通（ZVS）。 
+26 
+
+≦ 40 ≧
+2 基于GaN 的本质安全型有源箝位反激变换器原理 
+S1 S2 S1 Vgs
+ILm
+ILr
+Ro Co
+id
+D3 Ns
+T
+Np
+Lm iLm
+iLr
+D2 Cs
+Lr
+Cc Vcc
+Vcc ic
+S2
+Vin
+Vds_s1 Cr D1 S1
+Id
+ 
+t T5T6T7T8
+(a)阶段八等效电路图                          (b)阶段八电路波形图  T4
+T3 T2 T1
+T0
+图2-23 第八阶段等效电路和波形图 
+Figure 2-23 Equivalent circuit and waveforms diagram of the eighth stage 
+在此阶段漏感电流ILr 的表达式为： 
+(2.20)   ( ) 7 t Lr i + t
+m L in
++
+V
+r L
+=( ) t
+Lr i
+ 
+在此之后，变换器进入下一个周期，如图2-24 所示。 
+S1 S2 S1 Vgs
+ILm
+ILr
+Ro Co
+id
+D3 Ns
+T
+Np
+Lm iLm
+iLr
+D2 Cs
+Lr
+Cc Vcc
+Vcc ic
+S2
+Vin
+Vds_s1 Cr D1 S1
+Id
+ 
+t T5T6T7T8
+T4 T3 T2 T1
+T0
+(a)等效电路图                          (b)电路波形图 
+图2-24 变换器等效电路和波形图 
+Figure 2-24 Equivalent circuit and waveforms diagram of converter 
+除DCM 模式外，还有单向电流CCM 模式和CrCM 模式。但是由于CCM
+模式需要额外添加谐振电感[81]。所以本文所设计的变换器采用双向电流DCM 模
+式，对其他工作模式并不过多赘述。综上所述，本文所设计的两种有源箝位反激
+变换器均采用互补的DCM 模式，保护电路采用后端保护模式。 
+ 
+ 
+27 
+
+≦ 41 ≧
+能源动力硕士专业学位论文 
+2.6 有源箝位反激的本安特性分析(Analysis of Output Intrinsically  Safe Performance of Active-clamp Flyback Converter) 
+反激式开关电源的输出端有着大滤波电容，火花放电的主要能量集中变压器副边区域。因此本文从变压器的输出端短路引起的火花放电来分析。本小节主要对双向电流DCM 模式下副边的能量传输进行分析，得到短路情况下的最大释放能量。根据国标GB3836.4 中描述的电容电路临界点燃曲线，从最小点燃能量方面进行非爆炸评价。 
+2.6.1 有源箝位反激变换器的双向电流模式能量传输过程分析 
+输出截流型有源箝位反激变换器的示意图如图2-24 所示。其中Q 是截流开关管，RL 为副边短路时的等效短路电阻。副边电流工作于DCM 模式，因此本文仅对副边的DCM 模式进行分析。输入电压Vin 的范围为[Vinmin，Vinmax]，负载电阻Ro 的范围为[Romin，Romax]。 
+双向电流模式的有源箝位反激变换器的副边电流Id 和副边电压Vo 波形如图 2-25 所示。开关周期为T；S1 导通时间为Ton；S1 关断时间为Toff；开关频率为 Fsw。图中，Ipp 是变换器原边励磁电感电流ILm 的峰值电流；Isp 是副边电流Id 的峰值电流；Vcomax 为输出电容Co 的最大电压值；Vcomin 为输出电容Co 的最小电压值；Vpp 是输出电压纹波。 
+Lr
+Vcc
+Vin
+Cc
+Cs S2
+iLr D2
+Lm iLm
+ic S1
+Np D1
+T Cr
+Ns
+D3 Co
+Q
+RL
+保护检测及驱动电路
+图2-25 输出本安型有源箝位反激变换器原理图 
+Ro  
+Figure 2-25 Schematic diagram of output intrinsically safe active-clamp flyback converter  变换器副边电流Id 波形大致可分为5 个阶段，在T2~T3 阶段之间上升到峰值
+Isp，副边电流Id 的电流波形图如图2-26 所示。 
+（1）第一阶段：T0~T1 
+在此阶段开始，主开关管S1 导通。励磁电感电流ILm 和漏感电流ILr 一起线
+28 
+
+≦ 42 ≧
+2 基于GaN 的本质安全型有源箝位反激变换器原理 
+性上升，在T1 时刻上升到其最高值。 
+Vgs
+Ton Toff Ton
+ILm
+ILr
+Id
+Isp
+Io
+uc
+Vo Vpp VComax
+VComin
+  t
+T6 T5 T4 T3
+td T2 T1 T0
+图2-26 副边电流Id 和电压Vo 波形 
+Figure 2-26 Waveforms of secondary current Id and voltage Vo  
+（2）第二阶段：T1~T2 
+在此阶段开始，主开关管S1 关断，励磁电感Lm 给主开关管的寄生电容Cr、
+辅助管S2 的寄生电容Cs 以及箝位电容Cc 充电。直到T2 时刻，励磁电感给箝位
+电容充电至使其电压Vcc 上升至能够让副边二极管D3 导通，副边电流Id 和副边
+电压Vo 开始上升。 
+（3）第三阶段：T2~T3 
+在该阶段开始，励磁电感Lm 开始给副边传递能量，励磁电感电流ILm 下降到
+零后方向反向，在T3 时刻与漏感电流ILr 重合。副边电流Id 先升后降，在T3 时
+刻下降至零。输出电容Co 上的电压与副边电流Id 一起上升至最大值。 
+（4）第四阶段：T3~T5 
+在该阶段，输出电容上的电压Vo 继续下降。在此期间S2 关断后，励磁电感
+电流ILm 和漏感电流ILr 重合并一起抽取主开关管S1 上的寄生电容Cr 的电荷。 
+（5）第五阶段：T4~T5 
+29 
+
+≦ 43 ≧
+能源动力硕士专业学位论文 
+此阶段开关管S1 开通，励磁电感电流和漏感电流一起上升。输出电容电压
+继续下降，在T5 时刻下降到最低值Vcomin。一个周期循环完毕。 
+2.6.2 有源箝位反激变换器的输出短路释放能量 
+输出短路释放能量的多少与变换器的保护方式、短路的时刻以及负载电阻大
+小均相关。本节将对有源箝位反激变换器输出端的自然放电模式和加截流型保护
+模块的短路释放能量进行分析和比较。 
+（1）自然放电模式下的副边短路释放能量 
+由图2-25 的分析可知，双向电流模式的变换器中储存的能量在T2 和T3 时
+刻之间达到最大值，对其进行分析。 
+电感Ls 的储能为： 
+(2.21)    2 s sp L I 2
+1
+= Ls W
+ 
+其中Ls 是变压器副边等效电感，Isp 为副边峰值电流 
+输出滤波电容Co 的储能为： 
+(2.22)    2 Comax C V o
+2
+1 = Co W
+ 
+而由于Vpp 远小于Vo，可将纹波电压Vpp 忽略。因此变换器储存的最大能量
+为： 
+(2.23)    2 o C V o
+2
+1 + 2
+s sp L I
+2
+1 = Co W + Ls W = max W
+ 
+从上可知，在自然放电模式下，变换器输出端短路时，输出端储能元件所储
+存的能量全部释放至短路处。因此变换器释放于危险环境中的能量即为变换器输
+出端储能元件中所储存的能量。 
+（2）截止模式下输出短路释放能量 
+与自然放电模式相同，截止模式下输出端储能元件储存的能量在T2 和T3 时
+刻之间达到最大。因此在副边电流达到峰值Isp 时变换器的输出端发生短路最危
+险，即td 时刻。接下来本文分析该时刻输出发生短路时截止模式下输出端所释放
+的能量。 
+在分析之前，需要作出如下假设： 
+1）一个开关周期内的故障都能被及时检测，并实施保护措施。 
+2）保护电路动作延迟期间的占空比不变。 
+td 时刻输出端短路，tp 时刻截流保护电路开关动作。短路期间，其副边电路
+的等效电路如图2-27 所示。 
+30 
+
+≦ 44 ≧
+2 基于GaN 的本质安全型有源箝位反激变换器原理 
+id isec
+RL ic
+G Co uc Ls
+ 
+图2-27 输出短路时副边等效电路  
+Figure 2-27 Equivalent circuit of secondary side in case of output short circuit 
+根据上图可列出如下回路方程 
+(2.24)    c i + sec i = d i
+ 
+(2.25)    sec dt di s L = c u
+ 
+(2.26)    c dt du o C = − c i
+ 
+(2.27)    L c
+R
+u
+=
+d
+i  
+根据上节的分析可知，td 时刻输出短路时，电容电压uc 的数值为VComax，副
+边电感电流isec 的数值为Isp，由于isec 远小于id，可推出输出滤波电容的瞬时电
+压为： 
+(2.28)    o
+d
+R C t t −
+L
+−
+e Comax V =( ) u t c
+ 
+由上式可知，随着时间t 增加，电压uc 从VComax 指数值减小。 
+副边电感电流isec 随时间变化为： 
+(2.29)    dt( ) u t
+s L
+c
+d
+t
+t − sp I =( ) t
+sec i
+ 
+由于本文选择后端截流型的保护模式，在tp 时刻保护电路接收到信号后进行
+动作关断截流开关管Q，储能元件中的能量被切断传递路径后停止释放。因此从
+输出端短路开始，到截止保护电路动作。副边电感释放的能量为： 
+(2.30)   ( ) p t 2
+s sec L i
+2
+1 − 2
+sp L I s
+2
+1 = Ls ` W
+ 
+输出电容Co 释放的能量为： 
+(2.31)   ( ) p t 2
+c
+C u o
+2
+1 − 2
+Comax C V o
+2
+1 = Co ` W
+ 
+因此在该模式下，变换器输出端向短路处释放的最大火花能量为： 
+(2.32)    Ls ` W + Co ` W = max ` W
+ 
+将式(2.24)、式(2.30)、式(2.31)以及式(2.32)代入式子(2.33)中可得输出短路释
+31 
+
+≦ 45 ≧
+能源动力硕士专业学位论文 
+放能量为： 
+ (2.33) ) dt o
+d
+R C t t −
+L
+−
+V e o
+s
+1
+L
+p
+d
+t
+t
+ −
+sp I(2
+dt o
+d
+R C t t −
+L
+−
+V e o
+s
+1
+L
+p
+d
+t
+t
+
+s L
+2
+1
++)
+)
+d
+o
+t
+R C −
+L
+p t 2( −
+e −(1 2
+o
+C V o
+2
+1
+=
+max `
+W  
+由上式可知，在该模式下，副边的电感峰值电流Isp 越小，输出短路释放的
+能量也就越小。一般来说，电流Isp 主要受负载电阻Ro 和输入电压Vin 的大小所
+影响。由于电流Isp 在Ro=Romin 和Vin=Vinmin 情况下取得最大值。因此，在这种情
+况下W`max 取得最大值。 
+将式(2.23)、式(2.30)、式(2.31)和式(2.32)代入式(2.33)可得： 
+(2.34)   ( ) p t 2
+c
+C u o
+2
+1
+−( ) p
+t
+2 s sec L i
+2
+1 − max W = max ` W
+ 
+根据上式可知，截止模式下释放的能量远小于自然模式下释放的能量。研究
+表明，当截止时间ts 小于RoCo 时。截止时间ts 越小，输出短路释放的最大能量
+也就越小。而目前大部分截流型保护电路的截止时间ts 的值通常在5us 以内，完
+全可以满足要求。 
+2.6.3 输出本质安全性能的非爆炸评价 
+输出本安性能主要考虑的是电源的输出端发生短路故障时，其造成电火花引
+燃易燃气体的可能性。所以将输出回路可以等效为简单电容电路来进行处理[55]。
+并根据最大能量max{W`max}对其本安输出性能进行非爆炸评价。 
+根据国标GB3836.4-2010，对于一个给定的电压VR，取安全系数k=1.5。就
+可以得到电压kVR 所对应的最小点燃电容CR，则其所对应的最小点燃电容短路
+释放能量WR 为： 
+(2.35)    2 R C V R
+2
+1
+= R W
+ 
+将max{W`max}与WR 进行比较。判断所设计的变换器的输出本质安全性能是
+否符合本安的要求。 
+查询GB3836.4 中电容电路的参考曲线，确定简单电容电路在相应的电压范
+围内最大允许电容值，并选择安全系数为1.5，根据式(2.35)计算其火花释放能量
+可得表2-2。 
+从表2-2 中可知，当本安电源的输出电压提高时，其最大允许火花释放的能
+量相应的减小，这增加了提高其输出电压的难度。此外，由式(2.33)可知，当提
+高变换器的输出电压后，输出短路释放能量也会增加，这进一步加大了提高本安
+电源输出电压的难度。查询资料可知，目前绝大部分本安电源的输出电压不超过
+18V，想要进一步提升其输出电压则需要在升高其输出电压的情况下同时减小变
+换器输出端储能元件（变压器副边等效电感、输出滤波电容）上所储存的能量。 
+32 
+
+≦ 46 ≧
+2 基于GaN 的本质安全型有源箝位反激变换器原理 
+表2-2 电容电路不同电压情况下允许最大火花释放能量 
+Table 2-2 The maximum allowable spark discharge energy under different voltage in 
+capacitance circuit 
+电压VR/V 
+12  15  18  21  24 
+最大允许电容CR/uF 
+40  16  9  6.3  4.6 
+最大允许火花释放能量
+WR/mJ  2.88  1.80  1.46  1.39  1.33 
+目前，有三种措施可以提高本安电源输出电压以及输出功率。 （1）提高变换器开关频率 
+对于输出型本质安全开关电源，电路中的器件参数需要同时满足电气性能要求以及本安性能要求。对于开关电源，输出滤波电容的大小与这两者都有着直接的关系。增大电容值可以减小输出电压纹波，使电源的电气性能指标更好，但是会导致其储存的能量变大，在短路时释放的能量增多，影响其本安性能。查阅文献可知，输出纹波电压与频率和电容值有关，在输出纹波电压一定的情况下，增加开关频率可以减小输出滤波电容值。从而减小短路时的火花释放能量。 
+（2）减小火花放电时间 
+火花放电时间与短路时的火花释放能量关系极为密切，文献表明，火花放电的时间越短，变换器短路时的火花释放能量也就越小。换言之，通过缩短保护电路的切断时间可以提高本安电源的输出电压和输出功率。 
+（3）采用虚拟软开关 
+变换器输出端短路时会产生火花电流和火花电压。借鉴软开关的思路，将两者错开一定的相位，能够减小火花能量。具体实施时，通过增加一个电感以延迟火花电流的变化，达到减小火花能量的目的。从而提高本安电源的输出电压和输出功率。 
+通过以上的分析，本文采取提高变换器开关频率的方法来提高本安电源的输出电压。通过采用有源箝位拓扑的软开关技术，以及将传统的Si MOSFET 器件替换为GaN 功率器件，将变换器的开关频率提高到900KHz，减小变换器短路时
+输出端储能元件所释放的能量，从而提高本安电源的输出电压。  2.7 本章小结(Summary) 
+本章对GaN 功率器件的基本原理进行了介绍，进而将GaN 功率器件和传统 Si MOSFET 的电气特性进行了对比，得出了GaN 功率器件在高频变换器领域的优势。接着介绍了四种本安防爆系统和其保护模式，提出了本文对基于GaN 的
+33 
+
+≦ 47 ≧
+能源动力硕士专业学位论文 
+本质安全型有源箝位反激变换器的研究。对双向电流模式的有源箝位反激变换器原理进行了简要的分析。在此之上，对其电路输出端的能量传输过程和输出端短路时释放的最大能量进行了分析。根据容性电路的临界点燃曲线，得到有源箝位反激变换器的输出本安性能的非爆炸评价判据。最后，对提高本安电源输出电压的难点以及相应的方法进行了介绍，并选择通过提高开关频率的方法来提高本安
+电源的输出电压。   
+34 
+
+≦ 48 ≧
+3 本质安全型有源箝位反激变换器的设计 
+3 本质安全型有源箝位反激变换器的设计  
+3 Design of Intrinsically Safe Active-clamp Flyback  Converter 
+3.1 设计指标(Design Index) 
+前面章节确定了本安电源的结构和保护模式，对本文所设计的有源箝位反激拓扑的原理及其非爆炸判据方法进行了分析。在此基础上，本文将对有源箝位反激变换器进行设计。其主要指标参数如下： 
+输入电压Vin：交流127V，波动范围75%~110%。 
+输出电压Vo：24V  输出电流Io：0~1A 
+开关频率Fsw：Si MOSFET 100kHz；GaN 900kHz 
+电压纹波Vpp：480mV  输出功率Po：24W  效率：＞85% 
+本文所设计的本安电源主要应用于煤矿井下，保护等级为“ib”等级。 
+3.2 本安电源功率电路参数设计(Design of Power Circuit 
+Parameters of Intrinsically Safe Power Supply)  3.2.1 高频变压器设计 
+（1）确定磁芯型号 
+变压器中最重要的部分就是磁芯，开关电源的主要使用的磁芯种类为铁氧体磁芯，而铁氧体磁芯又根据其材质分为不同的型号，不同型号磁芯的参数和适用范围也不尽相同。磁芯中存在损耗，对于软磁铁氧体，Steinmetz 总结出一个适用于工程中计算磁芯损耗的公式[82] 
+ 
+P v
+=
+C
+m
+f
+
+B
+
+ 
+(3.1) 
+从这个公式中能够了解到单位体积的磁芯损耗Pv 是开关频率f 和磁通密度
+B 的函数。其中Cm、和均为经验参数。由式(3.1)我们可知，随着开关频率的提升，磁芯的损耗也随之增加。而不同材料的磁芯在其他条件相同的情况下的磁芯损耗也不同，本文设计的基于GaN 的本质安全型有源箝位反激变换器设定的开关频率为900kHz，所以需要选取适合高开关频率的磁芯型号。市面上开关电源的主流磁芯型号为PC40[83]，但是查询TDK 公司的铁氧体磁芯的参数可知
+35 
+
+≦ 49 ≧
+能源动力硕士专业学位论文 
+PC40 磁芯在开关频率高达900kHz 时的损耗极大，不适合用作高开关频率变换器的磁芯。因此，本文选取适用于高开关频率的N49 磁芯来作为使用GaN 功率器件的变换器的磁芯。下图为在磁通密度B 为50mT 时，PC40 和N49 磁芯的损耗随开关频率变化的对比图。图中横轴为开关频率，纵轴为磁芯损耗。 
+10000 1000 Pcv(kW/m3) 100
+10
+1
+Temp.23 
+PC40
+N49
+10
+100
+Frequency(Khz)
+1000
+图3-1 铁氧体PC40 和N49 型号磁芯对比图 
+10000
+ 
+Figure 3-1 Comparison diagram of PC40 and N49 magnetic cores made of ferrite material  从图3-1 可知，在开关频率高达900kHz 时，N49 的磁芯损耗远低于PC40，
+适用于高开关频率的场合。所以，选取N49 作为GaN 功率器件变换器的磁芯是合适的。而由于使用传统Si MOSFET 设计的变换器的开关频率为100kHz，使用 PC40 磁芯即可满足要求。 
+在室温25℃时，N49 的磁芯参数为：初始磁导率
+i=
+1400
+
+25%
+，饱和磁通
+密度Bs=490mT，剩余磁通密度Br=140mT。为避免磁通饱和，本文选取Bmax 为 0.1T。 
+PC40 的磁芯参数为：初始磁导率
+i=
+2300
+，饱和磁通密度Bs=500mT，剩余
+磁通密度Br=125mT。为避免磁通饱和，本文选取Bmax 为0.1T。 
+（2）确定变压器匝比Nps 
+根据实验室现有器件，基于GaN 的变换器选取Navitas 的NV6117 和NV6115 作为变换器的功率器件，其耐压值Vds 均为650V。而Si MOSFET 选用英飞凌的 IPD60R280P7S。其耐压值Vds 为650V。则变压器匝比的最大值Npsmax 和最小值 Npsmin 分别为[84] 
+ 
+N
+psmax
+=
+V ds_s1
+V o
+36 
+−
++
+V inmax
+V f
+ 
+(3.2) 
+
+≦ 50 ≧
+3 本质安全型有源箝位反激变换器的设计 
+(3.3)   
+spike V − inmax o V
+V
+− diode V
+= psmin N
+ 
+式中Vinmax为最大输入电压，Vo为输出电压，Vf为副边整流二极管的管压降，
+Vdiode 为副边二极管的耐压值，Vspike 为可能产生的电压尖峰，设定为10V。 
+因此将两种变换器的原副边匝比Nps 都设定为3。 
+（3）计算最大占空比Dmax 
+(3.4)   )
+f V +
+)
+f V
+o V
++
+(
+o
+ps
+V
+N
+(
+ps
++ N
+inmin V = max D
+ 
+可得基于GaN 的变换器最大占空比Dmax 为0.355，基于Si MOSFET 的变换
+器最大占空比Dmax 为0.355。 
+（4）计算变压器原边电感值Lm 
+(3.5)     2
+min inmin P f V
+o
+2 max
+2
+D =
+m L  
+式中Po 为输出功率，fmin 为最小开关频率，为变换器的效率。本文选取基
+于GaN 变换器的原边电感值Lm 为30uH。基于Si MOSFET 变换器的原边电感值
+Lm 为220uH。 
+（5）计算原边电感峰值电流Ipk 
+(3.6)    inmin m
+V
+fL max
+2
+D +
+inmin V
+oP
+max D  = pk I
+ 
+由上式可得，基于GaN 变换器的原边电感峰值电流为1.39A，而基于Si 
+MOSFET 变换器的原边电感峰值电流为1.44A。 
+（6）计算原边电感电流有效值Iprms 
+(3.7)    max 3 D  
+
+2
+) inmin m
+V
+fL max
+2
+D( + 2)
+inmin V
+o P
+max D  3 (  
+
+= prms I
+ 
+由上式可得，基于GaN 变换器的原边电感电流有效值为0.45A，而基于Si 
+MOSFET 变换器的原边电感电流有效值为0.45A。 
+（7）确定磁芯尺寸 
+使用AP 法进行设计，即有： 
+(3.8)    4 3)
+max
+prms 0.0085 B I
+pk I
+m L
+( AP =
+ 
+根据AP 值，基于GaN 变换器的磁芯选取N49。其AP 值为0.313cm4，Ae
+值为64mm2。而基于Si MOSFET 变换器的磁芯选取EE25，其AP 值为0.31cm4，
+37 
+
+≦ 51 ≧
+能源动力硕士专业学位论文 
+Ae 值为40mm2。 
+（8）确定原边匝数Np 和副边匝数Ns 
+(3.9)    max f
+e
+D
+A
+inmin max
+B
+V =
+p N  
+所以基于GaN 变换器的匝数选取原副边匝数为Np=12，Ns=4。而基于Si 
+MOSFET 变换器的选取原副边匝数为Np=60，Ns=20。 
+（9）原副边绕组线径设计 
+基于GaN 变换器的原边电感电流的有效值由式(3.7)计算可得0.45A，而基于
+Si MOSFET 变换器的原边电感电流的有效值同样计算可得0.45A。则变压器原边
+导线截面积Sp 为： 
+(3.10)    400 prms I S = p
+ 
+则变压器原边导线直径dp 为： 
+(3.11)     p S 20 = p d
+ 
+变压器副边电感电流的有效值Isrms 为： 
+(3.12)   ) max D − 1 (1 3
+ps N pk I = srms I
+ 
+则变压器副边导线截面积Ss 为： 
+(3.13)    400 srms I S = s
+ 
+则变压器副边导线直径ds 为： 
+(3.14)     s S 20 = s d
+ 
+为了减小集肤效应的影响，基于GaN 变换器的变压器原边采用0.4mm 漆包
+线两股并绕，副边采用0.4mm 漆包线两股并绕。而基于Si MOSFET 变换器的变
+压器计算结果与GaN 的相近，所以两者采取同样的策略。 
+将上述计算的RM8 和EE25 的变压器参数进行设计，并分别对其电感Lm 和
+漏感Lr 进行测量，数据如图3-2 和图3-3 所示。由图可得，变压器RM8 的电感
+Lm 为30.28uH，漏感Lr 为0.97uH。变压器EE25 的电感Lm 为223.61uH，漏感Lr
+为11.726uH。经计算得变压器N49 的漏感量为电感量的3.2%，变压器EE25 的
+漏感量为电感量的5.2%。一般而言，漏感量为电感量的3%~5%，其中变压器N49
+符合要求，变压器EE25 超出范围0.2%但仍在可接受范围内。 
+38 
+
+≦ 52 ≧
+gmt
+3 本质安全型有源箝位反激变换器的设计 
+SHMSHOSA080A moiglt
+OTUA
+CEeAR
+malipA YA210243
+Huers S FTITEIS
+tne
+.t-a
+93m RO
+SHMSSHA080A
+anMRonoleomg
+GTUA
+3aA8
+2A8
+CantAan
+Hnscae 8
+Mase.0
+glipA茶 CYAJ92TO2A
+3
+Vateee.
+图3-2 变压器RM8 电感和漏感测量图 
+ 
+Figure 3-2 Measurement diagram of inductance and leakage inductance of transformer RM8 
+SHMT-SHOSA0A
+aMnonl
++311
+gan
+OTUN
+SAIB
+gano
+tnsligA YA21024
+qR-q R
+HAAra.css Cl eeres.er
+ha ttest
+w.s.ar
+琼
+HMHe
+OTUA
+A08e6 A
+eas per.0
+tnslipA茶
+03 98
+ 
+图3-3 变压器EE25 电感和漏感测量图 
+Figure 3-3 Measurement diagram of inductance and leakage inductance of transformer EE25  3.2.2 副边整流二极管的选取 
+副边整流二极管D3 两端的最大电压应力表达式为： 
+   
+V
+D _max 3
+=
+V inmax
+N ps
++
+V o
+副边整流二极管D3 上流过的峰值电流为： 
+I
+D _peak 3
+=
+V o
+2
+(1
+−
+P o
+D max
+)
+   
+(3.15) (3.16) 
+根据上式计算的副边整流二极管上流过的峰值电流和最大电压，并留有一定
+的裕量，本文选取MDD 公司制造的SK1010C，其参数为：最大重复峰值反向电
+压VRRM=150V，峰值正向浪涌电流IFRM=250A，正向压降Vf =0.8V。  3.2.3 输入整流滤波电路设计 
+(1)整流桥的选择 
+整流桥的额定电压应该根据交流最大输入电压Viacmax 来进行设定，并取两倍
+39 
+
+≦ 53 ≧
+能源动力硕士专业学位论文 
+的安全系数，整流桥的反向击穿电压VBR 应该满足： 
+(3.17)    iacmax V 1.25 2  BR V
+ 
+额定电流应该凭借最大输入平均电流进行设定，并取两倍的安全系数，整流
+桥的额定电流应该满足： 
+(3.18)    iacmin o P
+V  2  BR I
+ 
+计算结果得Viacmax＞395，IBR＞0.6A。依据实验室现有芯片，整流桥选用
+Z4DGP406L，其额定电压和电流为600V/4A。 
+(2)输入滤波电容的选择 
+输入滤波电容是Cin 是用来平滑整流后的直流输入电压，使后级的变换器得
+(3.19)  到相对平稳的直流输入。输入滤波电容Cin 可按照下式来计算：   
+) imin
+)
+2
+c t
+V
+−
+−
+f
+iacmin
+1
+2
+(
+2
+o
+V
+P
+(2
+2
+ = in C
+ 
+式中，tc 为整流桥的导通响应时间，设定为2.5ms。 
+考虑到一定的裕量，选取400V/250uF 的铝电解电容作为输入滤波电容。 
+3.2.4 箝位电容设计 
+箝位电容电压的最大直流分量为： 
+(3.20)    o N V ps + inmax V = cc_max V
+ 
+若箝位电容Cc 过大，其上的电压Vcc 基本恒定，但是系统的动态响应会变
+慢；但是若箝位电容Cc 过小，系统的动态响应快，但是其电压的纹波大。因此
+需要在其两者之间找到一个平衡点。箝位电容的计算公式如下所示： 
+(3.21)    2)
+)
+f V +
+pk
+o
+n V I
+(
+m L
+ 1.5 1 (
+s L
+= clamp C
+ 
+经上式计算后基于GaN 变换器的箝位电容选用耐压200V、容值为50nF 的
+陶瓷电容。基于Si MOSFET 变换器的箝位电容选用耐压200V、容值为150nF 的
+陶瓷电容。 
+3.2.5 输出滤波电容设计 
+开关电源的输出电压纹波也是一个很重要的指标，一般来说，电压纹波要小
+于其输出电压Vo 的2%。其次，当负载突变时，输出电压的最大下降量Vdrop 和
+最大超调量要小于输出电压的5%。由以上两个限制条件，可以得出输出滤波电
+容的计算公式： 
+40 
+
+≦ 54 ≧
+     
+3 本质安全型有源箝位反激变换器的设计 
+C o
+C o
+
+8
+rI
+f
+o
+ V o
+I t  o re
+V drop
+ESR
+
+ V o
+rI
+o
+   
+ 
+(3.22) (3.23) (3.24) 
+综上所述，基于GaN 的变换器选择两个耐压为50V、电容值47uF 的电解电
+容，而基于Si MOSFET 的变换器选择两个耐压为50V、电容值220uF 的电解电容。由此可知，相比于基于Si MOSFET 的变换器，基于GaN 的变换器的输出电容的容值有效的减小，这是由于开关频率的提高使其在每一个周期传输到副边的能量减小，所以输出滤波电容上需要储存的能量也随之减小，其所需要的容值亦跟着减小。证明通过提高开关频率来减小反激变换器输出电容的容值的方法是可行的。 
+下面将基于GaN 的变换器和基于Si MOSFET 的变换器进行对比，如表3-1 所示。 
+表3-1 两种变换器的器件型号比较 
+Table 3-1 Comparison of device types of two converters 
+  变压器  功率器件 
+副边整流二极管  主控芯片  驱动芯片  箝位电容 
+输出滤波电容 
+基于GaN 变换器 
+N49  型号RM8 
+NV6115、NV6117 
+SK1010C  UCC28780  NCP51530  200V、50nF 
+两个耐压50V47uF 的铝电
+解电容 
+基于Si MOSFET 变换器 
+PC40  型号EE25  IPD60R280P7S  SK1010C  UCC28780  UCC27710  200V、150nF 
+两个耐压50V220uF 的铝电
+解电容 
+3.3 本安电源控制电路设计(Control Circuit Design of Intrinsically  Safe Switching Power Supply) 
+本文设计的有源箝位反激变换器所选用的控制芯片是TI 公司研发的 UCC28780。该芯片是一款高频率有源箝位反激芯片，最高开关频率可达1Mhz，适用于GaNFET 和Si MOSFET 两种功率器件。该控制芯片采用峰值电流控制模式，具有四种工作模式：自适应振幅调制（AAM）、自适应突发模式（ABM）、低功率模式（LPM）以及备用电源模式（SBP）。可实现从重载到轻载全范围的高
+41 
+
+≦ 55 ≧
+效率工作。 
+3.3.1 驱动电路设计 
+能源动力硕士专业学位论文 
+由于本文所设计的有源箝位反激变换器采用的是高边箝位拓扑，所以需要额外添加隔离驱动芯片和自举电路。对于基于GaN 的变换器选用的是Onsemi 的半桥隔离驱动器NCP51530，该驱动芯片的传输延迟仅为25ns，适用于开关频率高达1MHz 的变换器。而基于Si MOSFET 的驱动芯片采用的是TI 的UCC27710，其传输延迟为150ns。下面对基于GaN 的变换器的驱动部分进行介绍。 
+Vin
+D1
+VDD
+NCP51530
+PWMH PWML
+C1
+C2
+C3
+HIN LIN VCC GND
+VB HO HB LO
+C4
+C5 C8
+C7
+C6 C9
+R1 R2 R3
+R4 R5
+NV6115 VCC PWM VDD DZ
+D2
+NV6117 VCC PWM VDD DZ
+D3
+图3-4 基于GaN 变换器的驱动部分原理图 
+D
+变压器
+S D
+S
+ 
+Figure 3-4 Schematic diagram of driving part of GaN-based power device converter 
+图3-4 中C1、C2、C3、C6、C7 和C9 均为旁路电容，用来滤除干扰。其中C2、 C3、C6 和C9 的容值均为100pF，C1 和C7 的容值为100nF。D1 和C4 构成自举电路，用来抬升辅助管的驱动电压Vgs_s2，使其能正常开通。C4 的容值为47nF。在 NCP51530 驱动芯片中，HIN 和LIN 引脚分别为驱动芯片连接PWM 信号的引脚，VCC 为芯片供电引脚，连接到VDD 变压器辅助绕组为芯片提供能量。R1 和 R4 为驱动电阻，阻值均为10。NV6115 和NV6117 是Navitas 公司研发的两款 GaN 功率器件和其驱动集成的芯片。 
+42 
+
+≦ 56 ≧
+10V-24V
+C7
+3 本质安全型有源箝位反激变换器的设计 
+VCC PWM
+REG
+VDD
+R5 C8
+C9
+DZ D3
+dV/dt
+图3-5 NV6115 和NV6117 芯片原理图 
+Figure 3-5 Chip schematic diagram of NV6115 and NV6117 
+D S
+ 
+上图为Navitas 公司研发的GaN 器件和驱动集成的芯片，VCC 供应电压范围为10~24V 之间，用于给芯片供电。PWM 引脚给开启或关闭信号，VDD 引脚外置的C8 和R5 用于设置栅极驱动开启电流。Dz 引脚外的D3 稳压二极管的稳压值为6.2V，用于设置栅极驱动电压。 
+传统Si MOSFET 器件的驱动电路与上述类似，不再过多赘述。  3.3.2 启动电路设计 
+UCC28780 芯片需要启动电压才能正常工作给功率器件以PWM 信号，变换器刚开始工作时，输入电压Vin 向控制芯片的VDD 引脚的旁路电容CVDD 充电，当旁路电容两端的电压上升至启动电压17.5V 时才能正常工作。启动电路原理图和启动波形图分别如图3-6 和图3-7 所示。 
+阶段A：UVLO 控制电路命令两个内部电源路径开关（QDDS 和QDDH）通过两个限流电阻RDDS 和RDDH 在SWS、VDD 和HVG 引脚之间建立连接。开关管 QS 开始从高压开关节点电压VSW 向VDD 引脚外的旁路电容CVDD 提供充电电流 ISWS。在VVDD 达到1V 之前，ISWS 受到12K的电阻RDDS 的限制，防止CVDD 或 VDD 引脚对地短路时可能导致芯片的损坏。 
+ 
+43 
+
+≦ 57 ≧
+DAUX IVDD CVDD
+NA
+IREF CREF
+VDD REF
+5-V Regulator
+11-V
+Regulator
+能源动力硕士专业学位论文 
+QDDS UVLO
+Q11H
+RDDS QDDH RDDH
+SWS SWS
+HVG HVG
+图3-6 启动电路原理图 
+ISWS DSWS
+IHVG
+Figure 3-6 Schematic diagram of starting circuit 
+RSWS CSWS
+RHVG CHVG
+QS
+VSW DHVG
+ 
+阶段B：VVDD 上升到1V 以上后，RDDS 降低到1K的较小电阻。ISWS 的增加使CVDD 充电更快。 
+阶段C：当VVDD 达到17.5V 的VVDD（ON）时，UVLO 电路关闭QDDS 以断开 QS 到CVDD 的源极引脚，并关闭QDDH 以断开QS 的栅源连接，因此输入电源Vin 失去通过QS 向芯片充电的能力。VVDD 开始下降，REF 引脚上的5V 调节器开始将电容CREF 上的电压充电至5V。VREF 稳定后，UVLO 电路打开另一个电源路径开关Q11H，因此内部11V 稳压器连接到HVG 引脚。HVG 引脚的旁路电容CHVG 上的电压开始通过稳压器放电。 
+阶段D：在CHVG 放电过程中，11V 调节器的反向电流自限在90μA 左右，因此需要超过25μs 才能稳定到11V。如果VHVG 在10 到25μs 内达到11V，则触发HVG 引脚开路故障以保护芯片。一旦VHVG 达到11V 且没有发生故障， UCC28780 进入运行状态。 
+阶段E：从高电平运行到PWML 开始开通，有2.2μs 的延迟，以便唤醒隔离驱动器和UCC28780。 
+阶段F：这是峰值励磁电流的软启动区域。第一个目的是在输出短路时限制电源电流。第二个目的是在重复启动情况下，将开关频率推高至高于可听频率范围。在Vo 软启动开始时，峰值电流受到两个VCST 阈值的限制。第一个VCST 启动阈值VCST（SM1）钳制在0.28V，第二个阈值VCST（SM2）钳制在0.6V。当VCST=VCST（SM1）时，如果VS 引脚电压VVS<0.28V，PWMH 被禁用，并且前五个PWML 脉冲被强制保持在该电流水平。VVS 超过0.28V 并产生前五个PWML 脉冲后，峰值电流阈值从VCST（SM1）变为VCST（SM2）。如果在Vo 软启动开始时，由于输出电容过大或恒流输出负载，无法使用VCST（SM1）建立Vo，则会出现1ms 的内部超时迫使 VCST 切换到VCST（SM2）。 
+阶段G：当VVS 上升到0.6V 以上时，VCST 允许达到0.8V 的VCST（MAX），因此Vo 启动的上升速度更快。 
+44 
+
+≦ 58 ≧
+3 本质安全型有源箝位反激变换器的设计 
+阶段H：Vo 和VCST 稳定，辅助绕组接管VDD 电源。在PWML 开关过程中，由于VSW 通过QS 结电容的dV/dt 耦合，CHVG 上存在开关纹波。UCC28780 在HVG 引脚上提供过电压保护，以避免在高dV/dt 条件下出现高超调的风险。HVG 引脚 VHVG（OV）的过电压阈值为13.8V。 
+VVDD(ON)
+VTH(QS)
+11V VVDD(OFF)
+1V
+IHVG ISWS RUN PWML
+IVDD VCST Vo
+A
+B
+C
+VHVG
+ISE(HVG) IRUN
+VCST(SM2)
+VCST(SM1)
+D
+E
+F
+图3-7 启动电路波形图 
+VVDD
+VHVG(OV) VREF
+IVSL
+VCST(MAX)
+G
+H
+Figure 3-7 Waveform diagram of starting circuit 
+3.3.3 ZVS 感知电路设计 
+ 
+在VVDD 达到VVDD（ON）后，两个电源路径开关断开SWS、HVG 和VDD 引脚之间的连接。此时，第三个电源路径开关将内部11V 稳压器连接到HVG 引脚，用于让QS 执行ZVS 传感。由于QS 栅极固定在11V，QS 的漏极引脚电压高于QS 阈值电压（VTH（QS））和11V 栅极电压之和，QS 关闭，QS 的源极引脚电压不再跟随漏极引脚电压的变化而变化。所以由于漏极引脚连接到VSW，这种栅极控制方法使QS 起到了高压阻断作用。当控制器开通时，VSW 可能低于11V，因此QS 打开并强制源引脚电压跟随VSW，成为较低电压水平下VSW 波形的复制。等效电路图如图3-8 所示。 
+45 
+
+≦ 59 ≧
+Vin
+Lr Cclamp Lm
+S2
+Drive Drive
+Vsw S1 Rcs
+能源动力硕士专业学位论文 
+Vsw Vsws
+Qs
+RSWS
+VTH(QS)
+CSWS CHVG
+SWS HVG
+Vin+Nps(Vo+VF) 11V+VTH(QS)
+ZVS
+Discriminator 11V Regulator
+图3-8 ZVS 感知电路等效示意图 
+ 
+Figure 3-8 Equivalent schematic diagram of ZVS sensing circuit 
+监测VSW 波形的窗口用于UCC28780 的ZVS 控制，因为ZVS 调节阈值 VTH(SWS)比其低，在功率器件为Si MOSFET 时为9V，在为GaN 功率器件时为 4V。9V 的阈值是内部ZVS 控制环的自动调节目标，用于实现在使用Si MOSFET 的有源箝位反激上的ZVS。另一方面，对于使用GaN 功率器件作为主开关管的有源箝位反激，执行完全ZVS 操作。不使用0V 的阈值而是使用4V 的阈值可以帮助更好地补偿VSW 和SWS 引脚之间的感知延迟。内部的11V 稳压器需要在 HVG 引脚和GND 之间放置旁路电容CHVG，用于噪声滤波和为稳压器电路提供补偿。 
+3.4 截流型保护电路设计(Design of Cut-off Protection Circuit)  要设计一款符合设计要求的本安电源，需要同时满足其电气性能指标和安全性能指标。电气性能指标和普通的电源相同，安全性能指标由多重化的保护电路构成。本安电源保护电路的设计有许多不同的方法，有通过动态电弧（DART）识别技术设计的本安电源保护电路，有通过专门的检测电流电压的保护芯片设计的本安电源保护电路。而本文采取一种由555 定时器组成的能够快速切断保护的
+截流型保护电路。拥有比减流型、恒流型更加优越的性能。  3.4.1 截流型保护电路的设计与原理分析 
+图3-9 为本文选取的截流型保护电路的流程图，该截流型保护电路主要由过压过流检测电路来检测变换器输出端的输出电压和输出电流是否超过了设定的数值来进行动作。如果发生故障，通过NE555 以及后级的快速关断电路和驱动电路关断截流开关管Q0。同时由NE555 构成的自恢复电路能够在故障恢复后迅速复位，以免影响电源的正常工作。 
+46 
+
+≦ 60 ≧
+Vin
+过压过流检测电路
+3 本质安全型有源箝位反激变换器的设计 
+自恢复电路
+缓启动电
+路
+快速关断电
+路
+驱动电路
+图3-9 截流型保护电路原理框图 
+截流开关
+Figure 3-9 Principle block diagram of current cut-off protection circuit 
+Vo
+ 
+图3-10 为后端保护模式的截流型保护电路的原理图。其中，由双比较器 LM393 和分压电阻Rs1、Rs2以及采样电阻Rs分别构成过压检测和过流检测电路；由NE555 和其外围电路构成的自恢复电路能够在故障排除后，电路自动恢复到正常工作状态；由三极管Q1、Q3、R6、R8 和C3 组成的缓启动电路能够防止启动时或者保护电路收到干扰后由于电压波动造成的开关误动作；由三极管Q2 和电阻R7 组成的快速切断电路能够在故障之后迅速关断驱动电路，继而关断P-MOSFET 截流MOS 管Q0，起到保护的作用。三极管Q4 和电阻R11、R12 和R13 构成驱动电路。 
+Vin Rs1
+D1 Rs2
+R1 R2 R3
+LM393
+VCC
+1OUT
+1IN-1IN+ GND
+2OUT 2IN-2IN+
+R4 R5 D2 D3
+NE555
+VCC
+DISCH
+RST
+OUT
+TRIG
+CONT
+THRE S GND
+C1
+C2
+R14 D4
+R6 R7
+图3-10 截流型保护电路原理图 
+R8 Q1 Q2
+C3
+R9 Q3
+Figure 3-10 Schematic diagram of cut-off protection circuit 
+截流型保护电路的工作原理： （1）正常工作时： 
+Q0 R10
+R12 R11
+Q4 R13
+Rcs
+Vo
+在输出没有发生过流或者过压故障的情况下，LM393 比较器输出高电平， NE555 构成的单稳态电路输出低电平，截流MOS 管Q0 处于常开的状态。负载正常供电。 
+（2）发生故障时： 
+过流故障时：当本安电源的输出发生过流故障时，电流经过采样电阻形成的电压大于比较器1IN+的基准电压，而后比较器2OUT 输出低电平，触发单稳态电路输出高电平，使截流MOS 管Q0 关断，从而断开负载的连接，并且在单稳态
+47 
+
+≦ 61 ≧
+能源动力硕士专业学位论文 
+触发器的暂稳态期间维持这种状态，预置的暂稳态时间结束后，若过流故障消失，比较器2OUT 输出高电平，截流MOS 管Q0 重新导通，电路恢复正常工作，若故障仍然存在，则截流MOS 管Q0 关断状态再维持一个暂稳态周期，直到故障解除[1]。 
+过压故障时：当本安电源输出端发生过压故障时，经过分压电阻Rs1 和Rs2 采样得到的电压大于比较器1IN-的基准电压，比较器1OUT 输出低电压。此后的工作过程同过流故障时一样。 
+3.4.2 截流型保护电路的关键器件选型及参数设计 
+（1）采样电阻Rcs 
+采样电阻Rcs 串联在电源输出端，用来检测电流信号，当其上流过电流时将其转换成电压信号，与1IN+的参考电压作对比，从而来判断是否发生了电流故障。由于采样电阻Rcs 会产生压降和功耗，所以取值不能过大，经过验证，取值 0.5是一个理想的选择。 
+（2）截流MOS 管Q0 
+截流MOS 管应选用常开型器件P 沟道的MOSFET，能够满足保护电路对故障响应时间的高标准。本次选用AO3401 作为截流管，其通态电阻为0.05，耐压值30V，具有驱动简单、功耗低等优点。 
+（3）比较器 
+截流型保护电路的过压和过流检测使用TI 公司生产的LM393 双比较器，查询技术手册，可知其最大响应时间为300ns，能够实现保护电路对快速关断的需求。 
+（4）触发器 
+截流型保护电路需要在发生过压过流或者短路故障并消除后一段时间内能够重新恢复动作，故障发生后保护电路的截流开关管断开并持续了一段时间后，若故障消失，则截流开关管能够重新接通，单稳态触发器能够实现这种功能。因此本文选用TI 公司生产的NE555 定时器来组成单稳态电路，截流开关管断开的时间即为单稳态电路的暂稳态时间，通过设定电容C1 和电阻R5 的数值来进行调整。 
+通过上述的设计，可以得到基于GaN 的变换器和基于Si MOSFET 的变换器简化原理框图如图3-11 所示： 
+48 
+
+≦ 62 ≧
+95VAC-140VAC
+整流桥
+Cin
+3 本质安全型有源箝位反激变换器的设计 
+Cc
+辅助管主开关管
+隔离驱动
+UCC28780
+Co
+隔离光耦＋ TL431
+图3-11 本安电源原理框图 
+双重保护电路
+Figure 3-11 Schematic diagram of intrinsically safe power supply 
+Vout GND
+ 
+3.5 输出本质安全性能验证(Verification of Output Intrinsically  Safe Performance) 
+根据第二章推导的截止放电模式下有源箝位反激变换器的输出本质安全非爆炸评价判据，对本章设计的两款输出型本安有源箝位反激变换器的输出本质安全性能进行验证。其主要参数如表3-2 所示。 
+表3-2 两种有源箝位反激变换器主要参数比较 
+Table 3-2 Comparison of main parameters of two active clamp flyback converters 
+ 
+输出电压  最小负载电阻  变压器次级电感  输出滤波电容 
+负载回路上的等效电阻 
+副边峰值电流  保护建立时间 
+基于GaN 变换器 
+24V  24  3.3uH  94uF  1  4.333A  5us 以内 
+基于Si MOSFET 变换器 
+24V  24  24.8uH  440uF  1  4.165A  5us 以内 
+将表格中的参数代入式(2.33)中，可分别得出基于GaN 的变换器和基于Si  MOSFET 的变换器在截止模式下的最大输出短路释放能量。 
+则基于GaN 的变换器的最大输出短路释放能量W
+     
+max
+ `
+W max
+
+=
+1.17mJ
+ 
+·
+max 为： 
+(3.25) 
+而基于Si MOSFET 的变换器的最大输出短路释放能量W
+max
+根据表2-2 中的数据可得： 
+ `
+W max
+W = R
+
+=
+3.06mJ
+1.33mJ 49 
+ 
+ 
+·
+max 为： 
+(3.26) (3.27) 
+
+≦ 63 ≧
+能源动力硕士专业学位论文 
+从上式的结果中可以看出，基于GaN 的变换器能够判定为输出本质安全型，而基于Si MOSFET 的变换器则不能判定为输出本质安全型。 
+由此可以得出，在指标参数相同的情况下，能够通过使用GaN 功率器件替换传统的Si MOSFET 来有效的提高开关频率。而提高开关频率能够减小输出端储能元件的容值，例如变压器副边的等效电感和输出滤波电容。通过减小储能元件的容值，能够使每个开关周期内向副边传输的能量有效的减少。从而，使本安电源的输出端在发生短路故障时，其释放的火花能量也有效减少，因而能够有效
+的提高本安电源的输出电压等级和输出功率。  3.6 本章小结(Summary) 
+本章对两种有源箝位反激变换器的变压器设计、器件选型、参数计算进行了详细的介绍。对其驱动电路、ZVS 感知电路以及芯片供电电路进行了设计。介绍了本文选用的截流型保护电路的原理。最后，依据非爆炸评价判据对设计的两款变换器的输出本质安全性能进行了验证。 
+ 
+ 
+50 
+
+≦ 64 ≧
+4 本安电源仿真与实验验证 
+4 本安电源仿真与实验验证 
+4 Simulation and Experimental Verification of  Intrinsically Safe Power Supply 
+本章根据第三章设计的参数，在Simplis 里搭建仿真模型，并在实验室里制作出了基于Si MOSFET 的有源箝位反激变换器样机和基于GaN 的本质安全型有源箝位反激变换器样机，分别通过仿真和实验对前文的理论和设计进行验证。并对基于GaN 的本质安全型有源箝位反激变换器样机进行了短路保护测试以及效率测量。 
+4.1 有源箝位反激变换器仿真波形(Simulation Waveform of  Active-clamp Flyback Converter) 
+根据第三章的设计，搭建相应的仿真波形。仿真波形如下图所示： 
+20  15    10  5  0 
+Vgs_s1[5V/div]
+Vgs_s2[5V/div]
+Time:5us/div
+ 
+图4-1 基于Si MOSFET 的变换器主开关管和辅助管的Vgs 仿真电压波形 
+Figure 4-1 Vgs simulation voltage waveform of the main switch and auxiliary switch of the 
+converter based on Si MOSFET 
+5  4  3   
+2  1  0 
+Vgs_s2[1V/div]
+Vgs_s1[1V/div]
+Time:500ns/div
+ 
+图4-2 基于GaN 的变换器主开关管和辅助管的Vgs 仿真电压波形 
+Figure 4-2 Vgs simulation voltage waveform of main switch and auxiliary switch of the 
+converter based on GaN 
+图4-1 和图4-2 中蓝色的波形分别为两种变换器主开关管的栅源之间的电压 Vgs_s1 和辅助管的栅源之间的电压Vgs_s2 的波形图。从图中可知，当主开关管关断后，辅助管并未立即开通，而是经过一定的死区时间，辅助管才出现驱动脉冲。观察两种变换器的驱动电压可以发现，Si MOSFET 的驱动电压为15V，GaN 功率器件的驱动电压为5V，这是两种功率器件的一个显著区别。 
+51 
+
+≦ 65 ≧
+250  200  150  100  50  0 
+250  200  150  100  50  0 
+250  200  150  100  50  0 
+250  200  150  100  50  0 
+Vds_s1[50V/div]
+Vgs_s1[50V/div]
+Vds_s1[50V/div]
+Vgs_s1[50V/div]
+能源动力硕士专业学位论文 
+300  250  200  150  100   
+50 
+Time:5us/div
+0  300  250  200    150  100 
+50  0 
+Vgs_s2[50V/div]
+Vgs_s2[50V/div]
+Vds_s2[50V/div] Vds_s2[50V/div]
+Time:5us/div
+(a)主开关管S1 的驱动电压和漏源电压     (b)辅助管S2 的驱动电压和漏源电压 
+图4-3 基于Si MOSFET 的变换器软开关仿真波形 
+ 
+Figure 4-3 Simulation Waveforms of Soft Switching in Converter Based on Si MOSFET 
+Vds_s1[50V/div]
+Vgs_s1[50V/div]
+Time:500ns/div
+Vds_s1[50V/div]
+Vgs_s1[50V/div]
+250
+200  150 100 50  0  250  200  150  100  50  0 
+Vds_s2[50V/div] Vgs_s2[50V/div]
+Time:500ns/div
+Vds_s2[50V/div]
+Vgs_s2[50V/div]
+ 
+(a)主开关管S1 的驱动电压和漏源电压     (b)辅助管S2 的驱动电压和漏源电压 
+图4-4 基于GaN 的变换器软开关仿真波形 
+Figure 4-4 Simulation Waveforms of Soft Switching in Converter Based on GaN 
+输入Vin 为交流127V，两种变换器的主开关管S1 与其漏源电压Vds_s1 以及辅
+助管S2 与其漏源电压Vds_s2 的仿真波形如图4-3 和图4-4 所示。图中的红色曲线为S1 和S2 的驱动电压Vgs_s1 和Vgs_s2；蓝色曲线为S1 和S2 的漏源电压Vds_s1 和 Vds_s2。由上图可知，在主开关管S1 开通之前，其开关管两端的漏源电压Vds_s1 已降为零，因此实现了主开关管S1 的零电压开通。同理，在辅助管S2 开通之前，其开关管两端的漏源电压Vds_s2 同样降为了零，因此实现了辅助管S2 的零电压开通，因此两种变换器均实现了主开关管和辅助管的零电压开通（ZVS）。并且从图中可以看出，当S1 关断时，其漏源电压几乎恒定不变。 
+图4-5 是两种变换器的变压器原边的励磁电感电流ILm和漏感电流ILr以及开关管S1 的栅源开启电压Vgs_s1 的仿真波形图。图中，蓝色曲线和绿色曲线分别是励磁电感电流ILm和漏感电流ILr的波形，红色曲线为开关管S1的栅源电压Vgs_s1。 
+52 
+
+≦ 66 ≧
+2  
+1 0
+2  1  0 -1 
+15 10  5 0 
+ILm[1V/div] ILr[1V/div]
+Vgs_s1[5V/div]
+4 本安电源仿真与实验验证 
+2.0  1.5  1.0  0.5  0.0 -0.5 
+2  1  0 -1 
+5  4  3  2  1  0 
+Time:5us/div
+ILm[500mA/div] ILr[1A/div]
+Vgs_s1[1V/div]
+Time:500ns/div
+(a)基于Si MOSFET 的变换器电流波形    (b)基于GaN 的变换器电流波形 
+图4-5 两种变换器的励磁电流和漏感电流仿真波形图 
+ 
+Figure 4-5 Simulation waveforms of excitation current and leakage inductance current for 
+two types of converters 
+从图中可以看出，励磁电感电流峰值为1.3A，当主开关管开通时，励磁电感电流ILm 和漏感电流ILr 相同并一起上升，当S1 断开后，励磁电感的电压被副边的电压箝位，励磁电感的能量向副边传输，而漏感的电流与箝位电容以及开关管上的寄生电容继续谐振。所以，在S1 关断一段时间后，励磁电感电流ILm 和漏感电流ILr 不再以相同的速率下降。两者都减小到负值并重合后，与主管上的寄生电容以及箝位电容发生谐振。通过反向抽取完主开关管寄生电容上的电荷后，开通主开关管，开始下一个周期。 
+3.5  3.0  2.5  2.0  1.5  1.0  0.5  0.0 
+15 10 5 0  15 10  5 0 
+Id[0.5A/div]
+Vgs_s1[5V/div]
+Vgs_s2[5V/div]
+Time:5us/div
+3.5  3.0 
+2.5  2.0  1.5  1.0  0.5  0.0 
+5  4  3  2  1  0 
+5  4  3  2  1  0
+Id[500mA/div]
+Vgs_s1[1V/div] Vgs_s2[1V/div]
+Time:500ns/div
+(a)基于Si MOSFET 的变换器电流波形       (b)基于GaN 的变换器电流波形 
+图4-6 两种变换器的副边电流仿真波形图 
+Figure 4-6 Simulation waveforms of secondary current for two types of converters 
+ 
+图4-6 分别是两种变换器的副边电流Id 在输入127V 交流、满载时的仿真波
+形图。在满载时两个变换器的副边电流Id 的峰值电流数值均为3.2A，且实现了副边的零电流关断（ZCS）。 
+24.45 
+24.40  24.35    
+24.30   
+24.25  24.20 
+53 
+Vo
+ 
+
+≦ 67 ≧
+能源动力硕士专业学位论文 
+图4-7 基于Si MOSFET 的变换器输出电压仿真波形图 
+Figure 4-7 Simulation waveform of converter output voltage based on Si MOSFET 
+24.4 
+24.3  24.2  24.1  24.0 
+Vo[100mV/div]
+Time:10us/div
+图4-8 基于GaN 的变换器输出电压仿真波形图 
+ 
+Figure 4-8 Simulation waveform of converter output voltage based on Si MOSFET 
+图4-7 和图4-8 分别为两种变换器的输出电压仿真波形图，由图中可知，基于Si MOSFET 的变换器的输出电压纹波为100mV，而基于GaN 的变换器的输出电压纹波为50mV。均符合设计指标要求。 
+图4-9 是本文设计的变换器软启动波形图，由图中可知，在启动过程中，主开关管S1 漏源两端的电压Vds_s1 得到了良好的控制，启动时间大概在9ms 左右，达到了软启动的效果。 
+250  200  150  100  50  0  25
+20 15 10 5 0 
+Vds_s1[50V/div]
+Vo[5V/div]
+Time:2ms/div
+图4-9 软启动仿真波形 
+Figure 4-9 Simulation waveform of soft start 
+ 
+4.2 有源箝位反激变换器实验波形(Experimental Waveform of  Active-Clamp Flyback Converter) 
+根据第三章对变换器的设计及上一节对变换器的仿真，为对其原理和仿真进行验证，本文制作出了实验样机，并搭建了实验平台，制作出的实验样机和搭建的实验平台分别如图4-10 和图4-11 所示。 
+图4-10 和图4-11 中可调变压器作为电源提供127V 的交流电压，示波器型
+54 
+
+≦ 68 ≧
+4 本安电源仿真与实验验证 
+号为infiniium 公司的MSO8064A，使用水泥电阻作为负载。电流测量采用罗氏线圈。 
+容中惠人
+效来出解
+容中
+os voa
+TV
+器 R
+a 087850
+补器率
+eAV器升变
+容中效惠出銷
+个容中惠人
+081890
+耀中
+(a)基于Si MOSFET 的变换器实验样机       (b)基于GaN 的本质安全型变换器实验样机 
+图4-10 两种有源箝位反激变换器样机 
+Figure 4-10 Active-clamp flyback converter based on Si MOSFET 
+Baea
+n muiinitrt
+器
+o 建
+器乐变团
+TMHS
+HS
+20M
+器变
+in muiiniti
+a 器
+器升变证
+雄觅
+THH3
+新山木阳T基
+ 
+(a)基于Si MOSFET 的变换器实验平台      (b)基于GaN 的本质安全型变换器实验平台 
+图4-11 两种有源箝位反激变换器实验平台 
+Figure 4-11 Experimental platform of Active-clamp flyback converter based on Si MOSFET 
+4 2 0
+5 0
+4 2 0
+5 0
+PWML[2V/div] PWMH[5V/div]
+PWML PWMH
+Time:5us/div
+4 2 0 4 2 0
+4 2 0 4 2 0
+PWMH[2V/div]
+PWML[2V/div]
+Time:500ns/div
+PWMH[2V/div]
+PWML[2V/div]
+ 
+(a)基于Si MOSFET 的变换器开关管实验波形   (b)基于GaN 的变换器开关管实验波形 
+图4-12 两种变换器开关管PWML 和PWMH 的实验波形 
+Figure 4-12 Experimental Waveforms of Two Kinds of Converter Switching Transistors 
+PWML and PWMH     
+图4-12 是控制芯片UCC28780 给出了两种变换器的主开关管S1和辅助管S2 的PWM 信号波形。图中，红色的PWML 是主管的脉冲信号，蓝色的PWMH 是
+55 
+ 
+
+≦ 69 ≧
+能源动力硕士专业学位论文 
+辅助管的脉冲信号。从图中可以看出，两种变换器PWML 与PWMH 之间存在均两个死区时间，用于实现主开关管和辅助管的零电压开通。 
+200 100 0 4 2 0
+200 100 0 4 2 0-2
+Vds_s1[100V/div]
+Vds_s1[100V/div] PWML[2V/div]
+PWML[2V/div]
+Time:5us/div
+300 200 100 0 4 2 0
+200 100 0 4 2 0
+Vds_s1[100V/div] PWML[2V/div]
+Time:500ns/div
+Vds_s2[100V/div]
+PWML[2V/div]
+ 
+(a)基于Si MOSFET 的变换器S1 软开关波形    (b)基于GaN 的变换器S1 软开关波形 
+图4-13 两种变换器的主开关管S1 软开关实验波形  
+Figure 4-13 Experimental Waveforms of Main Switch S1 Soft Switching for Two Types of 
+Converters 
+图4-13 是两种变换器的主开关管S1 的控制信号PWML 和主开关管S1 的漏源电压Vds_s1 的电压波形。从图中可以看出，当漏源两端的电压降为零后，主开关管S1 的栅极信号PWML 才开始启动。实现了开关管S1 的零电压开通。 
+200 100 0 4 2 0
+4 2 0-2
+Vds_s1[100V/div] PWML[2V/div] ILr[2A/div]
+Time：5us/div
+200 100 0 4 2 0
+2 1 0
+Vds_s1[100V/div] PWML[2V/div]
+ILr[1A/div]
+Time:500ns/div
+(a)基于Si MOSFET 的变换器漏感电流波形     (b)基于GaN 的变换器漏感电流波形 
+图4-14 两种变换器漏感电流ILr 实验波形 
+Figure 4-14 Experimental waveforms of leakage current ILr 
+ 
+图4-14 是两种变换器主开关管S1 的PWM 信号、主开关管的漏源电压Vds_s1 和漏感电流ILr 的实验波形图。由图可知，当主开关管S1 开通时，励磁电感电流和漏感电流线性上升，S1 断开S2 开通时，电流下降。漏感电流ILr 的峰值电流为 1.3A，与仿真的电流数值相符。本实验对电流的测量采用的是罗氏线圈，在实际的测量中会产生一定的直流偏置，因此对电流幅值的测量存在一定的偏差。此外，测量时罗氏线圈靠近变压器以及线路中存在寄生电感，因此测量时也会产生一定的电流尖峰误差。 
+56 
+
+≦ 70 ≧
+4 本安电源仿真与实验验证 
+PWMH[2V/div] 4
+Id[2A/div] 4 2
+2 0
+PWML[2V/div] 2 0
+0
+4 PWMH[5V/div]
+10 15
+0
+  Time:500ns/div Id[2A/div]
+2
+-2
+4
+0 Time:5us/div PWML[2V/div]
+0
+2
+4
+(a)基于Si MOSFET 的变换器副边电流波形   (b)基于GaN 的变换器副边电流波形 
+图4-15 两种变换器副边电流Id 实验波形图 
+Figure 4-15 Experimental waveforms of secondary current Id for two types of converters 
+图4-15 是两种变换器的变压器副边电流Id 的实验波形图。由图可知，副边
+电流在主开关管关断时开始上升，峰值电流约为3.2A，随后下降到零。与原边的
+漏感电流一样，副边电流同样由罗氏线圈测量得到，所以存在一定的测量误差。 
+Vo[1V/div] 25
+24
+  Time:10us/div 23
+图4-16 基于Si MOSFET 的变换器输出电压实验波形 
+Figure 4-16 Experimental waveform of converter output voltage based on Si MOSFET 
+Vo[1V/div] 25
+24
+  Time:2.5ms/div 23
+图4-17 基于GaN 的变换器输出电压实验波形 
+Figure 4-17 Experimental waveform of converter output voltage based on GaN 
+图4-16 和图4-17 是两种变换器输出电压Vo 的实验波形。由于样机的输出
+滤波电容使用的铝电解电容，存在寄生电阻。因此测量的纹波比仿真中的纹波要
+大，但是仍然满足设计要求。 
+4.3 输出保护测试结果(Out Protection Test Results) 
+A
+V K Ro
+本质安全电源
+ 
+图4-18 截流型保护实验接线图 
+Figure 4-18 Wiring diagram for current cut off protection experiment 
+图4-18 是本安电源的截流型保护实验接线图，开关K 闭合模拟短路实验，
+Ro 采用滑动变阻器调节负载阻值以模拟过流实验，采用直流电源调节输出电压
+57 
+
+≦ 71 ≧
+模拟过压实验。 
+能源动力硕士专业学位论文 
+图4-19 为截流型保护电路模拟过压或者过流保护实验时的比较器输出电压和截流开关管Q0 的栅源电压Vgs 的实验波形图。由图可知，当变换器输出端发生过流或者过压故障时，比较器输出低电平，大约2us 之后，截流开关管Q0 完全关断。实验保护动作时间在5us 之内，故障能够被快速切断。 
+0
+-2-4 6 4 2
+Vgs[2V/div]
+比较器电压[2V/div]
+Time:1us/div
+ 
+图4-19 比较器输出电压及截流开关管Q0 的驱动电压Vgs 实验波形图 
+Figure 4-19 Experimental waveform of the output voltage of the comparator and the driving 
+voltage Vgs of the cutoff MOSFET Q0 
+20 10 0 12 8 4 0
+Time:1us/div
+电压波形[10V/div]
+电流波形[4A/div]
+ 
+图4-20 电路火花放电电流、电压实验波形 
+Figure 4-20 Experimental waveform diagram of spark discharge current and voltage in 
+circuit 
+上图为短路瞬间火花放电的电流和电压实验波形图。输出短路时，火花放电能量公式为： 
+ 
+W
+= 
+uidt
+ 
+(3.28) 
+由图可知，保护动作延时为2.5us 左右，电路火花电流最大值为5A。而基于
+Si MOSFET 的电源短路时的电路火花电流最大值约为11A，明显大于基于GaN 的本质安全型电源的火花电流最大值，这是由于基于GaN 的电源的输出滤波电容容值小于基于Si MOSFET 的电源输出电容容值，因此其短路时储存的能量也大幅减小。对电路的输出本安性能进行非爆炸评估验证，由上式可得，电路火花放电能量为0.28mJ，在安全范围内，符合本安性能要求。 
+58 
+
+≦ 72 ≧
+4 本安电源仿真与实验验证 
+4.4 效率测试(Efficiency testing) 
+效率是开关电源设计中十分重要的参数，因此在完成电源的样机后需要对其进行效率的测试。电源效率测试主要分为以下三种方法： 
+（1）计算法：此方法是通过分别测量电源的输入电压Vin、输入电流Iin、输出电压Vo、输出电流Io。然后通过计算得出其效率。 
+（2）直接法：采用瓦特表直接测出输出功率，这种方法可近似测量效率，能够方便快捷的得出电源效率。 
+（3）直流热等效法：这种方法是采用直流电来模拟交流电的热效应，从而将交流测量变成对热力学温度和纯直流参数的测量。这种方法属于间接法。 
+本文采用计算法对设计的本安电源样机的效率进行测试，分别测量输入电压 Vin、输入电流Io、输出电压Vo 以及输出电流Io 的大小。根据公式(4.2)可得电源的效率： 
+ 
+计算结果如表4-1 所示： 
+= 
+P o
+P in
+=
+V o
+V in
+ 
+I I
+o in
+  
+表4-1 效率测量数据表 
+Table 4-1 Efficiency Measurement Data Sheet 
+输入交流电压Vin 
+95V  127V  140V 
+输入功率 Pin  26.333  19.709  13.228  6.723  26.209  19.681  13.238  6.724  26.255  19.763  13.280  6.732 
+输出电压 Vo  23.697  23.925  24.013  24.174  23.744  23.910  23.973  24.062  23.820  23.887  24.107  24.154 
+输出电流
+Io  1.013  0.752  0.500  0.248  1.011  0.753  0.501  0.249  1.008  0.754  0.498  0.248 
+59 
+输出负载（）  满载  75%负载  50%负载  25%负载  满载  75%负载  50%负载  25%负载  满载  75%负载  50%负载  25%负载 
+效率/  91.14%  91.33%  90.72%  89.24%  91.57%  91.46%  90.65%  89.28%  91.41%  91.08%  90.36%  89.12% 
+(3.29) 
+平均效率  90.633% 
+90.733%  90.492% 
+
+≦ 73 ≧
+92.0% 91.0% 90.0% 89.0% 88.0%
+能源动力硕士专业学位论文 
+25%
+50%
+负载（%）
+图4-21 效率测量图 
+75%
+95V 127V 140V
+100%
+Figure 4-21 Diagram of efficiency measurement 
+ 
+由表4-1 可知，输入电压为交流输入127V、满载时效率最高，达到91.57%。本安电源的平均效率为90.619%。与普通反激式本安电源相比效率提升5%左右。如替换更适合于高频的变压器以及将副边二极管替换为同步整流MOS 管，可进一步提高变换器的效率。 
+4.5 本章小结(Summary) 
+本章首先通过仿真，对第三章设计的两款变换器进行了仿真验证。在此基础上，制作出了实验样机，搭建实验平台。对两款变换器的电气性能指标进行了实验验证，对基于GaN 的本质安全型有源箝位反激变换器进行了短路实验，并对其进行了效率测试。
+60 
+
+≦ 74 ≧
+5 总结与展望 
+5 总结与展望 
+5 Summary and Expectation  5.1 本文工作总结(Summary of Thesis) 
+本文针对煤矿井下对于AC/DC 电源的特殊要求，设计并研制了一款应用于 Ⅰ类环境的基于GaN 的本质安全有源箝位反激变换器，其输入为交流127V，输出功率为24W。 
+本文主要进行以下几个方面的工作 
+(1)对本质安全型电气设备的相关基础理论进行了介绍，在此之后，对本安电源的基本内容、研究背景以及研究现状进行了详细的叙述。对第三代半导体器件，尤其是本文所使用的GaN 功率器件的相关背景和基本结构进行了阐述。 
+(2)通过将GaN 功率器件与传统的Si MOSFET 进行对比，得出了GaN 功率器件在高频领域的优势，将其运用于本安电源的领域中，能够提高本安电源的输出功率。对本安电源的四种构成结构、性能指标和其限能保护方式进行了详细的阐述，选定本文设计的基于GaN 的本质安全型有源箝位反激变换器采用一次输出本安、截流型以及后端保护的本安结构。 
+(3)对本文所采用的有源箝位反激拓扑进行了介绍，对其工作原理进行了详细的分析。在此基础上，对其能量的传输过程和最大输出短路释放能量的公式进行了推导和分析。从最小点燃能量的角度，给出了输出本安性能的非爆炸评价判据。 
+(4)对有源箝位反激变换器的变压器设计、功率器件的选型、滤波电容和箝位电容的设计进行了详细叙述，对其驱动电路、软启动电路以及ZVS 感知电路进行了设计。设计出两款分别基于GaN 和Si MOSFET 的变换器。并对截流型保护电路进行了设计。最后，对设计出的两款变换器根据非爆炸评价判据进行输出本质安全性能验证。得到了在相同的设计指标下，使用GaN 的变换器能通过提高其开关频率满足本质安全的要求，而Si MOSFET 因其开关频率无法如同GaN 功率器件一样达到高频而满足本质安全的要求。 
+(5)通过第三章的设计，对两款变换器进行了仿真验证，并在此基础上设计出了基于Si MOSFET 的有源箝位反激变换器和基于GaN 的本质安全型有源箝位反激变换器以及其截流型保护电路。再分别对其进行实验验证。 
+由于个人的能力有限，对本质安全型开关电源的理解、设计和调试仍然在入门阶段。而且对有源箝位反激拓扑的认识仍然尚浅。因此本论文中难免会存在一些漏洞和仍需改善之处。 
+61 
+
+≦ 75 ≧
+5.2 展望(Expectation) 
+能源动力硕士专业学位论文 
+鉴于个人的能力、时间和精力的限制，针对本文研究中的一些不足之处，希望可以在以后的学习和研究中改善： 
+(1)将有源箝位反激变换器的副边整流二极管替换成MOS管，实现同步整流，提高变换器的效率。 
+(2)使用DSP 作为控制芯片设计本安电源，将本安电源的开关频率提高到 2MHz，可进一步提高本安电源的输出功率。 
+(3)本文设计的基于GaN 的本质安全型有源箝位反激变换器只满足了输出本安的要求，对其内部本安的判断和设计方法，仍需进一步的研究。
+62 
+
+≦ 76 ≧
+ 
+参考文献 
+[1] 何慧君. 输出本安型准谐振反激变换器设计与优化[D]. 徐州: 中国矿业大学, 2014. [2] 梁欢迎. 本质安全型单端反激变换器的分析与设计[D]. 西安: 西安科技大学, 2008. 
+[3] 于月森, 谢冬莹, 李世光. 本质安全电路技术综述[J]. 煤炭科学技术, 2011, 39(6): 61-65. [4] 刘树林. 本质安全开关变换器基础理论及关键技术研究[D]. 西安: 西安科技大学, 2007. [5] 国家标准起草小组. 中华人民共和国国家标准GB3836.2-2010 爆炸性气体环境用电气设
+备．第2 部分：由隔爆外壳“d”保护的设备[S]. 北京: 中国标准出版社, 2011. [6] 刘树林. 本质安全开关变换器[M]. 北京: 科学出版社, 2008. 
+[7] 胡义涛. 矿用多路输出本质安全型两级变换器研究[D]. 徐州: 中国矿业大学, 2015. 
+[8] 国家标准起草小组. 中华人民共和国国家标准GB3836.4-2010 爆炸性气体环境用电气设备．第4 部分：由本质安全“i”保护的设备[S]. 北京: 中国标准出版社, 2011. 
+[9] 李娜. 交错并联磁集成Buck 变换器的本质安全特性研究[D]. 阜新: 辽宁工程技术大学,  2013. 
+[10] Calder W, Snyder D P, Burr J F. Intrinsically Safe Systems: Equivalency of International 
+Standards Compared to U.S. Mining Approval Criteria[J]. IEEE Transactions on Industry  Applications, 2018, 54(3): 2975-2980. 
+[11] 俞优姝. 本质安全型开关电源的研制[D]. 合肥: 安徽理工大学, 2011. [12] 张燕美. 本质安全电路设计[M]. 北京: 煤炭工业出版社, 1992. 
+[13] 克拉夫钦克苏. 电气放电和摩擦火花的防爆性[M]. 北京: 煤炭工业出版社, 1990. [14] 卡伊玛柯夫. 矿用电气设备防爆原理[M]. 北京: 机械工业出版社, 1987. 
+[15] Meng Q, Huang W. Calculation and Analysis of Residual Energy Storage in Intrinsically Safe 
+Buck Converter[C]. 22nd International Conference on Electrical Machines and Systems (ICEMS). Harbin, CHINA, 2019: 3655-3658. 
+[16] 刘建华. 爆炸性气体环境下本质安全电路放电理论及非爆炸评价方法的研究[D]. 徐州:  中国矿业大学, 2008. 
+[17] 董建国, 李艳民, 周兴东，等. 本安电源降低火花能量的几个措施[J]. 煤矿安全, 2020,  51(03): 97-99. 
+[18] Hanko J. 克服本安电路火花试验装置缺点采取的新方法及利用改进型装置得到的结果[J]. 电气防爆, 1999(02): 39-43. 
+[19] 刘健, 刘树林, 杨银玲，等. Buck 变换器的输出本质安全特性分析及优化设计[J]. 中国电机工程学报, 2005, 25(19): 52-57. 
+[20] 孟庆海, 许允之, 胡天禄. 电感性本质安全电路电弧放电伏安特性分析[J]. 中国矿业大学学报, 1999, 28(4): 379-381. 
+63 
+
+≦ 77 ≧
+ 
+[21] 孟庆海, 牟龙华, 何学秋. 电感性本质安全电路动态伏安特性参数的确定[J]. 中国矿业大学学报, 2001, 30(3): 265-267. 
+[22] 孟庆海, 牟龙华, 王崇林, 等. 低能电弧放电瞬间的特性分析[J]. 西安科技学院学报,  2002, 22(1): 56-58. 
+[23] 孟庆海, 牟龙华, 王崇林, 等. 本质安全电路的功率判别式[J]. 中国矿业大学学报, 2004,  33(3): 292-294. 
+[24] 封小丹. 基于Power-i 的大功率本质安全电源的设计与实现[D]. 上海: 华东理工大学,  2013. 
+[25] 戚文艳. 恒流型本安开关电源的研究与设计[D]. 徐州: 中国矿业大学, 2014. [26] 曾羿博. 截止型EC 电路火花放电特性研究[D]. 徐州: 中国矿业大学, 2016. 
+[27] Liu S, Wu H, Wang C, et al. Inner Intrinsically Safe Criterion and Design Considerations of 
+Buck Converter Based on Equivalent Inductance[J]. Electric power components and systems,  2019, 47(3): 248-260. 
+[28] Leng Y, Yu D, Han K, et al. OFDM-Based Intrinsically Safe Power and Signal Synchronous 
+Transmission for CC-PT-Controlled Buck Converters[J]. IEEE Transactions on Power  Electronics, 2022, 37(9): 10319-10331. 
+[29] Nune R, Anurag A, Anand S, et al. Comparative analysis of power density in Si MOSFET and 
+GaN HEMT based flyback converters[C]. 10th International Conference on Compatibility,  Power Electronics and Power Engineering (CPE-POWERENG). Bydgoszcz, POLAND, 2016:  347-352.  
+[30] 王兆安等. 电力电子技术[M]. 北京: 机械工业出版社, 2009. 
+[31] 惠海. 基于氮化镓器件的有源箝位反激变换器分析与设计[D]. 西安: 西安科技大学,  2020. 
+[32] 牛雨萱. GaN 有源箝位反激式电源控制策略研究[D]. 杭州: 浙江大学, 2020. 
+[33] J. Millán P, Godignon X, Perpiñà A, et al. A Survey of Wide Bandgap Power Semiconductor  Devices[J]. IEEE Transactions on Power Electronics, 2014, 29(5): 2155-2163. 
+[34] 钱照明, 张军明, 盛况. 电力电子器件及其应用的现状和发展[J]. 中国电机工程学报,  2014, 34(29): 5149-5161. 
+[35] Syu F, Yeh S, Chang Y, et al. Design and implementation of 1 MHz active-clamped resonant 
+flyback converter[C]. 43rd Annual Conference of the IEEE-Industrial-Electronics-Society (IECON). Beijing, CHINA, 2017: 4438-4442. 
+[36] Sun B, Zhang Z, Andersen M A E. A Comparison Review of the Resonant Gate Driver in the 
+Silicon MOSFET and the GaN Transistor Application[J]. IEEE Transactions on Industry  Applications, 2019, 55(6): 7776-7786. 
+64 
+
+≦ 78 ≧
+ 
+[37] 毛奉江. 基于GaN 的副边谐振有源箝位变换器研究[D]. 杭州: 杭州电子科技大学, 2021. [38] Huang X, Feng J, Du W, et al. Design Consideration of MHz Active Clamp Flyback Converter 
+with GaN Devices for Low Power Adapter Application[C]. 31st Annual IEEE Applied Power  Electronics Specialists Conference and Exposition (APEC). Long Beach, CA, 2016: 2334-2341. 
+[39] 陈哲, 崔龙然, 刘春强, 等. 抑制GaN 变换器振铃的高频驱动电路设计[J]. 电力电子技术, 2019, 53(6): 125-127, 133. 
+[40] Yang S, Han S, Sheng K, et al. Dynamic On-Resistance in GaN Power Devices: Mechanisms, 
+Characterizations, and Modeling[J]. IEEE Journal of Emerging and Selected Topics in Power  Electronics, 2019, 7(3): 1425-1439. 
+[41] 肖捷. GaN 器件的开关特性研究及其串扰抑制驱动电路设计[D]. 长沙: 湖南大学, 2021. [42] Zhang W J, Yu J, Cui W T, et al. A Smart Gate Driver IC for GaN Power HEMTs With Dynamic 
+Ringing Suppression[J]. IEEE Transactions on Power Electronics, 2021, 36(12): 14119-14132. [43] Xu H, Tang G, Wei J, et al. Monolithic Integration of Gate Driver and Protection Modules With  P-GaN Gate Power HEMTs[J]. IEEE Transactions on Industrial Electronics, 2022, 69(7): 6784-6793. 
+[44] Xue L, Zhang J. Active clamp flyback using GaN power IC for power adapter applications[C]. 
+32nd IEEE Annual Applied Power Electronics Conference and Exposition (APEC). Tampa, FL,  2017: 2441-2448.  
+[45] 成松林. 氮化镓功率器件栅极驱动技术研究[D]. 成都: 西南交通大学, 2021. 
+[46] Chen C, Wang P, Li S, et al. An Integrated Driver With Bang-Bang Dead-Time Control and 
+Charge Sharing Bootstrap Circuit for GaN Synchronous Buck Converter[J]. IEEE Transactions  on Power Electronics, 2022, 37(8): 9503-9514. 
+[47] Allaei M, Shalchian M, Jazaeri F. Modeling of Short-Channel Effects in GaN HEMTs[J]. IEEE  Transactions on Electron Devices, 2022, 67(8): 3088-3094. 
+[48] Park HP, Jung JH. Design Methodology of Quasi-Resonant Flyback Converter With a Divided  Resonant Capacitor[J]. IEEE Transactions on Industrial Electronics, 2021, 68(11): 10796-10805. [49] 于月森. 本质安全型开关电源基础理论与应用研究[D]. 徐州: 中国矿业大学, 2012. 
+[50] 龙波. 本质安全型有源箝位反激变换器的研究[D]. 徐州: 中国矿业大学, 2020. [51] 刘亚辉. 本安设备用电源模块的设计及实现[J]. 煤炭技术, 2021, 40(7): 181-184. 
+[52] Sreenath V, Semeerali K, George B. A Resistive Sensor Readout Circuit With Intrinsic 
+Insensitivity to Circuit Parameters and Its Evaluation[J]. IEEE Transactions on Instrumentation  and Measurement, 2017, 66(7): 1719-1727. 
+[53] 陈思靖. 矿用本安电源提高输出功率方法的研究[D]. 安徽: 安徽理工大学, 2021. 
+[54] 皇金锋, 李林鸿, 任舒欣, 等. 考虑滤波电容等效串联电阻的输出本质安全型Buck-
+65 
+
+≦ 79 ≧
+ 
+Boost 变换器分析与设计[J]. 电工技术学报, 2021, 36(8): 1658-1670. 
+[55] Alou P, Garcia O, Cobos J A, et al. Flyback with active clamp: a suitable topology for low 
+power and very wide input voltage range applications[C]. 17th Annual IEEE Applied Power  Electronics Conference and Exposition. DALLAS, TX, 2002: 242-248. 
+[56] Erickson 等. Fundamentals of Power Electronics[M]. Dordrecht: Kluwer Academic, 2001. [57] Xue L, Zhang J. Design considerations of highly-efficient active clamp flyback converter using 
+GaN power ICs[C]. 33nd Annual IEEE Applied Power Electronics Conference and Exposition (APEC). San Antonio, TX, 2018: 777-782. 
+[58] Xu S, Qian Q, Shi R, et al. Sampled-Data Modeling for PCM and ZVS Controlled Critical 
+Conduction Mode (CrCM) Active Clamp Flyback (ACF) Converter at Variable Switching  Frequency[J]. IEEE Transactions on Circuits and Systems I: Regular Papers, 2020, 67(10):  3588-3600. 
+[59] Li W, Fan L, Zhao Y, et al. High-Step-Up and High-Efficiency Fuel-Cell Power-Generation 
+System With Active-Clamp Flyback-Forward Converter[J]. IEEE Transactions on Industrial  Electronics, 2012, 59(1): 599-610. 
+[60] Bianco A, Adragna C, Saggini S, et al. A Novel Noncomplementary Active Clamp Flyback 
+Control Technique[C]. 34th Annual IEEE Applied Power Electronics Conference and  Exposition (APEC). Anaheim, CA, 2019: 2155-2158. 
+[61] Taheri M, Milimonfared J, Namadmalan A, et al. Analysis, Design and Implementation of a 
+New Chokeless Interleaved ZVS Forward-Flyback Converter[J]. Journal of Power Electronics,  2011, 11(4): 499-506. 
+[62] 陈冲. 高效率高功率密度DC-DC 电源的研究[D]. 成都: 电子科技大学, 2013. 
+[63] 毛帅. 基于有源钳位的高功率密度反激变换器控制技术研究[D]. 成都: 电子科技大学,  2016. 
+[64] 黄秀成. 非互补有源箝位反激变流器的研究[D]. 杭州: 浙江大学, 2011. 
+[65] Zulauf G, Tong Z, Plummer J D, et al. Active Power Device Selection in High- and Very-High-
+Frequency Power Converters[J]. IEEE Transactions on Power Electronics, 2019, 34(7): 6818-6833. 
+[66] Gautam V, Sensarma P. Enhancing the Voltage Gain of a Flyback Converter Using Leakage  Energy[J]. IEEE Transactions on Industry Applications, 2018, 54(5): 4717-4727. 
+[67] Liu P. Design consideration of active clamp flyback converter with highly nonlinear junction 
+capacitance[C]. 33nd Annual IEEE Applied Power Electronics Conference and Exposition (APEC). San Antonio, TX, 2018: 783-790. 
+[68] Liu P. Small Signal Analysis of Active Clamp Flyback Converters in Transition Mode and Burst 
+66 
+
+≦ 80 ≧
+ 
+Mode[C]. 34th Annual IEEE Applied Power Electronics Conference and Exposition (APEC).  Anaheim, CA, 2019: 241-248. 
+[69] Liu Y, Huang B, Lin C, et al. Design and Implementation of a High Power Density Active-
+Clamped Flyback Converter[C]. 8th International Power Electronics Conference (IPEC-Niigata) / Energy Conversion Congress and Exposition (ECCE Asia). Niigata, JAPAN, 2018: 2092-2096. [70] LaBella T, York B, Hutchens C, et al. Dead time optimization through loss analysis of an active-
+clamp flyback converter utilizing GaN devices[C]. IEEE Energy Conversion Congress and  Exposition (ECCE). Raleigh, NC, 2012: 3882-3889. 
+[71] 刘克峰. 基于数字控制的高效率AC-DC 变换器设计[D]. 杭州: 浙江大学, 2022. 
+[72] Kuo C, Lee J, He Y, et al. A Dynamic Resonant Period Control Technique for Fast and Zero 
+Voltage Switching in GaN-Based Active Clamp Flyback Converters[J]. IEEE Transactions on  Power Electronics, 2021, 36(3): 3323-3334. 
+[73] Reusch D, Strydom J. Evaluation of Gallium Nitride Transistors in High Frequency Resonant 
+and Soft-Switching DC-DC Converters[J]. IEEE Transactions on Power Electronics, 2015,  30(9): 5151-5158. 
+[74] Panov Y, Jovanovic M. Adaptive Off-Time Control For Variable-Frequency, Soft-Switched 
+Flyback Converter At Light Loads[J]. IEEE Transactions on Power Electronics, 2002, 17(4):  596-603. 
+[75] Zhang J, Huang X, Wu X, et al. A High Efficiency Flyback Converter With New Active Clamp  Technique[J]. IEEE Transactions on Power Electronics, 2010, 25(7): 1775-1785. 
+[76] Perrin R, Quentin N, Allard B, et al. High-Temperature GaN Active-Clamp Flyback Converter 
+With Resonant Operation Mode[J]. IEEE Journal of Emerging and Selected Topics in Power  Electronics, 2016, 4(3): 1077-1085. 
+[77] Xue L, Zhang J. Highly Efficient Secondary-Resonant Active Clamp Flyback Converter[J].  IEEE Transactions on Industrial Electronics, 2018, 65(2): 1235-1243. 
+[78] Huang Q, Yu R, Huang A Q, et al. Adaptive zero-voltage-switching control and hybrid current 
+control for high efficiency GaN-based MHz Totem-pole PFC rectifier[C]. 32nd Annual IEEE  Applied Power Electronics Specialists Conference and Exposition (APEC). Tampa, FL, 2017:  1763-1770. 
+[79] Yau Y T, Jiang W Z, Hwu K I. Light-load efficiency improvement for flyback converter based 
+on hybrid clamp circuit[C]. IEEE International Conference on Industrial Technology (ICET).  Taiwan, China, 2016: 329-333. 
+[80] Liu T, Wong T T Y, Shen Z J. A Survey on Switching Oscillations in Power Converters[J]. IEEE  Journal of Emerging and Selected Topics in Power Electronics, 2020, 8(1): 893-908. 
+67 
+
+≦ 81 ≧
+ 
+[81] Lee S, Do H. Soft-Switching Two-Switch Resonant AC-DC Converter With High Power  Factor[J]. IEEE Transactions on Industrial Electronics, 2016, 63(4): 2083-2091. 
+[82] 周洁敏等. 开关电源磁性元件理论及设计[M]. 北京: 北京航空航天大学出版社, 2014. [83] 于孟春. 基于LM5025 的有源箝位反激变换器的设计与实现[D]. 武汉: 华中科技大学, 
+2013. 
+[84] Maniktala 等. 精通开关电源设计[M]. 北京: 人民邮电出版社, 2015. 
+ 
+ 
+68 
+
+≦ 82 ≧
+关键词* 
+本质安全型；氮化镓；开关电源；有源箝位反激变换器  学位授予单位名称* 
+中国矿业大学  论文题名* 
+基于GaN 器件的本质安全型有源箝位反激
+变换器研究  作者姓名* 
+培养单位名称*  中国矿业大学  学科专业*  电气工程 
+密级*  公开 
+ 
+学位论文数据集 
+中图分类号*  TM46 
+学位授予单位代码* 
+10290 
+并列题名* 
+UDC  621.3 
+学位类别*  能源动力 
+Research on Intrinsically Safe Active-clamp 
+Flyback Converter Based on GaN 
+李书昊 
+培养单位代码* 
+10290  研究方向*  本安电源 
+论文提交日期* 
+导师姓名*  评阅人  盲审 
+谭国俊、张晓  答辩委员会主席* 
+邓先明 
+学号* 
+培养单位地址  江苏省徐州市 
+学制*  3 年 
+论文资助  无 
+学位级别*  硕士  论文语种* 
+中文 
+TS20130125P31 
+邮编  221116 
+学位授予年*  2023 年 
+2023 年5 月 
+职称* 
+教授、教授 
+答辩委员会成员 
+张建文、胡堃、叶宗彬、陈家兴、付东山 
+电子版论文提交格式   文本（  ） 图像（  ）  视频（  ）  音频（  ）  多媒体（  ） 
+其他（  ） 
+ 
+电子版论文出版（发布）者 
+ 
+论文总页数* 
+电子版论文出版（发布）地 
+ 
+68 
+注：共33 项，其中带*为必填数据，共22 项。 
+ 
+71 
+权限声明 
+ 
+

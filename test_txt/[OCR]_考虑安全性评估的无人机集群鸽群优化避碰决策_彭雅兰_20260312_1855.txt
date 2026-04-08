@@ -1,0 +1,612 @@
+2026-03-12 18:55:12
+
+≦ 1 ≧
+北京航空航天大学
+学报
+JOERNAL OF BEUINGUNIVERSETY OX AERONAUTIES
+ANDASTRONAETIE
+北京航空航天大学学报 
+Journal of Beijing University of Aeronautics and Astronautics  ISSN 1001-5965,CN 11-2625/V 
+   
+ 
+ 
+《北京航空航天大学学报》网络首发论文   
+题目：  作者：  DOI： 
+收稿日期： 
+网络首发日期：  引用格式： 
+       
+ 
+nki中国知網
+考虑安全性评估的无人机集群鸽群优化避碰决策  彭雅兰，段海滨，魏晨 
+10.13700/j.bh.1001-5965.2025.0444 
+2025-07-04  2025-09-28 
+彭雅兰，段海滨，魏晨．考虑安全性评估的无人机集群鸽群优化避碰决策[J/OL]．北京航空航天大学学报. 
+https://doi.org/10.13700/j.bh.1001-5965.2025.0444   
+网络首发：在编辑部工作流程中，稿件从录用到出版要经历录用定稿、排版定稿、整期汇编定稿等阶
+段。录用定稿指内容已经确定，且通过同行评议、主编终审同意刊用的稿件。排版定稿指录用定稿按照期刊特定版式（包括网络呈现版式）排版后的稿件，可暂不确定出版年、卷、期和页码。整期汇编定稿指出版年、卷、期、页码均已确定的印刷或数字出版的整期汇编稿件。录用定稿网络首发稿件内容必须符合《出版管理条例》和《期刊出版管理规定》的有关规定；学术研究成果具有创新性、科学性和先进性，符合编辑部对刊文的录用要求，不存在学术不端行为及其他侵权行为；稿件内容应基本符合国家有关书刊编辑、出版的技术标准，正确使用和统一规范语言文字、符号、数字、外文字母、法定计量单位及地图标注等。为确保录用定稿网络首发的严肃性，录用定稿一经发布，不得修改论文题目、作者、机构名称和学术内容，只可基于编辑规范进行少量文字的修改。 
+出版确认：纸质期刊编辑部通过与《中国学术期刊（光盘版）》电子杂志社有限公司签约，在《中国学术期刊（网络版）》出版传播平台上创办与纸质期刊内容一致的网络版，以单篇或整期出版形式，在印刷出版之前刊发论文的录用定稿、排版定稿、整期汇编定稿。因为《中国学术期刊（网络版）》是国家新闻出版广电总局批准的网络连续型出版物（ISSN 2096-4188，CN 11-6037/Z），所以签约期刊的网络版上网络首
+发论文视为正式出版。   
+
+≦ 2 ≧
+北京航空航天大学学报 
+考虑安全性评估的无人机集群鸽群优化避碰决策  彭雅兰，段海滨，魏晨 
+（北京航空航天大学 自动化科学与电气工程学院 飞行器一体化控制全国重点实验室, 北京 100191) *通信作者  段海滨，E-mail：hbduan@buaa.edu.cn 
+摘要  为提高无人机（UAV）集群在复杂环境中的避碰能力与协同效率，提出了一种考虑安全性评估的无人机集群鸽群优化避碰决策机制。通过分析无人机集群局部冲突风险与整体网络协调程度，构建多维安全性评估指标体系；利用主成分分析法对集群状态进行综合安全评估，并将避碰决策分为安全、警戒与高危三个阶段。基于综合安全得分动态调节的人工势场函数，实现个体避碰控制参数的自适应调整。为进一步提升在高风险状态下集群全局避碰协同效率，引入鸽群优化（PIO）算法对无人机运动方向与避碰参数进行协同优化。仿真测试结果表明：所提方法在保持集群稳定性的同时有效降低了局部冲突概率，验证了该方法的有效性与实用性。 
+关键词  无人机；鸽群优化；避碰决策；安全性评估；主成分分析法；人工势场法 
+中图分类号  V221+ .3；TB553  
+文献标志码  A 
+ 
+DOI:  DOI：10.13700/j.bh.1001-5965.2025.0444 
+A safety-evaluation-driven UAV swarm collision avoidance decision-making 
+based on pigeon-inspired optimization  PENG Yalan, DUAN Haibin, WEI Chen 
+（National Key Laboratory of Aircraft Integrated Flight Control, School of Automation Science and Electrical Engineering, Beihang University,  Beijing 100191, China） 
+*DUAN Haibin ，E-mail: hbduan@buaa.edu.cn 
+Abstract  To improve the collision avoidance capability and coordination efficiency of unmanned aerial vehicle(UAV)  swarms operating in complex environments, this paper proposes an adaptive avoidance decision-making mechanism that  integrates safety assessment with pigeon-inspired optimization (PIO). A multidimensional safety evaluation index system is  constructed by analyzing both local conflict risks and the overall coordination level of the swarm. Principal component  analysis is employed to derive a comprehensive safety score, based on which a three-stage avoidance control strategy is  formulated. An artificial potential field function with adaptively tuned parameters is designed according to the safety score,  enabling responsive and autonomous individual-level control. Furthermore, to improve global cooperative avoidance under  high-risk scenarios, the improved PIO algorithm is embedded to jointly optimize the velocity direction and avoidance  parameters of swarm members. Simulation results confirm that the proposed approach significantly reduces local conflict  probability while maintaining swarm cohesion, thereby validating its effectiveness and robustness in dynamic environments.  Key words  unmanned aerial vehicle; pigeon-inspired optimization; collision avoidance decision; safety evaluation; principal  component analysis; artificial potential field 
+随着人工智能、无线通信与导航定位等技术的飞速发展，无人机（unmanned aerial vehicle,  UAV）已广泛应用于环境监测、应急救援、空中测绘、物流配送、军事侦察等多种复杂任务场景。由多架无人机组成的集群因其具有高效协同、自主性强、空间覆盖能力广等优势，逐渐成为空中自主系统的重要发展方向[1-3]。然而，在复杂空域中，无人机集群在自主飞行过程中不可避免地面临空间拥堵、路径交叉、局部冲突等问题[4]，因此，如何实现高效、鲁棒的无人机集群避碰与协同控制策略，
+                                                         收稿日期：2025-07-04 
+基金项目：国家自然科学基金（U24B20156，62350048，T2121003） 
+Fund： National Natural Science Foundation of China (U24B20156, 62350048,T2121003) 
+2025-09-28 09:08:12
+https://link.cnki.net/urlid/11.2625.V.20250926.1757.004
+网络首发时间： 
+ 
+ 
+ 
+  网络首发地址：                                       
+ 
+ 
+
+≦ 3 ≧
+2 
+已成为当前无人系统研究的热点与难点问题。 
+北京航空航天大学学报 
+传统无人机避碰方法可分为基于规则约束、基于轨迹预测、基于优化算法以及基于人工势场法（artificial potential field, APF）等类别[5-7]。其中，APF 方法由于计算简单、适用于分布式控制，适合机载实时控制，广泛应用于多无人机的避碰控制与路径引导[8-10]。其基本思想是将目标建模为吸引源，障碍物建模为排斥源，通过构造势函数合成控制力，引导个体运动。然而，该方法在处理复杂空间结构或多障碍环境时，易陷入局部极小值、产生路径震荡，且缺乏对集群整体拓扑结构与安全态势的感知与反馈机制，导致避碰效果有限[11]。Hao 等[12]在复杂障碍场景中结合风险评估，对人工势场项进行结构化改进并显著提升了路径可行性与平滑性，缓解了传统APF 的局部极小值与震荡问题。面向群体编队协同的APF 与一致性控制耦合问题，Wang 等[13]将改进APF 与一致性控制优化用于无人机编队碰撞与通信距离的双约束维护，验证了在通信约束下的收敛与稳定性。Chang 等[14]提出基于速度阈值的多一致性APF 框架，可在保持联通与避碰的同时实现多子群编队的自适应分合与变换。 
+近年来，研究者将各种智能优化算法引入无人机路径优化与避碰控制中。鸽群优化（pigeon-inspired optimization, PIO）算法作为一种新型生物启发式群体智能算法，模拟鸽子迁徙中的“地图-指南针”导航与“地标”记忆策略，在路径规划、多目标调度与多无人机协同中展现出优越性能[15-17]。 Shen 等[18]将仿生社交学习机制应用于鸽群优化算法，用于解决具有协同检测功能的多无人机协同路径规划问题。Sun 等[19]研究了基于学习辅助进化鸽群优化算法的无人机集群机动决策，通过结合学习进化机制，解决无人机集群空战中的子任务，在全面评估战场态势后，选择最优策略。 
+当前研究多聚焦于几何避碰或优化路径生成，缺乏对无人机集群飞行安全性与行为一致性的量化评估。影响集群安全性能的因素不仅包括个体间的空间距离，还涉及接近速率、排斥力、拓扑结构等多维信息[20-21]。如何在避碰策略中引入动态安全性评估机制，从而实现对避碰参数的自适应调整，是提高无人机集群智能性和鲁棒性的关键[22]。 
+从风险感知与智能控制角度出发，本文提出了一种考虑安全性评估的无人机集群鸽群优化避碰决策，将多维安全性评估机制引入无人机集群避碰控制中。基于无人机个体运动状态与集群结构稳定性，构建了完整的安全性评估—局部控制—全局优化协同框架。利用主成分分析法（principal  component analysis, PCA）融合多维评估指标，生成综合安全得分用于调节集群避碰控制策略。引入鸽群启发优化算法，通过搜索加速度方向空间与控制参数组合，提升个体路径选择的全局性与自适应性。该集群避碰策略兼顾快速响应与优化收敛，旨在构建一种面向动态环境、自适应性强、可扩展的无人机集群避碰决策机制。 
+本文主要贡献如下： 
+1）提出了“安全评估-策略分级-优化调度”的一体化避碰框架，以综合安全性评估得分（formal  safety assessment，FSA）打通风险感知与控制参数之间的闭环，实现基于安全等级的自适应权重人工势场法与高危触发鸽群优化算法的协同。 
+2）设计了兼顾局部几何冲突与全局拓扑稳定性的多维安全评估指标集，并利用主成分分析法生成正交、低冗余的综合安全得分，驱动控制算法参数。 
+3）在高危态势下引入改进鸽群优化算法，在不显著增加计算负担的前提下提升全局协同避碰效率与鲁棒性。 
+1 无人机集群安全性评估模型  1.1 无人机集群安全评估指标体系 
+为全面刻画无人机集群在复杂环境中的风险态势，综合考虑无人机之间的距离、速度、方向与集群结构稳定性等因素，从局部冲突风险与整体网络协调维度出发，构建无人机集群多维度安全性评估指标体系，量化集群在不同态势下的潜在碰撞风险与结构脆弱性[23]。以四旋翼无人机为例，建立安全性评估模型，双无人机间冲突如图1 所示。 
+ 
+
+≦ 4 ≧
+彭雅兰等  考虑安全性评估的无人机集群鸽群优化避碰决策 
+图1 双无人机冲突 
+Fig.1Two-UAV conflict scenario 
+ 
+3 
+1）接近速率A 反映无人机个体与邻居之间是否存在逼近趋势，是冲突预测的重要依据。无人机 i、无人机j 与路径冲突交点构成一个三角形。机间接近速率越大，冲突风险越高。假设无人机i 与其感知半径R 内所有无人机进行信息交互，组成无人机i 的邻居集合ℝ𝑖。定义无人机i 与其邻居𝑗∈ℝ𝑖 之间的接近速率为 
+   
+A𝑖𝑗= cos(𝛼𝑖𝑗) 𝑉𝑖+ 𝑐𝑜𝑠(𝛼𝑗𝑖) 𝑉𝑗 
+|𝜒𝑖−𝜑𝑖𝑗||𝜒𝑖−𝜑𝑖𝑗| ≤𝜋 2 −|𝜒𝑖−𝜑𝑖𝑗|, |𝜒𝑖−𝜑𝑖𝑗| > 𝜋 
+𝛼𝑖𝑗= {
+(1) (2) 
+式中：χ𝑖为无人机i 的航向角；𝜑𝑖𝑗为无人机j 相对于i 的方位角；𝛼𝑖𝑗为无人机i 的航向与两架无
+人机连接线之间形成的锐角。 
+无人机i 的接近速率指标I 定义为其与周围无人机之间接近速率的最大值： 
+   
+𝑗∈ℝ𝑖(A𝑖𝑗)  I𝑖= max
+2）局部势能指标E 衡量无人机i 与其邻居集合ℝ𝑖内所有无人机之间距离的紧迫程度，定义为 
+𝜏
+E𝑖= ∑
+𝑗∈ℝ𝑖
+1(
+𝑑𝑖𝑗−
+1 R)
+ 
+(3) (4) 
+式中：𝑑𝑖𝑗= ‖𝒑𝑖−𝒑𝑗‖；𝜏> 1为指数因子，一般取𝜏= 2。局部势能越大，个体处于越拥挤、危险
+的位置。 
+3）最大势能指标P 度量集群中最不安全个体的极端风险程度。当无人机i 与无人机j 的局部势能指标相等时，即Ei=Pj，为区分冲突风险，定义无人机i 的最大势能为 
+   
+式中：N 为集群中无人机数量。 
+P𝑖=
+𝑖∈{1,…,𝑁}(E𝑖)  max
+4）排斥力指标F 为无人机i 所受人工势场排斥力之和： 
+F𝑖= ∑
+𝑗∈ℝ𝑖
+1(𝑘𝑟(
+𝑑𝑖𝑗−
+1 𝑑0)
+1 2 − 𝑑𝑖𝑗
+𝜕𝑑𝑖𝑗 𝜕𝒑𝑖)
+ 
+式中：𝑘𝑟为排斥系数；𝑑0为排斥力作用阈值；𝒑𝑖为无人机i 位置。 
+(5) (6) 
+5）最大排斥力指标𝐹max与最大势能指标类似，即当无人机i 与无人机j 所受排斥力之和相等时，
+最大排斥力更大的个体，冲突风险更高，定义为 
+ 
+max = max
+1
+F𝑖
+𝑗∈ℝ𝑖(𝑘𝑟(
+𝑑𝑖𝑗−
+1 𝑑0)
+1 2 −
+𝜕𝑑𝑖𝑗 𝜕𝒑𝑖) 
+(7) 
+𝑑𝑖𝑗
+6）节点度D 为与无人机i 存在信息交互的无人机个体数。一般而言，机间距离越近，冲突风险
+越高，将两架无人机之间距离的倒数作为权重，定义无人机的加权节点度W 为 
+     
+ 
+D𝑖= ∑
+𝑁 𝑗=1
+𝑙𝑖𝑗
+ 
+𝑙𝑖𝑗= {1, 𝑑𝑖𝑗≤𝑅
+0, 𝑑𝑖𝑗> 𝑅 
+W𝑖= ∑
+𝑁 𝑗=1
+𝑙𝑖𝑗𝜔𝑖𝑗
+ 
+(8) (9) (10) 
+
+≦ 5 ≧
+4   
+𝜔𝑖𝑗=
+1 𝑑𝑖𝑗 
+北京航空航天大学学报 
+(11) 
+式中：𝑙𝑖𝑗为无人机i 与无人机j 间的邻接系数，𝑙𝑖𝑗= 1代表机间存在数据交互；𝜔𝑖𝑗为无人机i 与
+无人机j 间节点度权重。 
+7）平均强度Si 指标衡量无人机i 与其他无人机间接近程度，定义为 
+ 
+S𝑖=
+1 𝑁∑
+𝑁 𝑗=1
+𝑙𝑖𝑗𝜔𝑖𝑗
+ 
+平均强度值越高，代表无人机个体信息传输密度与结构紧密度越高。 
+(12) 
+8）平均聚类系数C 量化所有无人机的密集程度。考虑复杂网络具有明显的聚类特征，定义聚类
+系数量化相邻无人机间的互联程度： 
+   
+𝑐𝜔(𝑖) =
+1
+𝜔(𝑘𝑖−1) ∑ 𝑘𝑖
+C𝑖=
+1 𝑁∑
+𝑗,𝑘
+𝑁 𝑖=1
+𝜔𝑖𝑗+𝜔𝑗𝑘
+2
+𝑐𝜔(𝑖)
+ 
+𝑙𝑖𝑗𝑙𝑗𝑘𝑙𝑘𝑖
+ 
+(13) (14) 
+𝜔为聚类因子。C𝑖∈[0,1]，当C𝑖= 0，集群中各无人机相互
+式中：𝑐𝜔(𝑖)为无人机i 的聚类系数；𝑘𝑖
+隔离，不存在冲突风险；当C𝑖= 1，集群中任意两架无人机之间都存在至少一条信息交互链路，冲突风险较高。 
+通过上述指标的联合评估，可同时检测无人机集群内部冲突与整体网络结构演化趋势，为避碰算法提供有效反馈基础。 
+1.2 主成分分析法与综合安全性评估模型 
+为克服多指标评估中数据维度冗余、指标间相关性高等问题[24]，本文引入主成分分析法，通过对标准化后的指标数据矩阵进行特征分解，提取能反映集群避碰风险特征的主成分，并将其映射为综合
+安全性评估值，作为后续改进人工势场权重调节和避碰优化的关键驱动因子。  1.2.1 主成分分析法 
+设无人机集群安全性指标矩阵为 
+ 
+𝐘= [𝑦𝑖𝑗]𝑁×𝑀 
+(15) 
+式中：yij 为无人机i 的第j 个安全性评估指标值；N 为无人机总数；M 为评估指标个数。为消除
+′ ]M×N： 
+数据量纲差异，采用零均值单位方差标准化，得到安全性指标标准化矩阵Y′=[𝑦𝑖𝑗
+     
+ 
+′ = 𝑦𝑖𝑗
+𝑦𝑗̅ =
+̅̅̅ 𝑦𝑖𝑗−𝑦𝑗 𝜎𝑗 
+1 𝑁∑
+𝜎𝑗= √1
+𝑁−1 ∑
+𝑁
+𝑁 𝑖=1
+𝑦𝑖𝑗
+ 
+(𝑦𝑖𝑗−𝑦𝑗̅)
+𝑖=1
+2
+ 
+式中：𝑦𝑗̅与𝜎𝑗分别为第j 个安全性评估指标的均值与标准差。  计算标准化评估数据的协方差矩阵： 
+𝐙𝛜=
+1
+𝑁−1 𝐘′𝑇𝐘′ 
+(16) (17) (18) 
+(19) 
+对协方差矩阵S 进行特征值分解，得到其特征值λ1≥λ2≥…≥λM，对应的特征向量为v1，v2，…，
+vM。 
+主成分第k 项的贡献率为 
+   
+𝛾𝑘=
+𝜆𝑘 𝑀 ∑ 𝑗=1
+𝜆𝑗
+ 
+选取前𝑀′个主成分，使得累计贡献率达到设定阈值μ： 
+∑
+𝑀′ 𝑘=1
+𝛾𝑘
+≥𝜇 
+式中：设定阈值μ 一般取值为0.85，0.9 或0.95。 
+(20) (21) 
+通过上述主成分分析法处理，将原始存在相关性的评估指标数据映射到相互正交的主成分空间
+中，确保综合评估结果更具独立性与代表性。  1.2.2 综合安全性得分 
+𝑘]： 
+1, 𝜖𝑖
+2,… , 𝜖𝑖
+对于每架无人机，计算其主成分得分𝝐𝑖= [𝜖𝑖  
+
+≦ 6 ≧
+彭雅兰等  考虑安全性评估的无人机集群鸽群优化避碰决策 
+     
+𝑘= ∑ 𝜖𝑖
+𝑀′ 𝑗=1
+′
+𝒗𝑘𝑗∙𝑦𝑖𝑗
+, 𝑘= 1,2, … , 𝑀′ 
+定义每架无人机的综合安全性评估得分F 为主成分得分的加权和： 
+F𝑖= ∑
+𝑘′ 𝑘=1
+𝑘 𝛾𝑘∙𝜖𝑖
+ 
+为便于计算，将综合安全性评估得分进行归一化处理至[0,1]区间： 
+′ = F𝑖
+F𝑖−min(F𝑖) max(F𝑖)−min(F𝑖) 
+5 (22) (23) (24) 
+′越小，说明无人机i 所处环境越安全，发生碰撞可能性越低；反之，则表明其面临较高的冲突 F𝑖
+风险。为简化表述，下文统一使用F𝑖表示无人机i 的归一化综合安全性评估得分。依据每架无人机F 得分，可将其所处状态划分为三个安全等级，如表1 所示。 
+表 1 无人机集群安全等级划分 
+Table 1  UAV swarm security classification 
+等级  安全区  警戒区  高危区 
+综合安全性得分 
+F𝑖≤𝜃1  𝜃1 < F𝑖< 𝜃2  𝜃2 ≤F𝑖 
+模式类型  协同前进  正常避碰  紧急避碰 
+表1 中，𝜃1、𝜃2为策略阈值，可根据任务需求设定。 
+控制策略 
+吸引力占主导，维持队形或目标引导  平衡吸引力与排斥力，进行协调避碰  排斥权重最大化，抑制吸引力，优化避碰 
+安全区无人机处于低风险区域，与周围邻居保持良好间距和协调状态，此时集群优先保持飞行效率。警戒区无人机安全性中等，存在一定冲突风险，需适度增强排斥控制，保持避碰与协同平衡。高危区无人机个体安全性较差，面临局部拥堵或障碍物碰撞风险，此时需最大限度增强避碰控制，保障个体快速逃离高危区域。 
+2  基于综合安全性评估的无人机集群避碰决策  2.1 考虑安全评估的无人机集群避碰决策框架 
+为提升无人机集群在复杂动态环境中的避碰响应能力与协同控制水平，本文构建了一种考虑安全性评估的优化机制，实现多阶段集群避碰决策。该方法以无人机集群综合安全性评估为基础，综合考虑无人机间距离、速度、方向、局部拓扑等特征，建立量化评估模型。结合主成分分析法压缩指标维度，得到综合安全性得分，进而驱动无人机个体避碰策略的自适应调节。 
+无人机集群安全等级划分与避碰决策对应机制如图2 所示，整个控制体系由四个核心部分组成：感知与通信层：每个循环周期内，无人机通过本地传感器与组网通信设备获取自身与邻居无人机的位置信息、速度信息以及任务目标位置，同时读取包括感知半径、势场参数、风险阈值、自适应系数和 PIO 算法参数在内的控制配置；安全性评估层：无人机基于感知信息，实时计算与邻居间的相对状态，通过预定义的评估函数获得安全性指标；分级策略判定层：依据综合安全性评估得分与两级风险阈值𝜃1、𝜃2将状态划分为安全区、警戒区和高危区。安全区与警戒区调整吸引力与排斥力权重以增强人工势场法避碰能力，而高危区则触发PIO 优化模块，对APF 方向进行全局-局部两阶段搜索优化；策略执行与状态更新层：对于高危状态下得到的PIO 优化结果，与APF 方案进行基于综合安全性评估得分适应度的策略融合，选取更优加速度指令，并经过动力学约束与饱和处理后更新无人机的位置和速度，实现下一周期的安全飞行与协同推进。 
+APF 可由综合安全性评估得分驱动对权重进行即时调节，并提供稳定、可控的初始加速度，与 PIO 全局方向搜索形成局部与全局互补，在高危态势下形成两阶段优化。该框架通过评估-分级-自适应控制-优化融合的闭环方式，实现了风险感知驱动的无人机集群动态避碰决策，有效兼顾了安全性与协同性。 
+ 
+
+≦ 7 ≧
+6 
+感知/通信数据输入（局部邻域信息，任务目标与算法参数）
+安全性评估层
+1）计算评估指标:A,E,P,F,Fmax,W,S,C; 2)主成分分析法处理，得到综合安全得分;
+3）
+安全区 F
+警戒区高危区
+，归一化处理。
+综合安全性得分适度增强任
+务目标引导适度增强排斥控制
+自适应权重人工势场法
+改进鸽群优化避碰控制快速逃离高危区域
+策略融合判断无人机
+图2 安全等级驱动避碰决策框架 
+Fig.2 Framework of security-level-driven collision avoidance 
+2.2 自适应权重人工势场法 
+传统人工势场法中，经典吸引力势场函数𝑈𝑎𝑡𝑡为[25] 
+     
+𝑈𝑎𝑡𝑡(𝑋) =
+2 
+1
+2 𝑘𝑎|𝒙−𝒙𝑔|
+式中：𝑘𝑎为吸引力系数；x 和xg 分别为无人机和目标位置矢量。 
+北京航空航天大学学报 
+ 
+(25) 
+通过计算目标对无人机产生吸引力势函数的梯度，可以计算得到吸引力𝐹𝑎𝑡𝑡为 
+𝐹𝑎𝑡𝑡(𝑋) = −∇𝑈𝑎𝑡𝑡(𝑋) = 𝑘𝑎(𝒙−𝒙𝑔) 
+对于躲避障碍物的无人机，建立排斥力势场𝑈𝑟𝑒𝑝： 
+1
+2 𝑘𝑟(
+𝑈𝑟𝑒𝑝(𝑋) = {
+1 𝑑−
+1 𝑑0)
+2
+𝑑≤𝑑0
+ 
+0𝑑> 𝑑0
+(26) (27) 
+式中：𝑘𝑟为排斥力系数；𝑑0为排斥力势场有效距离，当障碍物与无人机间距离𝑑大于𝑑0，障碍物
+不再对无人机产生排斥力。 
+   
+ 
+排斥力𝐹𝑟𝑒𝑝为排斥力势场梯度： 
+𝐹𝑟𝑒𝑝(𝑋) = −∇𝑈𝑟𝑒𝑝(𝑋) 
+= {𝑘𝑟(
+1 𝑑−
+1 𝑑0)
+1 𝑑2 −
+𝜕𝑑
+𝜕𝒙𝑑≤𝑑0
+0𝑑> 𝑑0
+ 
+(28) 
+
+≦ 8 ≧
+彭雅兰等  考虑安全性评估的无人机集群鸽群优化避碰决策 
+式中：𝑘𝑟为排斥力系数。 
+ 
+合力𝐹𝑠𝑢𝑚可表示为 
+𝐹𝑠𝑢𝑚= 𝐹𝑎𝑡𝑡−𝐹𝑟𝑒𝑝 
+7 (29) 
+传统人工势场法在避碰控制中存在参数固定、响应迟钝等问题，难以适应高动态环境下的无人机
+集群协同避碰需求。为提升避碰控制算法智能化与灵活性，引入基于综合安全性评估得分的权重调节机制，实现势场参数的个体化动态调整，使得风险较高的个体表现出更强烈的趋避行为。排斥力与吸引力权重调节函数分别为 
+   
+𝑖= 𝑘𝑟∙(1 + 𝛼F𝑖)  𝑘𝑟
+𝑖= 𝑘𝑎∙(1 −𝛽)  𝑘𝑎
+(30) (31) 
+式中：F𝑖∈[0,1]为归一化处理后的综合安全性评估得分；𝛼、𝛽∈[0.5,1]为权重调节灵敏度系数；
+𝑘𝑟与𝑘𝑎分别为标准排斥力系数与吸引力系数。 
+该权重调节机制能够使处于高冲突风险的无人机自动增强排斥力并弱化目标吸引力，从而迅速避开冲突区域，且不易陷入局部最小值点；而处境较为安全的无人机个体将继续保持正常航向，维持无人机集群整体飞行任务的推进效率。 
+2.3 基于改进鸽群优化的无人机集群避碰控制 
+在多无人机集群自主飞行过程中，由于集群内部个体间频繁交互及动态环境干扰，容易出现局部冲突、路径拥挤、协调失效等问题。人工势场法具有良好的实时避碰能力，但存在局部极小值、路径震荡和集群行为失控等局限。为弥补其不足，引入鸽群启发优化算法，通过全局协同优化机制对集群状态进行动态调整，从而实现局部避碰与群体协同的统一融合。 
+若无人机综合安全性得分超过𝜃2，说明局部风险较大，个体立即启动鸽群优化避碰控制策略进行强化避碰。 
+融合APF 与PIO 的集群避碰决策机制，以人工势场计算无人机的加速度作为初始状态，在此基础上，构建基于综合安全性评估指标的适应度函数，通过PIO 迭代搜索优化加速度方向，从而得到更为安全和协调的控制策略。 
+该融合策略分为以下四个主要步骤： 
+1）局部人工势场感知避碰：利用人工势场计算无人机个体受目标吸引与障碍物、邻居排斥的加速度。 
+2）全局方向优化：将该加速度方向作为PIO 的初始解，构建适应度函数进行群体优化。 
+Step1 初始化。假设Np 只鸽子在D 维搜索空间中，第i 只鸽子在第t 次迭代中位置与速度分别为 𝑡。鸽子初始化位置为无人机加速度单位方向[26]： 
+𝑡与𝑉𝑖 𝑥𝑖
+     
+𝑜= 𝑥𝑖
+𝑎𝑖‖𝑎𝑖‖ 
+(32) 
+优化方向目标为提高无人机集群安全性与协调性，引入综合安全性评估指标，构造代价函数： 
+𝑡) 
+𝑓𝑖(𝑡) = F𝑖(𝑥𝑖
+Step2 地图-指南针算子阶段，最大迭代次数为Nc1，鸽子速度与位置更新规则为 
+𝑡−1 −𝑥𝑖
+𝑡−1 ∙𝑒−𝑟𝑡+ 𝑟𝑎𝑛𝑑∙(𝑥best 𝑡= 𝑉𝑖
+𝑡−1)
+{𝑉𝑖
+ 
+𝑡−1 + 𝑉𝑖 𝑡= 𝑥𝑖
+𝑡
+𝑥𝑖
+𝑡−1 为当前鸽群最优位置。 
+式中：r 为地图和指南针因子；𝑟𝑎𝑛𝑑为[0,1]范围内的随机数；𝑥best
+(33) (34) 
+Step3 地标算子阶段，最大迭代次数为Nc2。鸽子依靠鸽巢附近的地标导航，远离目的地的鸽子
+在迭代中被依次抛弃。当迭代次数Nc1<t≤Nc2 时，鸽子速度与位置更新规则为 
+   
+𝑡−1
+式中：𝑥center
+𝑡−1 𝑥center
+=
+𝑁𝑝𝑡−1 ∑
+𝑖=1
+𝑡−1𝐹𝐼𝑇(𝑥𝑖
+𝑡−1)
+𝑥𝑖 𝑁𝑝𝑡−1
+𝑁𝑝𝑡−1∙∑
+𝑖=1
+𝑡−1) 𝐹𝐼𝑇(𝑥𝑖
+ 
+为鸽群在𝑡−1时刻的中心位置；𝑁𝑝𝑡−1为𝑡−1时刻鸽群中鸽子数量。 
+𝑡−1) = 𝑇(𝑥𝑖
+1 𝑓𝑖(𝑡−1)+𝜀 
+式中：𝜀表示一个极小数，以确保分母不为零；𝑁𝑝𝑡−1表示𝑡−1时刻的鸽子数量。   
+(35) (36) 
+
+≦ 9 ≧
+8   
+𝑇̅global 𝑡−1
+=
+∑
+𝑁𝑝𝑡−1
+𝑖=1
+𝑡−1) 𝑇(𝑥𝑖
+𝑁𝑝𝑡−1
+ 
+北京航空航天大学学报 
+(37) 
+𝑡−1 表示𝑡−1时刻鸽群的平均适应度。将鸽群中每个鸽子个体随机排列为环形拓扑结
+式中：𝑇̅global
+构，每只鸽子和它左、右两边的鸽子构成小组： 
+ 
+𝑡−1 = 𝑇̅local
+𝑡−1 )
+𝑡−1)+𝑇(𝑥left
+𝑡−1)+𝑇(𝑥right
+𝑇(𝑥𝑖
+ 
+(38) 
+3
+𝑡−1 表示小组内在𝑡−1时刻的平均适应度值；𝑇(𝑥left
+𝑡−1 )分别为鸽子i 在环形拓扑
+式中：𝑇̅local
+𝑡−1)与𝑇(𝑥right
+结构中左、右邻居的适应度值。 
+ 
+𝑡−1
+式中：𝑥localcenter 邻居的位置坐标。   
+𝑡−1
+𝑥localcenter
+=
+𝑡−1+𝑥left
+𝑡−1+𝑥right
+𝑡−1
+𝑥𝑖
+ 
+(39) 
+3
+𝑡−1 分别为鸽子i 在环形拓扑结构中左、右 𝑡−1与𝑥right
+为𝑡−1时刻小组的中心坐标；𝑥left
+𝑡−1 + 𝑟𝑎𝑛𝑑∙(𝑥center 𝑡= 𝑥𝑖
+𝑡−1
+  𝑥𝑖
+𝑡−1 < 𝑇̅global
+𝑇̅local
+{  
+𝑡−1
+𝑡−1), −𝑥𝑖
+ 
+𝑡−1 + 𝑟𝑎𝑛𝑑∙(𝑥localcenter
+𝑡−1
+𝑡= 𝑥𝑖 𝑥𝑖
+𝑡−1 ≥𝑇̅global
+𝑇̅local
+𝑡−1
+𝑡−1), −𝑥𝑖
+(40) 
+鸽群中的个体在环形拓扑结构中两两对比位置优劣，优胜鸽子向整个鸽群中最优位置学习，落败鸽子不仅需要向整个鸽群学习，还需向优胜鸽子学习。 
+ 
+𝑡= 𝑁𝑝
+𝑁𝑝𝑡−1 2  
+(41) 
+按照代价函数值将鸽子排序，在每次迭代中舍弃鸽群中代价函数值低的一半个体，直至𝑡> 𝑁𝑐1 + 𝑁𝑐2，结束循环,得到最优加速度方向𝑎𝑖
+PIO。 
+3）策略融合判断：比较APF 和PIO 输出的综合安全性得分，选择最优控制策略。引入控制融合
+判断函数，对比两种控制策略下适应度值： 
+   
+PIO, 𝑎max), 𝑓𝑖
+final = {max(𝑎𝑖 𝑎𝑖
+PIO < 𝑓𝑖
+APF APF 
+PIO ≥𝑓𝑖
+APF, 𝑎max), 𝑓𝑖
+max(𝑎𝑖
+式中：𝑎max为无人机最大加速度限制。 
+4）无人机状态更新：根据最终加速度更新个体速度与位置。 
+{
+final ∙∆𝑡
+𝑣𝑖(𝑡+ 1) = 𝑣𝑖(𝑡) + 𝑎𝑖
+𝑝𝑖(𝑡+ 1) = 𝑝𝑖(𝑡) + 𝑣𝑖(𝑡+ 1) ∙∆𝑡 
+(42) (43) 
+通过上述综合安全性评估得分驱动避碰机制，无人机个体可根据所处安全态势实时自适应调整避
+碰策略，避免单一、固定控制行为所带来的低效率问题，为后续优化算法提供良好初始基础和局部避碰能力保障。 
+3  仿真实验设计与结果分析 
+为验证本文所提考虑安全性评估的无人机集群鸽群优化避碰决策，设计5 架无人机穿越设置有多个障碍物的复杂环境。每架无人机初始速度为10m/s ，初始加速度为0 ，无人机最大速度 vmax=15m/s，最大加速度amax=10m/s2，感知半径R=300m，基于综合安全得分的无人机集群安全等级划分阈值𝜃1 = 0.3，𝜃2 = 0.7，在集群前进方向上，设置6 个圆柱形障碍物。设定最大仿真时间200s，步长0.05s，算法中各参数设置如表2 所示。 
+安全阈值𝜃1与𝜃2决定了APF 与PIO 控制模式的切换区间，较小的𝜃1会使集群更早进入“警戒区”，从而提高避碰控制保守性，显著降低冲突次数，但也同时导致路径绕行与飞行时间增加；而较大的𝜃2 会延迟进入“高危区”，延缓PIO 启动，在短时间内冲突次数上升，但能够减少全局优化计算频率从而降低计算负担。APF 权重系数kr 与ka 在不同安全等级下动态调节排斥力与吸引力，较大的排斥力系数kr 能在高风险态势下放大排斥力，提升避碰效果，但过大可能导致排斥过冲，引发飞行轨迹震荡；较小的吸引力系数ka 在高风险态势中能够抑制吸引力，强化避障动作，但若设置过低，则可能导致任
+ 
+
+≦ 10 ≧
+彭雅兰等  考虑安全性评估的无人机集群鸽群优化避碰决策  务执行延迟。表 2 算法参数 
+Table 2Parameters of algorithms 
+算法  APF 
+PIO 
+参数  ka  kr  d0  α  β  Np  Nc1  Nc2  r 
+数值  5  15  200m  0.75  0.75  20  100  80  0.02 
+描述  吸引力系数  排斥力系数 
+排斥力势场有效距离  权重调节灵敏度系数  权重调节灵敏度系数  鸽子种群数量 
+地图和指南针算子迭代次数 
+地标算子迭代次数  地图和指南针因子 
+9 
+图3、图4 分别给出了考虑安全性评估的无人机集群鸽群优化算法避碰三维飞行轨迹与飞行轨迹俯视图。 
+-UAV 1 UAV2-UAV3-UAV4 UAV5
+100-
+600
+50-
+H 200 180 160 140
+)
+120 100 80 60 40 20
+0 200
+0
+150
+100 Y(m)
+50
+0
+0
+图3 三维飞行轨迹 
+Fig.33D flight path of UAV swarm 
+100
+200
+X(m)
+300
+400 200
+X(m)
+ 
+UAV1 UAV 2 UAV3 UAV 4 UAV5
+400
+图4 飞行轨迹俯视图 
+Fig.4Top view of flight path of UAV swarm 
+500  
+由图3 和图4 可知，在本文所提出避碰控制策略作用下，无人机集群可稳定飞行通过复杂环境，且未发生机间碰撞。 
+为验证所提避碰控制策略必要性，在相同初始条件和参数设置下，将本文所提方法分别与单独利用人工势场法、粒子群优化算法与鸽群优化算法避碰控制的无人机集群飞行进行仿真验证。四种避碰
+ 
+
+≦ 11 ≧
+10 
+北京航空航天大学学报 
+控制算法下关键安全性评估指标对比结果如表3 所示（取10 次仿真实验结果平均值）。在任务约束下，PIO 通常在20-50 次迭代内收敛至稳定解，且在多次实验中收敛结果波动较小，验证了其在高危状态下的快速响应与稳定性。 
+表 3 安全性评估指标数据 
+Table 3Data on security assessment indicators 
+方法  A  E  Fmax  W  S  C  F𝑖  冲突次数 
+APF  1.42  117.8  19.3  5.1  0.49  0.53  0.75  5.1 
+PSO  1.17  96.5  14.7  4.6  0.42  0.45  0.67  2.4 
+PIO  1.12  91.1  13.5  4.4  0.38  0.41  0.62  1.2 
+FSA-PIO  0.95  78.9  10.2  3.8  0.32  0.35  0.51  0.2 
+由表3 可见，本文所提考虑安全性评估的无人机集群鸽群优化避碰决策方法在各个安全性评估指标方面均不同程度优于其他三种基本避碰控制算法。其优越性在于，算法中主成分分析法将各个评估指标压缩为互为正交的主成分并以贡献率加权，形成多元风险统一评分。分级控制将抽象评分转换为具体控制方式，并通过策略融合判断，确保不会因个别采样波动而生成不安全指令。FSA-PIO 算法具
+有较好的全局路径规划与局部避碰能力，可有效解决复杂环境中的无人机集群避碰问题。  4 结 论 
+针对无人机集群安全性评估与避碰控制问题，本文提出了一种考虑安全性评估的无人机集群鸽群优化算法避碰决策。 
+1）构建了一种无人机集群多维安全性评估指标体系，包含接近速率、势能、排斥力、网络拓扑特征等关键指标，从微观运动特性与宏观结构稳定性两方面评估无人机安全状态。 
+2）利用主成分分析法，实现了多评估指标融合为单一综合安全性评估得分，为后续控制器调节提供了统一度量依据。 
+3）根据无人机综合安全性评估得分调节人工势场吸引力与排斥力权重，构建了一种响应式避碰策略。 
+4）引入鸽群优化算法对加速度方向与路径进行优化，有效克服了局部最优与集群内部冲突困境，提升无人机集群整体避碰质量。 
+未来可进一步考虑复杂对抗环境中无人机集群中的信息不完备与通信滞后问题，扩展无人机集群
+鲁棒控制的协同安全性评估理论体系。  参考文献（References） 
+[1] SHARMA R, GHOSE, D. Collision avoidance between UAV clusters using swarm intelligence techniques[J]. International Journal of 
+Systems Science, 2009, 40(5):521–538. 
+[2] JAVED S, HASSAN A, AHMAD R, et al. State-of-the-art and future research challenges in UAV swarms[J]. IEEE Internet of Things Journal, 
+2024, 11(1): 19023-19045. 
+[3] HUANG S Y, ZHANG H B, HUANG Z Y, et al. E2CoPre: energy efficient and cooperative collision avoidance for UAV swarms with 
+trajectory prediction[J]. IEEE Transactions on Intelligent Transportation Systems, 2024,25(7): 6951-6963. 
+[4] REZAEE M R, HAMID N A W A, HUSSIN M, et al. Comprehensive review of drones collision avoidance schemes: challenges and open 
+issues[J]. IEEE Transactions on Intelligent Transportation Systems, 2024, 25(7): 6397-6426. 
+[5] DEBNATH D, VANEGAS F, SANDINO J, et al. A review of UAV path-planning algorithms and obstacle avoidance methods for remote 
+sensing applications[J].Remote Sensing, 2024, 16(21):4019. 
+[6] ROBERGE V, TARBOUCHI M, LABONTE G, et al. Comparison of parallel genetic algorithm and particle swarm optimization for real-time 
+UAV path planning[J]. IEEE Transactions on Industrial Informatics, 2013, 9(1): 132-141. 
+[7] ZHOU X, ZHU J C, ZHOU H Y, et al. EGO-swarm: afully autonomous and decentralized quadrotor swarm system in cluttered 
+environments[C]//2021 IEEE International Conference on Robotics and Automation (ICRA), Xi'an, China, 2021, 4101-4107. 
+[8] WU Z, DONG S, YUAN M, et al. Rotate artificial potential field algorithm toward 3D real-time path planning for unmanned aerial 
+ 
+
+≦ 12 ≧
+彭雅兰等  考虑安全性评估的无人机集群鸽群优化避碰决策 
+11 
+vehicle[J].Proceedings of the Institution of Mechanical Engineers, 2022, 237(4):940-955. 
+[9] ZHANG Y X, CHEN J B, CHEN M, et al. Integrated the artificial potential field with the leader-follower approach for unmanned aerial 
+vehicles cooperative obstacle avoidance[J].Mathematics, 2024,12(7): 954. 
+[10] CAO L J, WANG L, LIU Y, et al. 3D trajectory planning based on the rapidly-exploring random tree-connect and artificial potential fields 
+method for unmanned aerial vehicles[J].International Journal of Advanced Robotic Systems, 2022, 19(5). 
+[11] 朱元军，李妍，张学军，等．基于风险约束的城市空域无人机安全路径规划[J/OL]．北京航空航天大学学报， （2025-04-29）
+[2025-07-01]． https：//doi．org/10．13700/j．bh．1001-5965．2024．0 843． 
+ZHU Y J, LI Y, ZHANG X J, et al. Risk-constrained safe path planning for unmanned aerial vehicle in urban airspace[J/OL]. Journal of  Beijing University of Aeronautics and Astronautics, (2025-04-29) [2025-07-01]. https://doi.org/10.13700/j.bh.1001-5965.2024.0843 (in  Chinese). 
+[12] HAO H, XUE Y, ZHAI G, et al. UAV path planning based on improved artificial potential field method[J]. Aerospace, 2023, 10(6): 56 2. 
+[13] WANG Y, LI J, ZHANG X, et al. Unmanned aerial vehicle formation control method based on improved artificial potential field a nd 
+consensus[J]. IET Control Theory & Applications, 2024, 18(18):2555-2567. 
+[14] CHANG X, JIAO J, LI Y, HONG B. Multi-consensus formation control by artificial potential field based on velocity threshold[J]. Frontiers 
+in Neuroscience, 2024, 18: 1367248. 
+[15] DUAN H B, QIU H X. Advancements in pigeon-inspired optimization and its variants[J]. Science China Information Sciences, 2019, 62(7): 
+70201. 
+[16] CHEN W K, HAI X S, HU Y M, et al. Hierarchical decision-making framework for multi-UAV task assignment via enhanced pigeon-inspired 
+optimization[J]. Guidance, Navigation and Control, 2023, 3(4): 2350028. 
+[17] HU C H, XIA Y, ZHANG J G. Adaptive operator quantum-behaved pigeon-inspired optimization for UAV path planning[J]. Algorithms, 
+2019, 12(1): 3. 
+[18] SHEN Y K, LIU X N, MA X, et al. A bionic social learning strategy pigeon-inspired optimization for multi-unmanned aerial vehicle 
+cooperative path planning[J]. Applied Sciences, 2025, 15(2): 910. 
+[19] SUN Y B, CHEN Y, WEI C, et al.Swarm maneuver decision method based on learning-aided evolutionary pigeon-inspired optimization for 
+UAV swarm air combat[J]. Drones, 2025, 9(3): 218. 
+[20] TISDALE J, KIM Z, HEDRICK J, et al. Autonomous UAV path planning and estimation[J]. IEEE Robotics & Automation Magazine, 2009, 
+16(2): 35-42. 
+[21] LEI Y Q, SHE Z K, QUAN Q. Pigeon-inspired UAV swarm control and planning within a virtual tube[J]. Drones, 2025, 9(5):333. 
+[22] 陈艺君，余莎莎，张学军． 城市低空场景下无人机运行对地风险量化评估 [J]． 北京航空航天大学学报，2025，51（3）： 806-
+815． 
+CHEN Y J,YU S S,ZHANG X J. Ground risk quantitative assessment for UAV operations in urban low-altitude scenarios[J]. Journal of  Beijing University of Aeronautics and Astronautics,2025,51(3): 806-815(in Chinese). 
+[23] LI S M, CHENG X C, HUANG X D, et al. Cooperative conflict detection and resolution and safety assessment for 6G enabled unmanned 
+aerial vehicle[J]. IEEE Transactions on Intelligent Transportation Systems, 2022, 24(2): 2183-2198. 
+[24] CHEN E, CHEN X, JING W, et al. Distributed tensor principal component analysis with data heterogeneity[J]. Journal of the American 
+Statistical Association, 2024, 1–13. 
+[25] 梅艺林，崔立堃，胡雪岩，等．基于人工势场法的复杂环境下多无人车避障与编队控制[J]．工程科学学报， 2025， 47（2）： 
+364-373．  
+MEI Y L, CUI L L, HU X Y,et al. Obstacle avoidance and formation control of multiple unmanned vehicles in complex environments based  on artificial potential field method[J]. Chinese Journal of Engineering, 2025, 47(2): 364-373(in Chinese). 
+[26] ZHANG Z, JIANG J, LING K V, et al. Real-time path planning for autonomous UAVs: an event-triggered multimodal adaptive pigeon-
+inspired optimization approach[J]. IEEE Transactions on Aerospace and Electronic Systems, 2025, 61(4): 10972-10981.   
+

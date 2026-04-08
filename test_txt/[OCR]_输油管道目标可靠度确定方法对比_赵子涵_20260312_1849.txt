@@ -1,0 +1,489 @@
+2026-03-12 18:49:58
+
+≦ 1 ≧
+完整性管理完整性管理
+输油管道目标可靠度确定方法对比
+赵子涵
+1
+谢可凯
+1
+彭进
+2
+王顺庭
+1中国石油建设有限公司华北分公司
+2
+陆舜天
+2中国石油大学（北京）机械与储运工程学院
+2
+庄奕轩
+2
+赵子涵等：输油管道目标可靠度确定方法对比
+李诗赞
+1
+摘要：管道输送是油品运输中使用最广泛的运输形式，因此保障管道安全稳定运行至关重要。基于可靠性的设计与评价方法可以定量分析管段的失效概率，在同等条件下相较于其他设计方法更好地保障了管道设计和运行的安全性，为了验证输油管道的可靠性是否满足设计需求，需要准确定义目标可靠度基准。对三种输油管道目标可靠度确定方法进行对比分析，并通过给出算例，分析计算精度及保守度以及各自优势来实现输油管道目标可靠度确定方法的优选。研究结果表明：基于风险分类的目标可靠度相比基于失效后果分类的目标可靠度的精度和保守度更高；基于失效后果分类的目标可靠度确定方法中引入了区位因子，细致地划分了环境的影响；基于安全等级的目标可靠度确定方法对壁厚改变的敏感性较差，小管径管道计算结果保守度差，大管径管道计算结果过于保守，若将此方法运用到实际工程，需针对实际工况数据对每种安全等级对应的目标可靠度进行更新。
+关键词：输油管道；风险分类；后果分类；安全等级；目标可靠度
+Comparison of Methods for Determining the Reliability of Oil Pipeline Tar-gets
+ZHAO Zihan
+1，XIE Kekai
+1，PENG Jin
+1North China Company，CPECC
+2，WANG Shunting
+2，LU Shuntian
+2，ZHUANG Yixuan
+2，LI Shizan
+2College of Mechanical and Transportation Engineering，China University of Petroleum（Beijing）
+1
+Abstract：Pipeline transportation is the most widely used form of oil transportation，so it is crucial to ensure the safe and stable operation of pipelines．Reliability-based design and evaluation methods can quantitatively analyze the failure probability of pipeline segments，which can better guarantee the safety of pipeline design and operation than other design methods under the same conditions．In order to verify whether the reliability of oil pipelines meets the design requirements，it is necessary to accurately define the target reliability benchmark． This paper compares and analyzes three target reliability determination methods for oil pipelines，and analyzes the calculation accuracy and conservatism as well as their respective advantages to optimize the target reliability determination methods for oil pipelines by giving examples．It is found that the target reliability based on risk classification has higher accuracy and conservatism than the target reliability based on failure consequence clas-sification．The target reliability based on failure consequence classification introduces the location factor， which carefully delineates the influence of the environment．The target reliability based on safety level has poor sensitivity to the change of the wall thickness，and the calculation results of small-diameter pipelines are poor in conservatism，while the calculation results of large-diameter pipelines are too conservative．If this method is applied to actual projects，the target reliability corresponding to each safety level needs to be updat-ed according to the actual working condition data．
+Keywords：oil pipeline；risk classification；consequence classification；safety level；target reliability DOI:10.3969/j.issn.1006-6896.2026.02.006
+36
+油气田地面工程https://yqtd.cbpt.cnki.net
+
+≦ 2 ≧
+第45 卷第2 期（2026-02）
+我国是世界上最大的能源生产国和消费国，对于油气运输来说，管道运输是最经济、普遍、安全
+的运输方式。我国长输管道发展迅速
+行业的发展现已居于国际先进水平
+[1]，中国管道
+[2]。为了保障管
+道的平稳可靠运行，开展了大量基于可靠性的管道设计和评价研究。目前腐蚀、第三方破坏和自然灾
+害
+[3]是威胁管道可靠性与完整性的主要因素。
+自二十世纪六十年代开始，国内外就已经开展
+大量的可靠性研究
+[4]，目前基于可靠性的设计与评
+价方法正成为管道设计评价
+[5]的趋势，能够更为准
+确地考虑实际工程参数不确定性对管道失效带来的
+影响 and
+[6]，国外如英国的BS 14161—2011 《Petroleum natural
+gas
+industries-Pipeline
+transportation
+[7] 标准和ISO13623—2019 《Petroleum and
+systems》
+natural gas industries-Pipelinetransportation systems》
+[8]
+标准，以及加拿大的CSA Z662—2019《Oil and Gas
+Pipeline Systems》
+[9]标准。这些标准的出台为全球石
+油和天然气管道运输系统的设计、建设、运行和维护提供了统一的技术规范，通过标准化的风险管理框架，使管道公司能够更早发现潜在风险并采取应急措施，从而提高整个行业应对事故的能力，减少事故发生后的损失，相比目前设计中使用的基于应力设计的安全系数法，基于可靠性的设计与评价方法可以直接反映管材的性能、施工和运行维护水平，避免了采用不合理或过于保守的设计引发的一系列后果。
+目标可靠度的确定是管道可靠性设计和评价的重要一环，是管道安全性的衡量准则，至今为止国内还没有出台具体的输油管道目标可靠度确定方法，结合国外现有标准和研究内容，在分析国内外
+工况条件差异的基础上
+[10]，提出三种不同的输油管
+道目标可靠度确定方法，并列举算例对比三种方法计算结果的保守程度，为输油管道可靠度计算方法
+优化提供理论依据。
+1
+完整性管理完整性管理
+三种输油管道目标可靠度确定方法油气管道的完整性与可靠性管理需要对面临的
+风险因素进行评价
+[11]，而对于输油管道目标可靠度
+的确定，由于作为典型工况的管道都是正在服役的管道，它们都是严格按照规范设计的，因此计算风
+险通常比较保守
+[12]，可根据管道所处位置的重要程
+度和周围的环境数据进行划分。目标可靠度作为识别输油管道是否安全以及衡量其失效风险的评价指标，主要考虑的是管道在极端极限状态失效下（大
+泄漏、破裂等）对周围人员环境的影响
+[13]，因此目
+前普遍采用一种基于可接受风险的方法来确定输油管道的目标可靠度，计算见公式（1）、公式（2）：
+r = pc
+（1）
+式中：r 为失效风险，m3；p 为管道每千米每年的失效概率；c 为失效后果，m3。
+Rt = 1 - r
+c
+（2）
+式中：Rt 为基于可接受风险的输油管道目标可靠度。
+由于不同地区等级下输油管道的目标可靠度有所差异，因此在输油管道目标可靠度的确定过程中需要考虑环境的影响，并考虑环境影响的参数不同可分为基于失效后果的输油管道目标可靠度和基于风险的输油管道目标可靠度。同时也可确定一系列的安全等级，根据失效后果来定义安全等级，并通过定义好的安全等级来确定目标可靠度，三种输油管道目标可靠度流程见图1。
+1.1
+基于失效后果分类的输油管道目标可靠度确定
+STEPHEN 等
+[14]开发了输油管道风险分析的环
+境影响模型，引入了环境敏感参数β ，将输油管道的失效后果定义为环境敏感参数和泄漏体积的函
+输油管道目标可靠度确定方法
+基于失效后果分类的方法
+计算泄漏体积
+根据区位因子划分失效后果统计并计算平均失效风险
+计算目标可靠度
+图1
+基于风险分类的方法计算泄漏体积
+统计并计算平均失效风险按照环境影响划分失效风险
+计算目标可靠度
+三种输油管道目标可靠度流程
+基于安全等级分类的方法
+计算泄漏体积
+根据区位因子划分失效后果根据失效后果确定安全等级根据安全等级确定目标可靠度
+Fig.1 Three target reliability processes for oil pipelines
+油气田地面工程https://yqtd.cbpt.cnki.net
+37
+
+≦ 3 ≧
+完整性管理完整性管理
+数，见公式（3）：
+c = βv
+0.8
+（3）
+式中：β 为与环境有关的区位因子，其在高后果区取值为4.5，非高后果区取值为1.5；v 为每次事故的泄漏体积，m3。
+由于输油管道泄漏会造成环境和社会经济的损害，在CSA Z662—2019 规范中根据PHMSA（管道和危险材料安全管理局）的124 起大型泄漏和破裂事件的泄漏量进行回归分析，结果表明泄漏量与管径的平方成正比，由于大泄漏和破裂的泄漏量有明显差异，极端极限条件下大泄漏的泄漏体积拟合公式见公式（4），破裂的泄漏体积拟合公式见公式（5）：
+vdxl = 1.782 × 10
+vpl = 6.037 × 10
+-3D
+-3D
+2
+2
+（4）（5）
+式中：vdxl 为每次大泄漏事故的泄漏体积，m3；vpl 为每次破裂事故的泄漏体积，m3；D 为管道外径，mm。
+同时根据ETKIN 等
+[15]的研究，将泄漏量对环
+境的影响表示为与管径的1.6 次方成正比；在CSA Z662 规范中，将公式（3）、公式（4）、公式（5）代入到公式（2）中，最早将输油管道在极端极限状态下的目标可靠度定义为管道直径和环境敏感性的函数，函数表达式见公式（6）：
+Rt = 1 - 1.47
+βD
+1.6
+（6）
+在CSA Z662—2019 规范中与环境有关的区位因子β 在高后果区取值为4.5，在非高后果区中取值为1.5；但由于高后果区可分为人口密集地区和工业用地区等，非高后果区又可分为水域、未利用土地、林地草地以及耕地等，不同地区的区位因子 β 有所差别，因此将β 仅按照高后果区与非高后果
+区进行划分并不合理，国内学者
+[16]对此做出了改
+进，并将区位因子进一步划分，具体取值见表1。
+表1
+与介质无关的区位因子取值
+Tab.1 Value of medium-independent location factors
+地区分类高后果区
+非高后果区
+土地使用类别人口密集区工业用地水域未利用土地林地、草地耕地
+区位因子 3.59 3.37 4.8 0.95 1.17 1.75
+由于国内输油管道在管道设计与材质、管道内 38
+赵子涵等：输油管道目标可靠度确定方法对比
+的运行条件以及外界环境条件与国外不同，因此在发生大型泄漏和破裂时管道的泄漏量不同，需要统计并拟合国内每次事故的泄漏量与管径关系式，极端极限条件下大泄漏的泄漏体积拟合公式见公式（7），破裂的泄漏体积拟合公式见公式（8）：
+vdxl = 8.51 × 10
+vpl = 2.31 × 10
+-4D
+-3D
+2
+2
+（7）（8）
+将公式（3）、公式（7）、公式（8）代入到公式（2）中计算得到了陆上输油管道极端极限状态下的目标可靠度计算公式：
+Rt = 1 -
+rˉuls
+0.8 = 1 -βvpl
+β(
+rˉuls 2.31 × 10
+-3D
+2
+)
+0.8 （9）
+式中：rˉuls 为极端极限状态下的平均失效风险。
+1.2
+基于风险分类的输油管道目标可靠度确定
+在本方法中，将输油管道极端极限状态下的失
+效风险按照高后果区和非高后果区进行分类，此方法考虑了非高后果区和高后果区环境影响差异，并
+通过计算高后果区占总里程的比例果区的失效风险计算公式：
+[17]，得到了高后
+rˉg = ■
+■
+1
+h + α(1 - h) rˉuls |
+|
+■
+■
+（10）
+式中：rˉg 为高后果区的平均失效风险；α 为环境影响因子；h 为高后果区占总里程的比例。
+非高后果区失效风险计算公式：
+rˉfg = ■
+α
+■
+h + α(1 - h) rˉuls |
+|
+■
+■
+式中：rˉfg 为非高后果区的平均失效风险。
+（11）
+由于在定义风险时考虑了高后果区和非高后果区，因此泄漏体积可直接定义为失效后果。结合破裂后泄漏体积的计算公式（8）与高后果区的失效风险计算公式（10），代入公式（2）得到基于风险分类的高后果区的输油管道目标可靠度计算公式：
+Rt1 = 1 - rˉg
+vpl
+= 1 -
+rˉuls
+5.4054 × 10
+-3D
+式中：Rt1 为高后果区的目标可靠度。
+2
+（12）
+结合破裂后泄漏体积的计算公式（8）与非高后果区的失效风险计算公式（11），代入公式（2）得到基于风险分类的非高后果区的输油管道目标可靠度计算公式：
+Rt2 = 1 - rˉfg
+vpl
+= 1 -
+rˉuls
+1.801 8 × 10
+-3D
+2
+式中：Rt2 为非高后果区的目标可靠度。
+（13）
+该方法考虑了高后果区的环境敏感性，使用比例因子α 评估高后果区与非高后果区管道事故对环境的影响差异。同时由于高后果区的评价识别和管
+油气田地面工程https://yqtd.cbpt.cnki.net
+
+≦ 4 ≧
+第45 卷第2 期（2026-02）
+理具有动态管理的持续性特征
+[18]，在统计泄漏体积
+的过程中进行历史事故数据的更新，并对风险基准
+值进行更新校准，可保障地区升级的计算。
+1.3
+[19]后目标可靠度
+基于安全等级的输油管道目标可靠度确定
+与前两种方法不同，此方法没有直接采用基于
+风险的方法来计算输油管道目标可靠度，而是通过将失效后果转换为一系列的安全等级，失效后果计算见公式（3）所示，并用确定好的安全等级来表示输油管道目标可靠度。采用基于风险的方法来表示目标可靠度，并将失效后果表示为关于环境敏感因子和管径的函数代入公式（2）中，得到公式（14）：
+Rt = 1 -
+式中：c(
+c(
+r β，D
+)
+β，D 为失效后果函数。
+)
+（14）
+安全等级系统分为六个安全等级，每个安全等级对应一个目标可靠度，见表2，安全等级1 对应
+的目标可靠度为1 －10
+-4，另外的五个安全等级
+（2，3，4，5，6）在每个数量级的中点（对数尺度上）定义一个目标可靠度，后果严重程度不断提
+高
+[20]，各个安全等级的目标可靠度的下限可按照公
+式（15）计算。
+Rlow = 1 - 10
+-(SC + 2)
+（15）
+式中：Rlow 为由安全等级表示的目标可靠度的下限；SC 为安全等级。
+表2
+安全等级与对应的可靠性目标
+Tab.2 Safety levels and corresponding reliability targets
+安全等级
+1 2 3 4 5 6
+区位因子很低低中等高很高极高
+目标可靠度
+1-1×10 1-3×10 1-3×10 1-3×10 1-3×10 1-3×10
+-4-5-6-7-8-9
+结合公式（14）和公式（15）可推导失效后果和安全等级的对应关系：
+表3
+完整性管理完整性管理
+c = c(
+β，D 100r
+)
+= 10
+SC
+（16）
+该公式不仅可以将输油管道的失效后果与相应的安全等级对应起来，还能够统一不同流体介质的失效后果到同一套安全等级中，从而为安全系统的
+实际应用提供便利和一致性
+2
+算例分析
+[21]。
+为验证三种计算方法的准确性与保守性，针对
+不同计算方法选取具有代表性的算例进行深入分析。通过对这些算例的计算与对比，全面评估各方法在不同工况下的适用性与可靠性。通过改变管径，研究各方法在不同管径条件下的目标可靠度，通过计算结果的对比，量化不同方法在精度以及结果保守性方面的差异。
+2.1
+管段相关参数
+假设某段输油管道长度为520 km，选用的管材
+为X65M 钢材，管外径分别取323.9、508、711 mm，设计压力为8 MPa，输送介质为柴油。途径的土地利用类型可细分为未利用土地、林地、草地、耕地和人口密集地区。由于国内没有公开相关事故数据，因此根据PHMSA 提供的历史事故数据，统计 9 年的数据并计算得到极端极限状态下的平均风险
+基准为每年4.05×10
+2.2
+-3 m
+3/km。
+三种输油管道目标可靠度计算
+基于对不同地区的环境影响和管径大小根据三
+种方法计算得到的目标可靠度计算结果见表3~表5。
+表4
+基于风险分类的输油管道目标可靠度计算结果 Tab. 4 Calculation results of target reliability of
+oil pipeline based on risk classification
+不同土地使用类别下的目标可靠度
+管径/mm 323.9 508 711
+高后果区 0.999 992 858 0.999 997 097 0.999 998 518
+非高后果区 0.999 978 575 0.999 991 290 0.999 995 554
+同时文中分别针对高后果区和非高后果区，作柱形图直观展示了三种输油管道目标可靠度计算方
+基于失效后果分类的输油管道目标可靠度计算结果
+Tab.3 Calculation results of target reliability of oil pipeline based on classification of failure consequences
+管径/mm 323.9 508 711
+未利用土地 0.999 947 252 0.999 974 327 0.999 985 008
+油气田地面工程https://yqtd.cbpt.cnki.net
+林地
+0.999 957 170 0.999 979 154 0.999 987 826
+不同土地使用类别下的目标可靠度
+草地
+0.999 957 170 0.999 979 154 0.999 987 826
+耕地
+0.999 971 365 0.999 986 063 0.999 991 861
+人口密集地区 0.999 986 042 0.999 993 206 0.999 996 032
+39
+
+≦ 5 ≧
+完整性管理完整性管理
+管径/mm 323.9 508 711
+未利用土地 0.999 970 000 0.999 997 000 0.999 997 000
+表5
+赵子涵等：输油管道目标可靠度确定方法对比
+基于安全等级的目标可靠度计算结果
+Tab.5 Calculation results of target reliability based on safety level
+不同土地使用类别下的目标可靠度
+林地
+0.999 970 000 0.999 997 000 0.999 997 000
+法在不同壁厚下计算结果的保守程度，图中按介绍方法的先后顺序分别命名为方法1、方法2、方法3，见图2。
+2.3
+结果验证
+为了验证算例计算结果的准确性，将算例计算
+得到的目标可靠度转换为允许失效概率并与标准中的允许失效概率进行对比。转换公式见式（17）。
+P f = 1 - Rt
+式中：P f 为允许失效概率。
+（17）
+经过计算得到使用基于失效后果分类的方法。
+计算得到的允许失效概率范围为5×10
+- 5~4×10
+- 6，
+基于风险分类的方法得到的允许失效概率范围
+为2×10
+-5~2×10
+-6，基于安全等级的方法得到的允
+许失效概率范围为3×10
+-5~3×10
+-7。根据北欧结构
+委员会公布的最新的模板标准，其规定建筑结构仅
+基于失效后果的允许失效概率的范围为1×10
+1×10
+-4~
+-6，然而管道与民用建筑相比需要采用更高的
+目标安全水平，因此在国家标准GB/T 29167— 2012《石油与天然气工业：管道输送系统基于可靠性的极限状态方法》中定义了允许失效概率的数量
+级的范围为1×10
+-5~1×10
+-7[22]，将三种计算方法得
+到的允许失效概率与国家标准给出的范围进行对比，证明所提出的三种计算方法得到的结果均具有良好的精度和保守度。
+2.4 40
+分析与讨论
+通过对三种方法进行算例分析，并结合高后果
+1. 000 00 E
+323.9 mm²
+0. 999 98
+度（辈标目
+0. 000 96 0. 999 94 0. 999 92 0.999 90
+方法1
+方法2 a 高后果区
+图2
+方法3
+508mm 711 mm
+草地
+0.999 970 000 0.999 997 000 0.999 997 000
+耕地
+0.999 997 000 0.999 997 000 0.999 997 000
+人口密集地区 0.999 997 000 0.999 997 000 0.999 999 700
+区的柱形图，发现三种方法都具有良好的精度，但基于风险分类的输油管道目标可靠度的计算结果的保守程度要优于其他两种方法，可见将失效风险按照环境影响分类要比将失效后果按照环境分类的计算结果更加保守（无论是基于失效后果分类的输油管道目标可靠度确定方法还是基于安全等级的输油管道目标可靠度确定方法都采用了将失效后果按环境影响分类的方法）。
+结合柱状图，在高后果区时，当管径为323.9 mm 和508 mm 时，基于安全等级的输油管道目标可靠度均为0.999 997；在非高后果区时，当管径为 508 mm 和711 mm 时输油管道目标可靠度均为 0.999 997，此方法对参数的敏感性要弱于其他两种方法。每个安全等级对应的目标可靠度过于保守，可根据实际工况条件进行取舍。
+在基于风险分类的输油管道目标可靠度确定方法中，由于国内暂时没有对各个地区的失效风险做细致统计，因此失效风险只考虑了高后果区和非高后果区的影响。而在基于失效后果分类的输油管道目标可靠度的确定中，将失效后果按对环境影响的划分更细，未来可统计国内多种工况条件，细分不同地区的失效风险基准，进一步提高计算的精度和可靠度。为应对未来地区升级引起非高后果区转变为高后果区的情况，三种方法都可以通过合理调整环境敏感因子准确计算出地区升级后的目标可
+靠度。 1. 000 00 F
+323.9 mm² 508mm
+0. 999 98
+度标目
+0.000 96 0. 999 94 0. 999 92 0. 999 90
+方法1
+方法2
+方法3
+b非高后果区（林地、草地)
+三种输油管道目标可靠度确定方法计算结果对比
+1 711 mm
+Fig.2 Comparison of the calculation results of three oil pipeline target reliability determination methods
+油气田地面工程https://yqtd.cbpt.cnki.net
+
+≦ 6 ≧
+第45 卷第2 期（2026-02）
+统计的三种输油管道目标可靠度确定方法的主要差异见表6。
+3
+目标可靠度在可靠性评价中的应用目前基于可靠性的油气管道设计和评估法正逐
+渐成为陆上油气管道设计的趋势，其主要计算流程可分为调研管道的设计参数以及管道路由的环境数据（包括沿线地区等级及人口密度，沿线工程地质条件及水文条件，沿线管线埋深处的地温，地震参数、冻土及采空参数，泄漏影响区域评估等）并进行管路分段；根据管道风险评估结果来确定相关极限状态；针对极限状态分别确定相应的极限状态函数；建立基本变量的概率模型；确定管道服役寿命所需的全部评价参数（包括材料、管路施工、内外腐蚀参数，埋深、在线检测计划等）；使用蒙特卡洛法计算管道失效概率，得到可靠度。
+在实际应用中，根据确定的输油管道目标可靠度，分别检验计算得到的可靠度，如果没有达到可靠度目标，则定义一组新的设计和操作参数，并重新计算和评估可靠性，直至达到可靠性目标。
+4
+结论
+通过对比分析基于失效后果分类的输油管道目
+标可靠度、基于风险分类的输油管道目标可靠度、基于安全等级的输油管道目标可靠度三种输油管道目标可靠度的确定方法，并得到以下结论：
+（1）采用基于风险分类的输油管道目标可靠度确定方法的计算结果会更加保守，应用于输油管道可靠性的校核会更满足工程实际。将用三种方法确定的输油管道目标可靠度与国家标准规定的输油管道目标可靠度范围进行对比，三种方法的计算结果都满足工程实际。
+（2）采用基于风险分类的输油管道目标可靠度确定方法的计算结果会更加保守，应用于输油管道可靠性的校核会更满足工程实际。
+（3）对于基于安全等级的目标可靠度确定方
+表6
+完整性管理完整性管理
+法，对管径变化的敏感性较差，容易出现在小管径管道可靠度不保守，大管径管道可靠度过于保守的情况，未来可针对实际工况数据对每种安全等级对应的目标可靠度进行更新，同时可通过统计不同流体的失效后果，将不同流体安全等级统一起来，提出一个完善的统筹与管理策略。
+（4）日后可统计多种地区的实际工况条件，将失效风险按照对环境的影响进一步细分。进一步优化基于风险分类的输油管道目标可靠度的计算精度和保守度，对后续油气可靠性理论的发展具有指导
+作用。参考文献
+[1] 高鹏，高振宇，刘广仁．2019 年中国油气管道建设新进展[J]．国际石油经济，2020，28（3）：52-58．
+GAO Peng，GAO Zhenyu，LIU Guangren．New progress in China's oil and gas pipeline construction in 2019[J]．Inter-
+national Petroleum Economics，2020，28（3）：52-58．[2] 黄维和，郑洪龙，李明菲．中国油气储运行业发展历程及展望[J]．油气储运，2019，38（1）：1-11．
+HUANG Weihe，ZHENG Honglong，LI Mingfei．Devel-opment course and prospect of China's oil and gas storage and transportation industry[J]．Oil & Gas Storage and Trans-portation，2019，38（1）：1-11．
+[3] ZAKIKHANI K，NASIRI F，ZAYED T．A review of fail-ure prediction models for oil and gas pipelines[J]．Journal of Pipeline Systems Engineering and Practice，2020，11（1）： 03119001．
+[4] 姚广玉，郑洪龙，李大全，等．天然气管道系统目标供气可靠度计算方法[J]．油气储运，2024，43 （8）： 896-904．
+YAO Guangyu，ZHENG Honglong，LI Daquan，et al． Calculation method for target gas supply reliability of natural gas pipeline systems[J]．Oil & Gas Storage and Transporta-tion，2024，43（8）：896-904．
+[5] 李星雨，杨玉锋，魏立新，等．Monte Carlo 方法在管道裂纹缺陷评价中的应用[J]．天然气与石油，2018，36（2）：24-29．
+LI Xingyu，YANG Yufeng，WEI Lixin，et al．Application
+三种输油管道目标可靠度确定方法对比分析
+Tab.6 Comparative analysis of three oil pipeline target reliability determination methods
+评估方法
+基于失效后果分类的输油管道目标可靠度确定基于风险分类的输油管道目标可靠度确定
+基于安全等级的输油管道目标可靠度确定
+考虑对环境影响差异的部分
+失效后果失效风险失效风险
+油气田地面工程https://yqtd.cbpt.cnki.net
+失效后果
+c = βv
+0.8
+失效后果等效为
+泄漏体积
+c = βv
+0.8
+对壁厚等相关参数改变的敏感程度
+优优较差
+结果精度和保守程度
+高高
+对于小管径管道保守度较差
+优势
+引入区位因子，将环境对不同地区目标可靠度的影响考虑地更细致计算结果相比于将失效后果分类要更加保守
+用安全等级将不同流体的后果指标统一起来，方便管理
+41
+
+≦ 7 ≧
+完整性管理完整性管理
+of Monte Carlo method in evaluation of pipeline crack defects[J]．Natural Gas and Petroleum，2018，36（2）：24-29．[6] 刘啸奔，房茂立，郑倩，等．基于PFDHA 的X80 管道应变失效可靠度计算方法[J]．应用力学学报，2022，39（1）：148-154．
+LIU Xiaoben，FANG Maoli，ZHENG Qian，et al．Calcu-lation method for strain failure reliability of X80 pipelines based on PFDHA[J]．Chinese Journal of Applied Mechan-ics，2022，39（1）：148-154．
+[7] British Standards Institution．Petroleum and natural gas in-dustries-pipeline transportation systems：BS EN 14161： 2011[S]．London：British Standards Institution Group， 2011：1-96．
+[8] Canadian Standards Association．Oil and gas pipeline sys-tem：CSA Z662—2019[S]．Mississauga：Canadian Stan-dards Association Group，2019：635-693．
+[9] 蒋庆梅，张小强，李宝华，等．中俄东线D 1 422 mm 管道可靠性评估分析[J]．油气田地面工程，2021，40（1）：76-82．
+JIANG Qingmei，ZHANG Xiaoqiang，LI Baohua，et al． Reliability evaluation and analysis of the China-Russia Eastern Route D 1 422 mm pipeline[J]．Oil-Gas Field Surface Engi-neering，2021，40（1）：76-82．
+[10] 张振永，白芳．基于可靠性的天然气管道设计和评价技
+术[J]．油气与新能源，2021，33（6）：68-74．
+ZHANG Zhenyong，BAI Fang．Design and evaluation technology of natural gas pipelines based on reliability[J]． Petroleum & New Energy，2021，33（6）：68-74．
+[11] 王小爽．油田管道完整性管理实践与应用[J]．油气田地
+面工程，2023，42（7）：42-45．
+WANG Xiaoshuang．Practice and application of pipeline in-tegrity management in oilfields[J]．Oil-Gas Field Surface En-gineering，2023，42（7）：42-45．
+[12] ADIANTO R，NESSIM M，NGANDU B．Risk-based
+hoop stress factors for pressure design[C]//Proceedings of 2022 14th International Pipeline Conference．Calgary： American Society of Mechanical Engineers，2022：94-105．
+[13] 张振永，周亚薇，张金源．国内天然气管道强度设计系
+数的评估研究[J]．天然气工业，2017，37（4）：116-122． ZHANG Zhenyong，ZHOU Yawei，ZHANG Jinyuan． Evaluation and research on strength design coefficient of do-
+mestic
+natural gas pipelines[J]．Natural Gas Industry，
+2017，37（4）：116-122．
+[14] STEPHEN S M，ETKIN D S．An environmental impact
+model for risk analysis of hydrocarbon liquid pipelines[C]// Proceedings of 1998 2nd ASME Intermational Pipeline Con-ference．Calgary：American Society of Mechanical Engi-neers，1998：1019-1026．
+[15] ETKIN D S，FRENCH-MCCOY D，JENNINGS J，et al．
+Financial implications of hypothetical San Francisco bay oil spill scenarios：response，socioeconomic，and natural re-
+42
+赵子涵等：输油管道目标可靠度确定方法对比
+source damage costs[C]//Proceedings of International Oil Spill Conference．Arlington：American Petroleum Insti-tute，2003：1317-1325．
+[16] 周亚薇，张振永，田姗姗，等．一种基于风险的陆上输
+油管道目标可靠度确定方法：CN107862156B[P]． 2021-03-09．
+ZHOU Yawei，ZHANG Zhenyong，TIAN Shanshan，et al． A method for determining the target reliability of onshore oil pipelines based on risk：CN107862156B[P]．2021-03-09．
+[17] BANDSTRA D，DESSEIN T，SCHWING A，et al．Re-
+liability performance benchmarks for low vapor pressure liq-uids pipelines[C]//Proceedings of 2020 13th International Pipeline Conference．Vancouver：American Society of Me-chanical Engineers，2020：1134-1145．
+[18] 步云黄．浅谈油气管道高后果区的管理[J]．工程技术与
+管理，2019，3（7）：146-148．
+BU Yunhuang．A brief discussion on the management of high consequence areas of oil and gas pipelines[J]．Engineer-ing Technology and Management，2019，3（7）：146-148．
+[19] 陈瑞波，化艺颖，魏伟，等．基于可靠性的输气管道地
+区升级风险评价方法[J]．石油和化工设备，2023，26（5）：143-145．
+CHEN Ruibo，HUA Yiying，WEI Wei，et al．Risk evalu-ation method for region upgrade of gas transmission pipe-lines based on reliability[J]．Petro & Chemical Equipment， 2023，26（5）：143-145．
+[20] NESSIM M A，ADIANTO R H，STEPHENS M J．Lim-
+it states design for onshore pipelines：methodology and im-plications[C]//Proceedings of 2014 10th International Pipe-line Conference．Calgary：American Society of Mechanical Engineers，2014：202-210．
+[21] STEPHENS M，YUE H，HALFORD A，et al．On-
+shore pipeline safety consequence modelling in support of the development of a risk-based safety class system[C]//Pro-ceedings of 2022 14th International Pipeline Conference． Calgary：American Society of Mechanical Engineers，2022： 455-466．
+[22] WANG J P．Comparison of target safety level for onshore
+pipelines between ISO 16708—2006 and CSA Z662-2007[J]． Oil & Gas Storage and Transportation，2016，35 （7）： 718-721．
+第一作者
+赵子涵：工程师，硕士研究生，2021 年毕业于辽宁石油化工大学油气储运工程专业，从事油气长输管道设计工作， 18341315003，1448463016@qq.com，河北省沧州市任丘市新华路街道建设路中路3 号中国石油工程建设有限公司华北分公司（南文化道西），062550。
+收稿日期
+（编辑
+李俐莹）
+2025-07-18
+油气田地面工程https://yqtd.cbpt.cnki.net
+

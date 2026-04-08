@@ -1,0 +1,407 @@
+2026-03-12 18:54:49
+
+≦ 1 ≧
+Vol. 37, No. 5 490
+http://www.seejournal.cn  
+航  天  器  环  境  工  程
+SPACECRAFT ENVIRONMENT ENGINEERING
+E-mail: htqhjgc@126.com
+第 37 卷第 5 期 2020 年 10 月
+Tel: (010)68116407, 68116408, 68116544
+用于谐波减速器性能试验的空间真空
+高低温环境模拟试验装置
+*，周青华
+米雄伟，周广武
+（四川大学   空天科学与工程学院，成都   610065）
+摘要：谐波减速器作为重要的空间活动部件，其综合性能直接影响整个传动系统的运行状态。为掌握谐波减速器在空间环境下的服役性能，研制出一种谐波减速器空间环境模拟试验装置，主要用于空间真空高低温环境下谐波减速器的综合性能试验。通过将谐波减速器测试台架整体置于真空高低温试验舱内，避免使用磁流体密封轴，缩短传动链，从而降低试验装置累积误差。同时研制一套谐波减速器测试台架温度保护和监控系统，使测试台架能承受的空间环境温度范围达到-70～150 ℃。测试试验结果表明，该试验装置满足设计要求，可为空间传动机构传动性能评估、工作寿命及可靠性试验以及装置研制提供条件保障。
+关键词：谐波减速器；真空；高低温；试验装置；温度控制；性能试验
+       中图分类号：TH703.61; V416.5
+DOI: 10.12126/see.2020.05.012
+文献标志码：A
+文章编号：1673-1379(2020)05-0490-06
+Space thermal vacuum simulation facility for performance test of
+harmonic reducer
+MI Xiongwei, ZHOU Guangwu*, ZHOU Qinghua
+(School of Aeronautics and Astronautics, Sichuan University, Chengdu 610065, China)
+Abstract: The harmonic reducer is one of the important space moving parts, and its operation state directly affects  the  performance  of  the  whole  transmission  system.  In  order  to  study  the  service  performance  of  the harmonic reducer in the space environment, a specified simulation test facility is developed to be used for the comprehensive performance testing of the harmonic reducer in vacuum and high-low temperature environments. To reduce the transmission error of the test device system itself, the test bench of the harmonic reducer is placed in  the  facility  chamber,  to  avoid  the  use  of  the  magnetic  fluid  seal  shaft  and,  meanwhile,  to  shorten  the transmission  chain.  At  the  same  time,  a  set  of  temperature  control  and  monitoring  systems  for  the  harmonic reducer test  bench  is  outfitted,  to  withstand  the  space  environmental  temperature  of  -70   ℃ to 150   ℃.  The experimental  results  show  that  the  test  facility  can  meet  the  design  requirements,  and  provide  support  for investigating  the  transmission  performance,  as  well  as  the  working  life  and  reliability  test  of  the  spatial transmission mechanisms, and also for the development of such kind of devices.
+Keywords:  harmonic  reducer;  vacuum;  high  and  low  temperature;  test  facility;  temperature  control;
+performance testing  
+收稿日期：2019-09-29；修回日期：2020-09-16
+基金项目：国家重点研发计划资助项目（编号：2017YFB1300600）；四川省科技计划资助项目（编号：2018GZ0523）；北京卫星环境工程研究所创新基金项目（编号：CAST-BISEE 2019-006）；重庆市重点产业共性关键技术创新专项重大研
+发项目（cstc2017zdcy-zdzxX0001）  
+引用格式：米雄伟, 周广武, 周青华. 用于谐波减速器性能试验的空间真空高低温环境模拟试验装置[J]. 航天器环境工程, 2020, 37(5): 490-495
+MI  X  W,  ZHOU  G  W,  ZHOU  Q  H.  Space  thermal  vacuum  simulation  facility  for  performance  test  of  harmonic  reducer[J]. Spacecraft Environment Engineering, 2020, 37(5): 490-495
+
+≦ 2 ≧
+第 5 期 0    引言
+米雄伟等：用于谐波减速器性能试验的空间真空高低温环境模拟试验装置
+1    总体方案和技术指标
+谐波减速器是通过中间挠性构件的弹性变形来传递运动和力的传动装置。由于其具有精度高、噪声低、重量轻、速比大等优点，被广泛应用于空间
+[1-4]。
+环境下的空间机器人、卫星和月球车等高端装备
+实践表明，空间传动系统的故障大多是来自于轴
+承、减速器等关键零部件
+[5]。因此，为了掌握谐波减
+速器在空间环境下的服役性能，研制谐波减速器空间环境模拟试验装置显得十分必要。
+谐波减速器空间环境模拟试验装置主要是用于检验谐波减速器在真空及高低温等极端环境中能否满足规定的传动性能要求及使用寿命而进行的地面试验，以保证空间飞行器的成功发射及在轨
+安全可靠运行
+[6-8]。美、日、德等国家对谐波减速器
+的空间环境试验和评价研究起步较早，从试验台的方案设计到最终的样品制造都进行了大量研究，并
+[9]。与国外相比，国内对谐
+已形成系列化的设计模式
+波减速器试验台的研究起步较晚
+[10-11]。孙晓军等
+[12]
+根据谐波减速器在空间传动中的工况条件，研制出真空环境模拟试验装置，并对谐波减速器在真空环
+境下的运行性能进行了测试。孙京等
+[13] 对固体润
+-3 Pa 的真空环境中进
+滑的谐波减速器在优于1×10
+行了传动效率和工作负载、工作温度关系研究，并开展了1000 h 真空寿命试验。
+航天器运动部件对不同任务的速度和力矩要求多样，在轨运行寿命要求也越来越长，对谐波减速器空间环境模拟试验装置的性能及测试要求也日益提高。然而，目前我国研制的谐波减速器空间环境模拟试验装置与国外同类产品相比整体性能
+[14]。
+差距较大，无法满足谐波减速器技术的发展需求
+本文着眼于更好地实现空间环境下的谐波减速器的服役性能测试，设计真空高低温环境条件下的谐波减速器试验装置，并针对现有谐波减速器空间环境模拟试验技术中系统安装误差大、磁流体附加摩擦力矩波动等问题，提出将整个谐波减速器测试台架置入空间环境模拟试验舱内的方案，以及相关的驱动、加载和测试单元的温控技术，并进行典型性能的测试试验验证。
+1.1    总体方案
+ 
+491
+谐波减速器空间环境模拟试验装置的设计思路如图1 所示。试验台架在真空室外部完成装配，由与真空室内部轨道高度一致的支撑小车将载有试验件的试验台架送入真空室内，位置确定后对试验台架进行固定；试验参数由试验台架及真空容器内部的传感器测得。根据空间环境的温度范围，对试验台架的核心元器件进行选型，优先选择温度适应范围宽的规格型号，并对试验台架元器件进行温度控制保护和监测系统设计，同时控制被测试件谐波减速器本体温度。该试验装置主要用于研究谐波减速器在空间模拟环境下的传动效率、传动误差、回差、扭转刚度、空载启动转矩、振动加速度、噪声等综合性能。其中振动加速度和噪声试验还需要附
+加的振动噪声测试仪配合完成。  
+ 
+制冷
+制冷机组
+ 
+机组
+冷水机
+控制柜
+图 1    谐波减速器空间环境模拟试验装置
+Fig. 1    The  space  environment  simulation  facility  for
+harmonic reducer
+1.2    技术指标
+谐波减速器空间环境模拟试验装置应满足如下要求：
+1）真空室尺寸：ϕ1200 mm×1600 mm； 2）罐体热沉温度范围：-70～150 ℃；
+-4 Pa，工作真空度优于
+3）极限真空度优于5×10-3 Pa；
+1.3×10
+4）测试台架相邻零部件间同轴度小于0.04 mm。
+2    空间环境模拟试验装置研制 2.1    总体设计
+目前，谐波减速器空间环境模试验系统主要利用磁流体密封技术通过穿舱来实现减速器的驱动和加载，但是磁流体密封不可避免地会带来附加摩
+擦力矩，且试验轴系较长，安装误差较大
+[8]。因此，
+
+≦ 3 ≧
+492
+ 
+航  天  器  环  境  工  程
+本文将谐波减速器测试台架整体置于空间环境模拟试验舱内，不必穿舱，不需要使用磁流体密封轴，使整个试验轴系缩短，能够避免磁流体密封轴引起的附加摩擦力矩，同时减小试验装置系统的累积误差。如图2 所示，谐波减速器试验台架包括驱动电机、输入端扭矩仪、输入端角度编码器、被测试谐波减速器、输出端角度编码器、输出端扭矩仪、加载力矩电机等。为了准确测试谐波减速器的传动误差和回差等技术指标，在谐波减速器输入/输出端与编码器的连接采用刚性联轴器，以减少扭矩角的测试误差；同时，为便于轴与轴的安装对中，选用胀紧套作为刚性联轴器，实际安装过程中相邻轴的同轴度最大值为0.027 mm（小于0.04 mm）。其他部件的连接选用弹性联轴器（如波纹管联轴器），用于降低转
+速的波动，克服安装不对中带来的不平衡力矩。  
+ 
+1
+ 
+2
+3
+4
+5 11 10
+6
+7
+8
+9
+12
+1—驱动电机；2—弹性联轴器；3—输入端扭矩仪；
+4—输入端角度编码器；5—谐波减速器；6—胀紧套（联轴器）； 7—输出端角度编码器；8—输出端扭矩仪；9—加载力矩电机；
+10—温控系统；11—加热系统；12—热真空系统。图 2    谐波减速器空间环境模拟试验装置组成
+Fig. 2    Diagram of the space environment simulation facility
+for testing the harmonic reducer
+谐波减速器空间环境模拟试验装置的运行方
+案设计如下：
+1）在进行谐波减速器低温试验时，启动热真空环境试验箱的制冷系统降温，同时打开元器件温控系统，保证元器件在工作温度范围内。各连接部位采用隔热片进行连接，以使谐波减速器处于低温状态，而整个测试系统处于正常工作温度范围内，并完成测试任务。
+2）在进行谐波减速器高温试验时，打开谐波减速器加热系统，使减速器处于预定的环境温度；同时，为避免谐波减速器试验台架元器件在真空环境下长时间工作而温度逐渐升高，启动热真空环境试验箱制冷系统使试验台架元器件处于冷黑环境下，从而可通过辐射散热使元器件工作温度稳定在正常范围内。
+2.2    温控系统方案设计
+   
+ 
+第 37 卷
+驱动、加载及测试元器件对工作温度要求极高，故温控系统的设计极为关键。首先根据试验装置热沉温度范围（-70～150 ℃），对试验台架的核心元器件（如驱动电机、力矩加载电机、扭矩仪、角度编码器等）进行选型，优先选择温度适应范围宽的元器件。然后，设计试验台架元器件温控保护系统，在各核心元器件外壳粘贴柔性加热片、安装温度传感器（PT100），对元器件表面温度进行监控；在谐波减速器支架或表面粘贴加热片对谐波减速器进行加热。各元器件柔性加热片功率如表1 所示。
+    
+表 1    各元器件柔性加热片功率
+Table 1    Heating power input to each flexible heating element
+for various parts
+元器件名称驱动电机输入端扭矩仪
+输入端角度编码器被测减速器及支座输出端角度编码器输出端扭矩仪加载力矩电机
+加热功率/W
+288 51 45 1333 156 87 953
+图3 给出了热沉温度-70 ℃、被测减速器温度
+-20 ℃时，各元器件的温控情况。由图可知，各元器件均工作在正常温度范围内，且实际温度控制在设
+定的温度。  
+ 
+元器件
+巡检仪热沉温控点温度
+BOEH
+KYKY Dan
+KYKY
+B  
+0988
+REeEER
+088830 EEETRCRERER
+BERY 爱国国商国
+DHa
+真空度 s
+元器件
+热控温度
+名称
+适用温度/℃
+驱动电机
+（输入电机）-40~75 输入端扭矩仪
+（输入转矩）-25~80 输入端角度
+编码器
+（输入转角）被测减速器（减速机）输出端角度编码器（输出转角）
+0~50— 0~50
+输出端扭矩仪
+（输出转矩）-25~80 加载力矩电机
+（输出电机）-40~75
+设定温度/℃
+20 20 20-20 20
+20 20
+实际温度/℃
+20 20 20-20 20
+20 20
+图 3    各元器件温控示例（热沉温度-70 ℃、被测减速器温度
+-20 ℃）
+Fig. 3    Example  of  temperature  control  of  each  component
+  ℃;  the
+(temperature  conditions:  the  heat  sink,  -70
+tested reducer, -20 ℃)
+在谐波减速器高温环境试验时，只需将被测试
+减速器及支座的膜片加热片设置为试验温度（如 60 ℃），其系统热沉温度仍然设定为-70 ℃，元器件的保护温度为20 ℃。
+
+≦ 4 ≧
+第 5 期
+米雄伟等：用于谐波减速器性能试验的空间真空高低温环境模拟试验装置
+2.3    加载及测试原理
+谐波减速器空间环境模拟试验装置测试原理如图4 所示。首先通过计算机测试与控制系统，控制真空系统、加热/制冷系统、温控系统、减速器加热系统等，使被测试件处于预定的空间环境中，而试验台架其他元器件处于正常工作温度范围内；然后通过运动控制卡和伺服驱动器，控制驱动电机转速和加载力矩电机加载载荷；同时通过A/D 采集卡记录输入轴、输出轴转速和转矩信息，通过角度编
+码器计数卡，记录输入轴、输出轴转角信息。  
+ 
+驱动电机
+驱动器运动控制卡
+ 
+输入端扭矩仪
+A/D 采集卡
+输入端角度编码器
+计数卡
+谐波减速器
+输出端角度编码器
+热真空环境试验舱
+真空系统
+加热/制冷
+系统温控系统
+计数卡
+计算机测试与控制系统
+输出端扭矩仪
+A/D 采集卡
+加载力矩电机
+驱动器运动控制卡
+图 4    谐波减速器空间环境模拟试验装置测试原理
+Fig. 4    Principle  for  testing  the  harmonic  reducer  with  the
+space environmental simulation facility
+ 
+3    测试试验验证
+3.1    空罐真空高低温测试试验
+先在试验平台上进行空罐的真空和高低温测试试验。空罐真空测试试验技术要求为极限真空度
+-4 Pa（空载，2 h 内）；实际测得从大气抽到
+优于5×10
+-4 Pa 用时67 min，满足指标要求。空罐高低温 5×10
+测试试验技术要求为空罐温度范围-70～150 ℃，热沉升温速率≥2 ℃/min、降温速率≥1 ℃/min、表面温度均匀性优于±2 ℃。实际测得热沉从150 ℃ 降温到-70 ℃用时150 min，平均速率1.47 ℃/min；从-70  ℃升温到150  ℃用时80  min，平均速率 2.75 ℃/min；热沉达到热平衡后表面温度均匀性优
+于±2 ℃：以上均满足指标要求。 3.2    谐波减速器性能测试试验
+将某型谐波减速器置于所研制的空间环境模拟试验装置中，开展真空高低温环境下的谐波减速
+   
+493
+器传动效率、传动误差和回差测试，测试方法参照
+[15]。为了验证试验装置的性能，
+GB/T 35089—2018
+选取2 种典型工况开展测试，工况1 为：减速器表面温度-20 ℃，真空度优于0.001 Pa，额定转矩67 N·m，转速50 r/min；工况2 为：减速器表面温度60 ℃，真空度优于0.001 Pa，额定转矩67 N·m，转速50 r/min。试验中2 种工况对应的环境温度和真空度曲线如
+图5 所示。  
+ 
+200 170
+140 110
+温度/℃ 真空度/Pa
+80 50 20-10-40-70-100
+08:12:30
+105 104
+103 102 101 100 10-1 10-2 10-3 10-4 10-5 0
+减速器表面实际温度
+减速器表面设定温度
+热沉温度 17:56:27
+工况1
+03:39:24 时刻
+(a) 温度曲线
+粗真空
+高真空
+工况1
+13:22:21
+工况2
+23:05:18
+工况2
+19:42:14 23:34:20
+18:54:50 22:46:56
+08:05:56 11:58:02 15:50:08
+03:26:26 07:18:32
+11:10:38 15:02:44
+时刻
+ 
+(b) 真空度曲线
+图 5    谐波减速器性能测试试验工况温度和真空度曲线
+Fig. 5    Temperature  and  vacuum  curves  of  the  harmonic
+reducer during performance test
+谐波减速器传动效率、传动误差和回差测试在
+减速器运转正常后取数据，145 s 为1 个运动周期。
+1）传动效率
+在空间环境模拟试验装置内某型谐波减速器 2 种工况下的传动效率曲线如图6 所示：工况1 的平均传动效率为56.68%；工况2 的平均传动效率为63.04%。可见，温度对谐波减速器的传动效率有较大影响，60 ℃时的传动效率明显高于-20 ℃时的传动效率。
+2）传动误差
+在空间环境模拟试验装置内某型谐波减速器 2 种工况下的传动误差曲线如图7 所示：工况1 的平均传动误差为1.23′；工况2 的平均传动误差为 0.92′。可以看到，谐波减速器的传动误差均在±2′以
+
+≦ 5 ≧
+494
+航  天  器  环  境  工  程
+内，但在低温下，由于零件的热胀冷缩变形，齿轮的
+齿侧间隙增大，使得传动误差略大。  
+ 
+64
+ -20℃, 0.001 Pa
+62 60
+传动效率/% 58
+56 54
+52 68 66 64
+传动效率/%
+ 
+   
+     
+62 60 58 56 54
+0 0
+45 45
+90 90
+135
+180 时间/s
+225
+(a) 工况1
+270
+315
+ 60℃, 0.001 Pa
+135
+180 时间/s
+225
+(b) 工况2
+270
+315
+360
+ 
+360
+ 
+图 6    谐波减速器传动效率曲线
+Fig. 6    Transmission efficiency of the harmonic reducer
+0.8 0.6 0.4
+传动误差/(′) 传动误差/(′)
+0.2 0-0.2-0.4-0.6-0.8
+1.0 0.8 0.6 0.4 0.2 0-0.2-0.4
+0 0
+20 20
+40 40
+60
+80
+-20℃, 0.001 Pa
+100 120 140 160 180
+时间/s
+(a) 工况1
+60℃, 0.001 Pa
+60
+80
+100 120 140 160 180
+时间/s(b) 工况2
+图 7    谐波减速器传动误差曲线
+Fig. 7    Transmission error of the harmonic reducer 3）回差
+在空间环境模拟试验装置内某型谐波减速器
+2 种工况下的滞回曲线如图8 所示：工况1 的总回差为4.12′；工况2 的总回差为4.53′。究其原因，可能是随着温度升高，材料的弹性模量降低，从而引
+起较大的弹性回差，导致总回差增大。  
+转角/(′) 转角/(′)
+3.0 2.4 1.8 1.2 0.6 0-0.6-1.2-1.8-2.4-3.0-80
+3.0 2.4 1.8 1.2 0.6 0-0.6-1.2-1.8-2.4-3.0-80
+ -20℃, 0.001 Pa
+-60
+-40
+-20
+0
+20
+转矩/(N·m)(a) 工况1
+ 60℃, 0.001 Pa
+-60
+-40
+-20
+0
+20
+转矩/(N·m)(b) 工况2
+40 40
+60 60
+图 8    谐波减速器滞回曲线
+80 80
+第 37 卷
+Fig. 8    The hysteresis curve of harmonic reducer
+4    结束语
+针对现有谐波减速器空间环境模拟试验技术中传动链长、系统累积误差大等问题，提出将谐波减速器试验台架整体置入真空高低温试验舱内，设计了一套舱内驱动单元、加载单元、测试元器件高低温保护和监测系统，使其能承受一定的空间环境温度，并且通过试验验证了所设计的谐波减速器空间环境模拟试验装置满足技术要求，可为空间活动
+零部件试验装置研制提供参考。  
+参考文献（References）
+[1][2][3]
+[4]
+MA  D,  WANG  R,  RAO  P,  et  al.  Automated  analysis  of meshing  performance  of  harmonic  drive  gears  under various operating conditions[J]. IEEE Access, 2018, 6(99): 68137-68154
+JEONG  K  S,  LEE  D  G,  OH  S  H.  Development  of  the composite  flexspline  for  a  cycloid-type  harmonic  drive using  net  shape  manufacturing  method[J].  Composite Structures, 1995, 32(1/2/3/4): 557-565
+曹倩, 李明, 徐彭梅. 空间高精度长寿命谐波减速器应用技术研究[J]. 航天返回与遥感, 2017, 38(3): 78-84
+CAO  Q,  LI  M,  XU  P  M.  Research  on  high-precision  &
+long-life
+ harmonic
+ drive
+ applied
+ in
+ spacecraft[J].
+Spacecraft  Recovery  &  Remote  Sensing,  2017,  38(3): 78-84
+丰飞, 王炜, 唐丽娜, 等. 空间高精度谐波减速器的应用
+
+≦ 6 ≧
+第 5 期
+米雄伟等：用于谐波减速器性能试验的空间真空高低温环境模拟试验装置
+及其发展趋势[J]. 机械传动, 2014, 38(10): 98-107
+FENG F, WANG W, TANG L N, et al. Application and development  trends  of  the  space  harmonic  reducer  with high  precision[J].  Journal  of  Mechanical  Transmission, 2014, 38(10): 98-107
+[5][6][7][8][9]
+曾育伟, 李旭, 刘胜, 等. 真空高低温环境滤波减速器性能测试试验台设计[J]. 航空精密制造技术, 2013, 49(5): 13-16
+ZENG Y W, LI X, LIU S, et al. Study on comprehensive performance test-bed of filtering gear in vacuum and high-
+low
+ temperature
+ conditions[J].
+ Aviation
+Manufacturing Technology, 2013, 49(5): 13-16
+ Precision
+李俊阳, 王家序, 周广武, 等. 空间润滑谐波减速器失效机理研究[J]. 摩擦学学报, 2013, 33(1): 44-48
+LI J Y, WANG J X, ZHOU G W, et al. Failure mechanism of harmonic drivers for space[J]. Tribology, 2013, 33(1): 44-48
+李波. 空间润滑谐波减速器传动性能正交试验分析[J]. 机械工程学报, 2012, 48(3): 82-87
+LI  B.  Orthogonal  experiment  analysis  on  transmission performance of space lubricated harmonic drive[J]. Journal of Mechanical Engineering, 2012, 48(3): 82-87
+袁古兴. 特种机电传动机构综合性能实验台测控系统设计[D]. 重庆: 重庆大学, 2012: 10-21
+陈忠灿, 承磊, 王天祥, 等. 空间热环境模拟技术的发展及研究现状[J]. 低温与超导, 2016, 44(4): 6-13
+CHEN Z C, CHENG L, WANG T X, et al. Development and  status  of  space  thermal  environment  simulation researches[J].  Cryogenics  &  Superconductivity,  2016,
+[10][11][12][13][14][15]
+44(4): 6-13
+495
+黄本诚. 我国航天器环境工程的发展进程[J]. 航天器环境工程, 2005, 22(1): 5-8
+HUANG  B  C.  Evolution  of  spacecraft  environment
+engineering
+ in
+ china[J].
+Engineering, 2005, 22(1): 5-8
+ Spacecraft
+ Environment
+周晖, 温庆平, 张伟文. 谐波减速器在空间飞行器中的应用[J]. 真空与低温, 2004, 10(4): 187-192
+ZHOU H, WEN Q P, ZHANG W W. Harmanic drive used in  spacerment[J].  Vacuum  and  Cryogenics,  2004,  10(4): 187-192
+孙晓军, 翁立军, 于德洋, 等. 固体润滑谐波减速器真空运行性能的试验[J]. 机械传动, 1998, 22(4): 22-24
+SUN X J, WENG L J, YU D Y, et al. Study on vacuum-running behaviors of solid lubricating harmonic reducer[J]. Journal of Mechanical Transmission, 1998, 22(4): 22-24 孙京, 温庆平, 周晖. 谐波减速器空间润滑及性能研究[J]. 宇航学报, 2009, 30(1): 378-381
+SUN J, WEN Q P, ZHOU H. Lubrication and performance of  harmonic  drive  used  in  spacecraft[J].  Journal  of Astronautics, 2009, 30(1): 378-381
+许滨, 武占成, 张沛, 等. 国内外空间综合环境模拟试验设备研究[C]//2012 年全国军事微波会议、2012 年全国电磁兼容学术会议、2012 年第九届电磁技术学术年会. 桂林, 2012: 401-403
+国家市场监督管理总局. 机器人用精密齿轮传动装置试验方法: GB/T 35089—2018[S]. 北京: 中国标准出版社, 2018
+（编辑：张艳艳）
+一作简介： 米雄伟（1996—），男，硕士研究生，研究方向为航空航天装备设计制造及理论。E-mail: scumxw@ foxmail.com。
+*通信作者：周广武（1984—），男，博士学位，副研究员，研究方向为传动摩擦学、空间活动零部件设计。E-mail: gwzhou@scu.edu.cn。
+

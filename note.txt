@@ -1,0 +1,6 @@
+注意事项：
+1 本项目目前依托graphrag源码，在下载完后，为防止路径冲突：
+  cd graphrag
+  pip install -e .
+
+2 记得修改 global: base_dir 关系到上传文档的存储地址

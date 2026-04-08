@@ -1,0 +1,947 @@
+2026-03-12 18:49:24
+
+≦ 1 ≧
+铁道科学与工程学报 lautaalef Rallway Seieneead Enainel
+养主办
+铁道科学与工程学报 
+Journal of Railway Science and Engineering  ISSN 1672-7029,CN 43-1423/U 
+   
+ 
+ 
+《铁道科学与工程学报》网络首发论文   
+题目：  作者：  DOI： 
+收稿日期： 
+网络首发日期：  引用格式： 
+       
+ 
+nki中国知網
+基于Informer-BiGRU 概率剩余寿命预测与强化学习的预测性维护方法 
+谢锋云，潘圳锴，丁小平，牛康，王书蕾，孙浩然  10.19713/j.cnki.43-1423/u.T20251869 
+2025-12-02  2026-03-06 
+谢锋云，潘圳锴，丁小平，牛康，王书蕾，孙浩然．基于Informer-BiGRU 概率剩余寿命预测与强化学习的预测性维护方法[J/OL]．铁道科学与工程学报. 
+https://doi.org/10.19713/j.cnki.43-1423/u.T20251869   
+网络首发：在编辑部工作流程中，稿件从录用到出版要经历录用定稿、排版定稿、整期汇编定稿等阶
+段。录用定稿指内容已经确定，且通过同行评议、主编终审同意刊用的稿件。排版定稿指录用定稿按照期刊特定版式（包括网络呈现版式）排版后的稿件，可暂不确定出版年、卷、期和页码。整期汇编定稿指出版年、卷、期、页码均已确定的印刷或数字出版的整期汇编稿件。录用定稿网络首发稿件内容必须符合《出版管理条例》和《期刊出版管理规定》的有关规定；学术研究成果具有创新性、科学性和先进性，符合编辑部对刊文的录用要求，不存在学术不端行为及其他侵权行为；稿件内容应基本符合国家有关书刊编辑、出版的技术标准，正确使用和统一规范语言文字、符号、数字、外文字母、法定计量单位及地图标注等。为确保录用定稿网络首发的严肃性，录用定稿一经发布，不得修改论文题目、作者、机构名称和学术内容，只可基于编辑规范进行少量文字的修改。 
+出版确认：纸质期刊编辑部通过与《中国学术期刊（光盘版）》电子杂志社有限公司签约，在《中国学术期刊（网络版）》出版传播平台上创办与纸质期刊内容一致的网络版，以单篇或整期出版形式，在印刷出版之前刊发论文的录用定稿、排版定稿、整期汇编定稿。因为《中国学术期刊（网络版）》是国家新闻出版广电总局批准的网络连续型出版物（ISSN 2096-4188，CN 11-6037/Z），所以签约期刊的网络版上网络首
+发论文视为正式出版。   
+
+≦ 2 ≧
+网络首发时间：2026-03-06 17:19:07       网络首发地址：https://link.cnki.net/urlid/43.1423.U.20260306.1100.004
+铁道科学与工程学报
+Journal of Railway Science and Engineering
+DOI: 10.19713/j.cnki.43-1423/u.T20251869
+基于Informer-BiGRU概率剩余寿命预测与强化学习的预测性维护
+方法
+谢锋云1, 2，潘圳锴1, 2，丁小平2, 3，牛康2，王书蕾2，孙浩然2
+(1. 交通智能运维技术与装备教育部重点实验室（华东交通大学），江西 南昌 330013；
+2. 华东交通大学  机电与车辆工程学院，江西 南昌 330013； 3. 浙江幸福轨道交通运营管理有限公司，浙江 温州 325000)
+摘
+要：工业关键设备的剩余使用寿命（remaining useful life，RUL）准确预测及科学维护决策是保障系统可靠运行、降低
+运维成本的核心环节。针对传统预测方法多为确定性点估计、难以量化预测置信度，以及现有维护策略无法有效融合物理异常特征与多变量约束等问题，本文提出一种基于Informer-BiGRU 概率预测与集成式风险感知强化学习的预测性维护方法。首先，针对单一模型在长短程特征提取上的局限性，提出Informer-BiGRU 混合概率预测模型。利用Informer的稀疏自注意力机制捕捉全生命周期的长程退化依赖，结合双向门控循环单元（BiGRU）增强对局部时序波动及噪声的鲁棒性；引入高斯概率输出层，实现RUL均值与不确定性的同步预测，有效解决传统方法特征表达能力有限及无法度量预测风险的问题。其次，为解决预测信息与决策过程割裂及突发异常响应滞后的难题，构建集成式风险感知决策框架。通过融合预测不确定性映射的失效概率与物理传感器漂移特征重构状态空间，建立多维马尔可夫决策过程（MDP）；提出一种结合专家引导（Expert Guidance）与可靠性优先奖励重塑的深度Q 网络（DQN）训练策略，在克服稀疏奖励下策略收敛难题的同时，实现对潜在故障风险的零容忍与库存管理的联合优化。最后，通过公开的C-MAPSS数据集进行实验验证，综合评价提出方法的预测准确性与决策效益。实验结果表明，与传统规则策略相比，本文所提出的概率预测与决策优化框架不仅有效提升了RUL预测精度，更将系统故障率从18.8% 降低至0.0%，并在保证设备零故障运行的前提下显著降低了全生命周期维护成本，为复杂工业设备的预测性健康管理提供了更加可靠的新思路与方法。
+关键词：寿命预测；不确定性量化；深度强化学习；Informer-BiGRU；预测性维护中图分类号：TH17；TP277        文献标志码：A
+Predictive maintenance method based on Informer-BiGRU probabilistic remaining 
+useful life prediction and reinforcement learning
+XIE　Fengyun1, 2, PAN　Zhenkai1, 2, DING　Xiaoping2, 3, NIU　Kang2, WANG　Shulei2, SUN　Haoran2
+(1. Key Laboratory of Transportation Intelligent Operation and Maintenance Technology and Equipment(East China Jiaotong University), Ministry of 
+Education, Nanchang 330013, China;
+2. School of Mechatronics and Vehicle Engineering, East China Jiaotong University, Nanchang 330013, China;
+收稿日期：2025-12-02
+基金项目：国家自然科学基金资助项目（52265068）；江西省自然科学基金资助项目（20224BAB204050）；江西省研究生创新专项资金项目
+（YC2025-8493）
+通信作者：谢锋云(1976-)，男，湖南邵阳人，教授，博士，从事先进检测技术、智能诊断研究；E−mail：xiefyun@163.com
+
+≦ 3 ≧
+2
+铁道科学与工程学报
+3. Zhejiang Xingfu Rail Transit Operation Management Co., Ltd., Wenzhou 325000, China)
+Abstract: Accurate prediction of the Remaining Useful Life (RUL) and scientific maintenance decision-making  for key industrial equipment are crucial for ensuring reliable system operation and reducing operation and  maintenance costs. To address the limitations of traditional prediction methods—which typically rely on  deterministic point estimates and struggle to quantify prediction confidence—and the inability of existing  maintenance strategies to effectively integrate physical anomaly features with multivariate constraints, this paper  proposes a predictive maintenance method based on Informer-BiGRU probabilistic prediction and integrated risk-aware reinforcement learning. First, to overcome the limitations of single models in extracting long-term and  short-term features, an Informer-BiGRU hybrid probabilistic prediction model is proposed. This model utilizes  the sparse self-attention mechanism of the Informer to capture long-range degradation dependencies throughout  the lifecycle, while combining Bidirectional Gated Recurrent Units (BiGRU) to enhance robustness against local  temporal fluctuations and noise. Furthermore, a Gaussian probabilistic output layer is introduced to achieve  simultaneous prediction of the RUL mean and uncertainty, effectively resolving the issues of limited feature  representation capability and the inability to measure prediction risk inherent in traditional methods. Second, to  address the disconnect between prediction information and the decision-making process, as well as the lagged  response to sudden anomalies, an integrated risk-aware decision-making framework is constructed. This  framework establishes a multidimensional Markov Decision Process (MDP) by reconstructing the state space  through the integration of failure probability mapped from prediction uncertainty and physical sensor drift  features. A Deep Q-Network (DQN) training strategy combining Expert Guidance and reliability-prioritized  reward shaping is proposed. This strategy overcomes the convergence challenges associated with sparse rewards  while achieving joint optimization of zero-tolerance for potential failure risks and inventory management. Finally,  the proposed method is validated using the public C-MAPSS dataset, comprehensively evaluating its prediction  accuracy and decision-making benefits. Experimental results demonstrate that, compared with traditional rule-based strategies, the proposed probabilistic prediction and decision optimization framework not only effectively  improves RUL prediction accuracy but also reduces the system failure rate from 18.8% to 0.0%. Furthermore, it  significantly lowers lifecycle maintenance costs while ensuring zero-failure operation, providing a more reliable  new approach for the Prognostics and Health Management (PHM) of complex industrial equipment.
+Key words: RUL prediction; uncertainty quantification; deep reinforcement learning; Informer-BiGRU;  predictive maintenance. 
+随着现代工业系统向大型化、复杂化和智能化方向发展，预测与健康管理（prognostics and 
+health management, PHM）
+[1]因其能显著提升关键
+设备的可靠性、可用性并降低全生命周期运维成本，已成为学术界和工业界关注的焦点。孙见忠
+等
+[2]系统梳理了航空预测性维修的研究进展，指出
+随着装备复杂度的提升，单一的故障预测已难以满足保障需求，预测与决策的深度融合是未来的发展趋势。在复杂的制造与动力系统中，设备长
+期处于变工况、强噪声及多源耦合的恶劣运行环境下，其退化过程往往呈现出高度的非线性和随机性。因此，如何准确预测设备的剩余使用寿命（RUL）并据此制定科学的维护决策，已成为保障
+系统安全运行的关键挑战和核心课题
+[3]。将先进的
+深度学习算法与智能决策理论相结合，已成为解决这一问题的有效途径。一方面，深度学习模型能够从海量监测数据中自动提取深层退化特征，捕捉设备性能衰退的时序依赖关系；另一方面，
+
+≦ 4 ≧
+谢锋云，等：基于Informer-BiGRU概率剩余寿命预测与强化学习的预测性维护方法
+基于预测结果的智能维护策略能够动态权衡维护成本与故障风险，实现从“预测”到“决策”的
+闭环优化
+[4]。
+在数据预处理与特征提取方面，为了应对工业数据的非平稳性与噪声干扰，多种信号处理技
+术被广泛应用。谢锋云等
+[5]提出了一种基于白鲸优
+化算法（BWO）的自适应联合模式分解（JMD）方法，实现了信号分解参数的自适应选择，有效
+去除了滚动轴承振动信号中的噪声。蔡子龙等
+[6]针
+对非平稳序列，采用了堆叠降噪自编码器（SDAE）结合集合经验模态分解（EEMD）的策略，通过样本熵将分解后的分量重构为高频和低频序列分别建模，显著降低了模型拟合难度。张
+建宇等
+[7]则关注于退化特征的构建，通过多域特征
+提取与信息融合技术，构建了能够更好反映退化趋势的复合健康指标，解决了原始信号波动大、早期故障特征不明显的问题。然而，传统信号处理方法往往依赖复杂的参数寻优，且在特征与最终任务目标的端到端映射上存在局限。
+典型数据驱动的深度学习模型包括卷积神经网络（CNN）、循环神经网络（RNN）及其变体如
+Transformer 和Informer 等。段佳俊等
+[8]提出了一种
+基于多尺度CNN 和Transformer 的寿命预测方法，利用不同尺寸卷积核提取多尺度退化特征，并结
+合Transformer架构捕捉长程依赖。张代林等
+[9]设计
+CNN-Transformer encoder-BiLSTM 串行架构，在编码器中引入多种掩码机制以聚焦关键信息，显著提升了轴承RUL 预测精度。针对长序列预测的计算复杂度问题，Informer 模型逐渐成为研究热点。
+黄铝文等
+[10]提出了Informer-LSTM 融合模型，利用
+稀疏注意力机制提取多尺度信息，并结合LSTM提取短期依赖，在冠层温度预测中表现优异；ZHU
+等
+[11]则提出了1D-CNN-Informer 架构，实现了对复
+杂系统RUL 的高效预测；然而，深入分析上述研究可以发现，现有的单一模型或简单的组合模型在处理复杂的RUL 预测任务时仍面临严峻挑战，其核心科学问题在于如何平衡长序列建模效率与局部特征提取精度。一方面，传统的循环神经网络如LSTM、GRU 受限于其串行处理机制，在面对长周期的全生命周期数据时，难以有效捕捉跨度极大的长程退化依赖，且容易出现梯度遗忘现
+3
+象。另一方面，虽然基于Transformer 的架构能够通过自注意力机制建立全局关联，但其计算复杂度限制了其在工业实时场景的应用；更重要的是，纯注意力机制往往缺乏对局部时序邻域的归纳偏置，导致模型对短期内的故障突变和噪声干扰不够敏感。针对上述“全局趋势难捕捉”与“局部波动难精细” 的矛盾，本文提出了一种基于 Informer-BiGRU 的双流协同预测框架。该方法的创新性在于构建了“宏观-微观”互补机制：（1）利用Informer的稀疏自注意力机制作为“宏观特征提取器”，以低复杂度突破长序列瓶颈，精准锁定设备全生命周期的全局退化趋势；（2）利用 BiGRU 作为“微观动态修正器”，对局部时间窗口内的序列特征进行精细化建模，以增强模型对短期故障征兆的敏感性。这种串行耦合设计并非简单的模型堆叠，而是通过层级化的特征抽象，系统解决了单一模型在长短时特征提取上的顾此失彼问题。
+尽管上述模型在点估计精度上取得了突破，但大多数研究仅关注预测性能，忽略了预测结果的不确定性量化，且未能将预测信息有效转化为
+下游的维护决策
+[12]。为克服上述预测信息不能有效
+转化为维护决策的不足，部分学者开始探索预测
+与维护决策的联合优化。WANG 等
+[13]设计了基于
+深度学习集成模型的动态预测性维护策略，首次
+考虑了系统任务周期对维护决策的影响；王飚等
+[14]
+利用数据驱动方法优化了风电机组的预测性维护策略，验证了多源数据融合对决策优化的重要性；
+夏俊等
+[15]针对涡扇发动机，提出了基于自注意力机
+制的动态预测性维修策略，提升了决策的实时性。
+此外，考虑到退化过程的随机性，刘旋等
+[16]研究了
+失效阈值随机性对交流接触器维修决策的影响，指出固定的阈值策略难以适应复杂的非线性退化过程。在决策算法层面，强化学习（RL）展现出
+强大的动态适应能力。唐仲杰等
+[17]采用Q学习算法
+在线动态调整XGBoost和LSTM的组合权重，实现了光伏功率的最优时变预测；VARALAKSHMI
+等
+[18]则提出了基于深度强化学习（DRL）的集成框
+架，用于工业物联网环境下的自适应故障预测与维护。针对现有研究在特征提取完备性、不确定性量化可靠性及决策闭环有效性上的不足，本文
+
+≦ 5 ≧
+4
+铁道科学与工程学报
+提出了一种基于Informer-BiGRU 概率预测与深度强化学习（DRL）协同的预测性维护框架。与现有方法相比，本文的主要创新与贡献在于：（1）提出Informer-BiGRU 双流协同概率预测模型。利用Informer 的全局稀疏注意力机制与BiGRU 的局部时序建模能力，有效解决了长序列退化趋势与短期故障突变难以兼顾的难题；同时，引入基于误差分布的经验校准策略，实现了对RUL 不确定性的精准量化（95% 置信水平下覆盖率达0.95），为下游决策提供了高可信度的风险输入。（2）构建风险感知的智能维护决策机制。将预测模型输出的RUL 分布特征转化为“提前期内失效概率” 等风险指标，重构了强化学习的状态空间；利用 DQN 智能体在随机提前期与非线性成本环境下，自动学习最优维护策略，克服了传统阈值策略对人工经验的依赖及对动态风险不敏感的缺陷。（3）进行了多层级的实验验证与泛化性分析。在C-MAPSS 数据集的多个子集上进行了广泛测试。结果表明，所提方法在RUL 预测精度与泛化能力上优于现有SOTA 方法，且在统一仿真平台下，该“预测-决策”闭环框架相比传统策略显著降低了全
+生命周期运维成本与失效率。 1 基本原理
+本文提出的预测性维护框架包含两个核心协同模块：状态感知模块与决策执行模块。首先，状态感知模块利用Informer-BiGRU 模型从传感器数据中提取长短程时序特征，输出RUL 的点估计及其不确定性分布（均值与方差），为后续决策提供环境认知基础。随后，决策执行模块将上述预测结果与物流信息、物理漂移指标进行多维融合，重构强化学习的状态空间。智能体基于混合奖励机制，在不确定性环境下动态输出最优维护动作（如订购、维修或等待）。两部分紧密耦合，实现了从“数据监测”到“维护落地”的闭环控制。 1.1　Informer预测模型
+Informer 是一种专为长序列时间预测优化的 Transformer 变体，结构如图1 所示。通过以下3 大核心机制解决了传统Transformer 在长序列建模中的计算瓶颈：
+1）ProbSparse 自注意力机制
+[19]：针对传统自
+注意力机制O(L2 )的计算复杂度，Informer基于KL 散度提出了一种稀疏度量方法。该机制仅对注意力分布差异显著的前u个“活跃”查询计算注意力得分，将时间复杂度和空间复杂度降低至 O(L log L)，有效提升了长序列特征的提取效率。
+M (qiK) = max
+ì ï í
+qik T j
+LK∑ ü
+LK
+ï ï - 1 ý
+ï
+Attention(QKV ) = S( j
+d î
+þ
+其中：d 为输入维度缩放因子，量，K为键向量矩阵。
+dk ) j = 1
+QK T
+qik T
+j d
+V
+(1)(2)
+ iq 为第i 个查询变
+2）自注意力蒸馏：为了进一步降低堆叠层产生的内存占用，Informer在编码器层间引入了蒸馏操作。通过一维卷积和最大池化层，逐层将特征图的空间维度减半（如公式(3)所示），在保留关键特征的同时显著压缩了序列长度。
+j + 1 = M(ELU(C([ X t
+AB)))
+X t
+j ]
+(3)
+j 为第j 层注意力块输出，C 为一维卷积提
+其中：X t
+取局部时序特征，M为步长为2的最大池化。
+3）生成式解码器：不同于传统的逐步自回归预测，Informer采用全连接层一次性输出多步预测结果。这种生成式解码方式不仅大幅提高了推理速度，还避免了逐步预测带来的累积误差。
+Xde = Concat( XtokenX0)
+(4)
+其中：Xtoken 为已知的、用于引导预测的序列；X0
+为待预测的零填充占位符序列。 1.2　BiGRU模型
+双向门控循环单元（BiGRU，Bidirectional 
+GRU）是一种在标准GRU
+[20]基础上扩展而来的序
+列建模网络，它通过“前后各一套GRU”同时对时间序列进行从过去到现在，以及从未来到过去的双向建模。单个GRU 通过更新门和重置门来控制信息的“记忆”和“遗忘”：更新门决定当前隐藏状态中有多少沿用上一时刻的记忆，重置门决定在计算候选状态时对历史信息保留多少，从而缓解传统RNN 的梯度消失问题，更好地捕捉长期依赖，GRU结构如图2所示。
+BiGRU 则在此基础上，对同一序列分别做正向GRU（1→T）和反向GRU（T→1）计算，得到
+
+≦ 6 ≧
+谢锋云，等：基于Informer-BiGRU概率剩余寿命预测与强化学习的预测性维护方法
+输出预测值
+拼接后的特征图
+编码层
+自注意力蒸馏多头概率稀疏自注意力
+自注意力蒸馏
+多头概率稀疏自注意力
+依赖金字塔输入：Xfeed_en
+全连接层解码层多头注意力
+掩码多头概率稀疏自注意力
+010l0lol0
+输入：Xfeed_de={Xtoken,Xo)
+图1　Informer结构图
+Fig. 1　Informer structure diagram
+ht-1
+Tt
+ht
+o
+x
+重置门
+更新门
+图2　GRU结构图
+Fig. 2　GRU structure diagram
+前向隐藏状态ht和后向隐藏状态ht，再将二者拼接
+t = [ht; ht]。这样，模型在每个时
+形成最终表示hBi
+刻同时利用了该点之前和之后的上下文信息，能够获得更全面的时序特征表达，适用于分类、预测、序列标注以及寿命预测等任务。
+对于单向GRU，最终隐藏状态为：
+ht = (1 - zt)ht - 1 + zth
+t
+(5)
+BiGRU 的最终隐藏状态就由前向和后向两个 GRU拼接而成。
+对于长度为L的时间窗口，本文取最后一个时刻的双向隐藏状态hBi
+l 作为该窗口的健康状态特征，
+并通过全连接层进行RUL回归：
+tanh
+ŷ = WohBi
+l + bo
+1.3　Informer-BiGRU概率回归模型
+5(6)
+针对单一模型在长短程特征提取上的局限性，本文提出Informer-BiGRU 混合模型，旨在结合 Informer 的全局长程依赖建模能力与BiGRU 的局部时序捕捉优势，并实现RUL的概率预测。
+1）串行特征融合：输入信号首先经过 Informer 编码器提取全局退化趋势，随后输入 BiGRU 层以增强对局部波动和噪声的鲁棒性，最终形成融合特征向量H。
+H = concat(HInformerHBiGRU)
+(7)
+2）概率回归预测：为量化预测的不确定性
+[21]，
+模型摒弃了传统的点估计，转而假设RUL 服从高
+
+≦ 7 ≧
+6
+铁道科学与工程学报
+结合预测分布N ( μσ 2)与物流提前期L，计算自备
+斯分布。通过全连接层将融合特征H 映射为分布
+的均值μ和对数方差log σ 2：
+μ = WμH + bμ log σ 2 = WσH + bσ
+(8)(9)
+其中μ表示RUL 的点估计，而σ则提供预测不确定性，在后续的维护决策（如提前期风险评估）中具有重要意义。
+最终，模型输出RUL 的点估计值μ 及其置信度σ，为后续的风险评估与维护决策提供可靠的数据支撑。
+1.4　智能维护决策策略
+传统的维护策略往往面临两大挑战：一是仅依赖RUL 点估计值，忽略了预测方差带来的风险；二是缺乏对突发物理异常（如传感器漂移）的快速响应机制。针对这两个问题，本文提出一种集成式维护决策环境，通过重构强化学习的状态空间与奖励机制，将数据驱动的长期预测与物理驱动的短期监测深度融合，并在专家知识的引导下，
+通过对DQN 局优化。
+[22]智能体的训练，实现维护策略的全
+1.4.1　多维状态空间重构与双重风险机制
+为了使智能体具备不确定性感知能力，状态向量St 的首个分量RULnorm 直接通过提出的 Informer-BiGRU 模型获取。同时，利用模型输出的对数方差，结合公式(11)计算失效概率Pfail，从而将预测模型的不确定性转化为决策模型的风险
+感知指标
+[23]。
+St = [ RULnormDdriftRiskscoreIspareIorderTwaitPfail](10) 其中，Ddrift为传感器漂移分数；Riskscore漂移覆盖风险；Ispare为库存水平（1表示仓库中有备件，0表示无备件）；Iorder为订购状态（1表示已经下过单且备件在途，0表示当前没有进行中的订单）；Twait为等待时间，与ETA（到达时间）相关，表示备件到达还需等待的归一化时间；Pfail 为前置期内失效概率。
+Pfail 是本文实现预测性维护的重要指标，该指标能使智能体感知设备的高风险状态（即设备的 RULnorm 表现虽在良好范围内，但由于方差较大或物流较慢等因素导致的潜在故障和成本风险）。不同于传统的预测性维护，不仅依赖于RUL，本文
+用设备订购至到达前设备发生故障的概率：
+Pfail = Φ( σ )
+L - μ
+(11)
+该指标量化了由模型不确定性带来的风险，指导智能体在预测方差较大时采取保守策略。
+为了应对深度学习模型在极端工况下可能出现的“幻觉”或滞后问题，引入了物理感知特征 Ddrift 和Riskscore。Ddrift 计算当前传感器读数相较于健康基准的归一化偏离程度，直接反映设备的物理健康状况。Riskscore 使本文设计的一种混合风险计算机制，设定漂移阈值θdrift = 0.8，当Ddrift > θdrift 时，无论预测模型中的RUL 值如何，都强制将Riskscore 置为1.0。这种双重风险机制确保了系统既能利用 RUL 进行长期规划，又能在检测到突发物理异常时利用Ddrift迅速响应，有效提升了决策的鲁棒性。 1.4.2　混合奖励函数设计与策略重塑
+奖励函数的设计是平衡系统安全性与经济性的核心。针对传统线性奖励难以处理稀疏故障样本的问题，本文构建了一种包含基础物理成本、理想窗口约束以及专家引导的混合奖励机制。
+1）基础物理成本与窗口约束：基础奖励由运行、库存、订购及维修成本构成，并对故障事件施加巨额惩罚，迫使智能体确立安全底线。为引导智能体充分利用设备寿命，引入理想维修窗口机制Wideal = [3560]在窗口区域内维修时，给予额外奖励；若在窗口区域外维修，则基于RUL 偏离度构建惩罚项。其中，过早维修扣除机会成本，过晚维修施加高额风险惩罚。此外，引入风险敏感项，对高不确定性状态施加二次方增长的惩罚，抑制冒险行为：
+reward =-Crepair - λ1 (μ - 60)+ - λ2 (35 - μ)+
+(12)
+其中λ1，λ2为过早维修惩罚和过晚维修惩罚的惩罚系数。
+2）可靠性优先的策略重塑：针对训练初期智能体因惧怕累积成本而陷入“不敢行动”的局部最优问题，提出可靠性优先的奖励重塑策略。
+正向激励替代：将成功维修的回报由“扣除成本”调整为“给予高额奖励”（+200）。这在数学期望上等价，但能提供更强的梯度信号，引导智能体主动终结高风险状态。
+
+≦ 8 ≧
+谢锋云，等：基于Informer-BiGRU概率剩余寿命预测与强化学习的预测性维护方法
+分阶段惩罚引入：训练初期暂时移除过早维修惩罚（即设式(12)中λ1 = 0），允许智能体采取保守策略优先确保“零故障”，待策略稳定后再引入寿命利用率优化。
+3）专家引导机制：将基于规则的专家知识
+（如“无库存且高危时必须订购”）编码为引导信号。当智能体动作与专家一致时给予奖励，反之对“险而不订”或“备而不修”等高危行为进行惩罚。
+综上，该综合奖励函数融合了规则策略的安全性下限与强化学习的全局优化上限，有效加速
+了模型收敛并杜绝了非理性决策。 2 预测性维护流程
+本文提出的一个集“概率感知、风险量化、智能决策”于一体的闭环预测性维护系统，如图3 所示。系统具体实施流程按顺序详述如下：
+1）数据预处理与编码输入：首先，对采集的原始传感器监测数据进行归一化处理，利用滑动窗口生成时间序列样本。将处理后的数据输入 Informer 编码器，利用其ProbSparse 自注意力机制和编码器蒸馏操作，高效提取序列中的长期退化趋势与全局依赖特征。
+2）局部时序特征增强：将编码器的输出序列送入双向门控循环单元（BiGRU）。利用BiGRU的双向循环结构对特征进行二次建模，捕捉连续的局部时序上下文信息，以平滑注意力机制可能忽略的短期波动噪声。
+3）RUL概率分布预测：提取BiGRU最后时刻的双向隐藏状态并进行拼接，通过概率回归头映射输出。模型不直接输出单一寿命值，而是同时输出预测分布的均值（μ）与对数方差（log σ 2），实现对剩余寿命及其不确定性的同步预测。
+4）混合损失模型训练：在预测模型训练阶段，构建由高斯负对数似然（NLL）与均方误差（MSE）组成的混合损失函数。通过联合优化，确保模型在保证点预测精度的同时，能够输出与真实误差相匹配的置信区间。
+5）双重风险指标计算：进入决策阶段，系统首先基于预测结果计算前置期失效概率（Pfail），量
+7
+化由模型不确定性带来的长期风险；同时，计算传感器漂移分数（Ddrift）和漂移覆盖风险（Riskscore）以捕捉突发性的物理异常风险，形成“数据+物理”的双重风险感知。
+6）集成式状态空间构建：将上述计算得到的风险指标（Pfail,Ddrift,Riskscore）与当前的后勤状态信息（包括库存水平Ispare、订购状态Iorder、物流等待时间Twait）进行融合，组装成高维的集成式状态向量St，作为强化学习的观测输入。
+7）可靠性优先的奖励重塑：设计可靠性优先的奖励函数架构。在训练初期移除对过早维护的“浪费惩罚”，并对故障施加极高惩罚，同时大幅提升成功维护的正向奖励，引导智能体确立“生存第一、零故障”的决策准则。
+8）专家引导的策略迭代：引入专家引导机制，将基于规则的保守策略（如“无库存且高风险时强制订购”）编码为教师信号。采用深度Q 网络（DQN）算法，在专家信号的辅助下进行策略迭代，训练智能体在多重约束下自动权衡“继续运行、下单订购、执行维护”三类动作的最优解。
+9）在线闭环执行与反馈：在系统在线运行阶段，周期性执行“监测—预测—决策”循环。系统实时获取数据并输出动作：若选择“继续运行”，进入下一周期；若选择“下单订购”，系统进入物流等待状态并在随机提前期后更新库存；若选择“执行维护”，则完成部件更换并重置系统状态，从而实现全生命周期的自动化闭环管理。
+3 实验与结果分析 3.1　实验数据集及参数设置
+本文实验采用的是NASA 发布的C-MAPSS
+[24]
+航空发动机全寿命退化数据集。该数据集由涡扇发动机仿真平台生成，记录了多台发动机在不同工况下从健康到失效的完整运行过程。每个时间步包含3 个工况参数和21 个传感器信号，能够较全面地反映发动机性能退化规律，如表1 和表2 所示。C-MAPSS 根据工况与失效模式的不同划分为 FD001–FD004 四个子数据集，其中FD001 为单工况、单失效模式，退化趋势清晰，因而被广泛用于剩余寿命预测研究。
+
+≦ 9 ≧
+8
+进入下一个运行周期
+ 数据预处理与编码输入
+等待设备到货
+(Informer编码器: 提取长期退化
+趋势)
+可靠性优先的奖励重塑
+智能体训练与决策
+继续运行(进入下一周期)
+铁道科学与工程学报
+受监测设备
+原始传感器数据窗口
+（实时监测）
+局部时序特征增强
+(BiGRU: 捕捉局部波动与平滑噪
+声)
+专家引导的策略迭代(DQN算法 + 专家信号辅助)
+DQN 智能体(学习最优策略)
+ 在线闭环执行
+与反馈
+(监测—预测— 决策 循环)
+下单订购(进入物流等待)
+ RUL概率分布预测
+设备状态重置
+模型构建与RUL概率预测
+ 混合损失模型训练
+(输出: 均值 μ 与 对数方差 σ²)
+集成式状态空间构建(组装高维状态向量 )
+执行维护(重置系统状态)
+决策行动
+图3　预测性维护总体框架
+Fig. 3　Overall framework of predictive maintenance
+本文选取FD001 子数据集作为研究对象，将
+每台发动机的运行序列视为从健康到失效的全寿命过程。通过构造固定长度的时间滑动窗口作为模型输入，并以窗口末端的剩余寿命作为标签，在多台发动机的全寿命数据上联合训练与测试模型。该数据集具有多传感器、高维度和典型退化曲线等特点，为验证本文提出的预测性维护方法的有效性与泛化能力提供了可靠的数据支撑。
+所有深度学习模型均基于PyTorch 框架实现，概率RUL 预测模型采用Informer-BiGRU 结构,构建的寿命预测模型具体参数配置如下：模型输入的序列长度设定为30。在Informer结构中，隐藏层维度设置为64，多头注意力机制的头数为2，前馈网络维度设定为128。为了防止过拟合，Dropout 比率设置为0.1。后端特征提取采用的BiGRU 隐藏单
+(优化目标: NLL + MSE) 双重风险指标计算
+(不确定性风险 + 物理异常风险
+)
+风险奖励状态集成
+后勤与库存状态
+库存减一更新库存
+表1　C-MAPSS数据集统计
+Table 1　Statistics of the C-MAPSS Dataset
+数据集训练集测试集工况数故障模式数
+训练集最小生命周期测试集最小生命周期
+FD001 100 100 1 1 128 31
+FD002 260 259 6 1 128 21
+FD003 100 100 1 2 145 38
+  FD004 249 248 6 2 128 19
+元数为128。在模型训练阶段，混合损失函数的权重参数设定为0.5，使用 Adam 优化器进行参数更
+新，初始学习率为1e-3，训练批次大小为256。 3.2　数据预处理
+为了提高深度学习模型对航空发动机退化特征的提取能力并确保预测结果的鲁棒性，本文对
+
+≦ 10 ≧
+序号 S1 S2 S3 S4 S5 S6 S7 S8 S9 S10
+谢锋云，等：基于Informer-BiGRU概率剩余寿命预测与强化学习的预测性维护方法
+表2　传感器性能指标
+Table 2　Sensor performance metrics
+指标
+风扇进口温度
+低压压气机出口温度高压压气机出口温度低压涡轮出口温度
+风扇入口压力外涵道总压力
+高压压气机出口总压未修正的风扇转速未修正的核心机转速
+发动机压比
+单位 °R °R °R °R Psia Psia Psia(r/min)(r/min)/
+C-MAPSS 原始数据集实施了一套标准化的预处理流程。该流程主要包含特征选择与构造、标签构
+建、数据标准化以及时间序列采样4个阶段
+[25]。
+1）特征选择与构造：首先，剔除了在全寿命周期内数值恒定（标准差为0）的传感器变量。随后，为了降低传感器噪声并捕捉退化趋势，对剩余传感器变量采用大小为5的滑动窗口进行时域特征提取。计算窗口内的移动平均值和移动标准差，与操作工况变量共同组成37维的特征向量。
+2）标签构建：采用分段线性策略构建RUL 标签。设定阈值RUL=125。当真实RUL 大于125 时，标签被截断为125（视为健康状态）；当真实RUL 小于125时，标签随时间线性递减。这有效解决了模型在健康阶段拟合困难的问题。
+3）数据集划分与归一化：为防止数据泄露，数据集严格按照发动机ID 进行划分。训练集与验证集按8:2 随机分配。特征数据采用Z-Score 标准化处理，标准化参数（均值与标准差）仅在训练集上计算，并应用于所有数据集，以模拟真实的工业预测场景。
+4）时间序列采样：利用滑动窗口技术生成定长的时间序列样本。设定序列长度T=30。在训练阶段，采用步长为1的重叠采样以扩充样本量；在测试阶段，仅截取每个发动机生命周期末端的序列进行预测。对于长度不足T的序列，采用边缘填充策略补全。
+3.3　C-MAPSS数据集RUL分布的统计分析
+为量化预测的不确定性，模型摒弃了传统的
+序号 S12 S13 S14 S15 S16 S17 S18 S19 S20 S21
+指标
+燃油量与Ps30比值风扇修正转速核心机修正转速
+涵道比
+燃气室燃气比引气焓值风扇转速命令值
+风扇修正量转速命令值高压涡轮冷却空气流量低压涡轮冷却空气流量
+单位(Pps/psi)(r/min)(r/min)///(r/min)(r/min)(lbm/s)(lbm/s)
+9
+点估计，转而采用概率预测框架。考虑到航空发动机的退化过程受到多种随机因素（如传感器噪声、运行环境波动等）的叠加影响，根据中心极限定理，这些独立随机变量的累积效应倾向于服从正态分布。此外，通过对C-MAPSS 数据集的初步统计分析，我们观察到在给定退化特征的条件下，RUL的残差分布近似于高斯分布。
+我们对C-MAPSS 数据集（以FD001 为例）的 RUL 分布特性进行了统计检验。由于RUL 本身随时间线性递减，直接分析RUL 值的分布不具备统计意义。因此，重点分析了退化过程中标准化残差分布。如图4所示。
+从图4中可以看出，预测误差呈现出显著的零均值正态分布特征。具体而言，误差分布的均值仅为μ = 0.47，表明模型具有良好的无偏性；同时，红色虚线所示的高斯拟合曲线与实际误差分布高度吻合。这说明，尽管发动机退化过程受到多种复杂随机因素的影响，但根据中心极限定理，其累积的不确定性可以有效地通过高斯分布进行参数化建模。这一结果从数据统计层面证实了本文
+采用高斯似然函数优化模型的合理性。 3.4　概率RUL预测性能评价指标
+为了全面评估概率RUL 预测模型的性能，本文从点预测精度与概率预测质量两个维度引入评价指标。假设测试集样本数为N，真实RUL 为yi，模型预测的RUL服从高斯分布N ( μiσ 2
+i )。
+3.4.1　点预测精度评价指标
+将模型输出分布μi 视为对RUL 的点估计。为
+
+≦ 11 ≧
+10
+0. 07 0.06 0.05
+0.03 0.02 0. 01 0.00
+-40
+铁道科学与工程学报
+预测误差分布直方图
+-20
+0
+（RUL）
+预测误差
+图4　预测误差分布
+20
+Fig. 4　Prediction error distribution
+便于与已有工作的结果对比，本文采用均方根误差（RMSE）、平均绝对误差（MAE）以及C-MAPSS常用的非对称Score函数对点预测性能进行评价。
+n∑i = 1 1
+RMSE =
+n
+(
+yi - ŷ i
+n∑i = 1 MAE = 1
+| yi - ŷ i n
+N ì
+di
+13 - 1 Score =∑
+ïïï í
+i = 1
+ïïï î
+e e
+di
+10 - 1
+|
+)
+2
+di < 0 di ≥0
+(13)(14)
+(15)
+其中，yi代表真实RUL值，ŷ i代表模型预测的RUL 值，n 代表样本总数，di 代表第i 个样本的预测误
+差，通常定义为ŷ i - yi。 3.4.2　概率预测质量指标
+仅评估点预测精度无法反映不确定性量化的
+优劣。本文引入负对数似然（NLL）
+[26]来评估预测
+分布的整体质量。NLL能够同时衡量均值误差与方差的合理性，更小的NLL 意味着模型在保持预测准确的同时，给出了更贴合实际误差分布的置信度。
+假设预测RUL 服从一维高斯分布N ( μiσ 2
+i )，
+则每个样本的负对数似然为：
+ℓNLLi = 1
+2
+i + (
+é ê
+êlogσ 2 êêê ê
+ë
+yi - μi σ 2 i
+在测试集上的平均NLL为：
+)
+2
+ù ú ú úúú ú û
+(16)
+预测误差高斯拟合(μ=0.47.9
+g=13.59)
+40
+N∑ NLL = 1
+N i = 1
+3.4.3　置信区间相关指标
+ℓNLLi
+(17)
+为了评估模型给出的预测区间的可靠性与锐度，本文在给定置信水平1 - a 下，采用以下三个指标：
+1）预测区间覆盖率（PICP）
+[27]
+反映真实RUL 落入预测区间的概率。理想的 PICP值应接近预设的置信水平（如95%）。
+以给定置信水平β为例，对每个样本构造预测区间：
+i ] = [ μi - zβσi μi + zβσi]
+[ L( ) i U ( ) β
+β
+(18)
+其中zβ 为对应置信水平的标准正态分位数（例如 β = 0.90时，zβ » 1.64）。
+定义覆盖指示函数：
+ì
+c( ) i = β
+ï í ï î
+1 0
+yi Î [
+L( ) i U ( )
+β
+otherwise
+则预测区间覆盖率为：
+i
+β
+]
+(19)
+N∑
+PICP( β) = 1
+N
+c( ) β
+(20)
+i
+i = 1
+理想情况下，PICP( β)应接近置信水平β。若明显小于β，说明模型置信区间过于乐观（低估不确定性）；若明显大于β，则说明区间偏保守、过宽。
+为了验证预测区间的质量，本文分析了模型在不同置信水平下的表现。由于深度学习模型的
+
+≦ 12 ≧
+谢锋云，等：基于Informer-BiGRU概率剩余寿命预测与强化学习的预测性维护方法
+原始方差输出通常存在未校准现象，我们采用了基于误差分布的经验校准策略，实验结果如图5
+置信水平敏感性：覆盖率（Reliability）
+1.0 0.8
+(doid) e0.6
+0.2-0.0
+0.0
+理想对角线
+Informer-BiGRU
+0.2
+0.6
+0.8
+0.4
+预设置信水平（TargetConfidenceLevel）
+1.0
+(MIdW)
+所示。
+置信水平敏感性：区间宽度（Sharpness）
+70 60 50 40 30 20 10
+平均区间宽度（MPIW)
+0.2
+图5　置信水平敏感性分析
+0.6
+0.4
+0.8
+预设置信水平（TargetConfidenceLevel）
+Fig. 5　Confidence interval sensitivity analysis
+可以看到，经过校准后，模型的PICP 曲线与理想对角线高度重合，表现出极佳的可靠性。特别是在工程常用的95% 置信水平下，模型实现了 0.95 的覆盖率，此时平均区间宽度为53.30。这意味着模型能够以约±26个周期的误差界限精准覆盖真实剩余寿命，这与前文所述的RMSE 指标在统计上保持一致，证明了所提方法在点预测和区间预测两方面均具有优越性能。
+2）平均覆盖误差
+为了更全面地评估预测区间的可靠性，本文
+额外引入了平均覆盖误差
+[28](average coverage error, 
+ACE)。ACE 用于衡量实际覆盖率与预设置信水平 α 之间的偏差。理想的ACE 值应接近0，表明模型的不确定性估计是经过良好校准的。计算公式如下：
+ACE = PICP - α
+其中，α为预设的置信水平（如95%）。
+3）平均区间宽度
+(21)
+反映预测区间的宽窄程度。预测区间的敏锐
+度由平均区间宽度直接反映
+[29]。在满足覆盖率前提
+下，MPIW 越小，说明模型给出的不确定性范围越窄，预测结果越具有实际参考价值。
+( N∑
+MPIW( β) = 1
+N i = 1
+U ( ) β
+i
+- L( ) β
+i
+)
+(22)
+3.5　混合损失函数权重分配及对比
+1.0
+11
+针对混合损失函数中NLL 与MSE 的权重分配问题，本文进行了参数敏感性实验，我们在保持其他训练参数不变的情况下，系统测试了NLL 损失权重λ取值为{0.1,0.3,0.5,0.7,0.9}的多组配置（对应MSE 权重为1 - λ），并以测试集RMSE 作为评价指标。如图6 所示，图中展示了当NLL 权重λ 在[0.1,0.9]区间变化时，模型在测试集上的RMSE 表现。
+实验结果表明，当λ=0.5 时模型取得最低的测试集RMSE，综合预测精度与稳定性均优于其他权重设置，说明该权重组合在当前任务中具有较优的平衡效果。基于上述实验结果，本文最终采用 NLL与MSE权重均为0.5的混合损失函数作为模型训练目标。
+3.6　寿命预测结果
+为评估预测模型的整体性能，特别是针对最后一次决策时刻的预测准确性，本文统计了测试集中100台发动机在终止时刻的预测RUL，并与真实RUL 进行对比，如图7 所示。不同发动机由于寿命长度不同，并不是成一条稳定上升或下降的趋势，尽管不同发动机终止时刻差异较大，但预测RUL 整体上与真实RUL 呈现较强的一一对应关系，大部分点的偏差在可接受范围内。
+
+≦ 13 ≧
+12
+S
+15 14 -13 12 11 -10-
+0.1
+0.2
+铁道科学与工程学报
+损失函数权重敏感性分析
+Optimal(0.5.10.13)
+?
+0.3
+0.4
+0.5
+NLL损失权重(入）
+0.6
+图6　损失函数权重敏感性分析
+0.7
+Fig. 6　Loss function weight sensitivity analysis
+为了更好地分析模型的精度，本文将所有发
+动机按真实RUL 从小到大进行排序。模型在高 RUL 区间由于数据集的分段线性标签及早期退化特征的不明显，预测值存在一定的方差波动；在低RUL 区间，预测RUL 与真实RUL 高度拟合，图
+未排序 (按引擎索引)
+120 100-
+)
+80 60 40-20-
+a
+真实剩余寿命预测剩余寿命
+0
+20
+40
+引擎索引
+60
+80
+100
+()
+0.8
+0.9
+7（b）中绿色虚线则为维护阈值，可以看到大多数发动机在该阈值附近的预测误差较小，这意味着模型能够精确区分“迫近失效”与“亚健康” 状态，确保了基于阈值的维护策略不会因预测误差而导致误判。
+已排序(按真实RUL)
+120 100 80 60 40 20
+(b)
+真实剩余寿命 (排序后) 预测剩余寿命
+阅值示例(30cycles)
+0
+20
+40
+60
+引擎索引(按真实RUL排序）
+(a) 未排序的RUL对比图；(b) 排序后的RUL对比图
+图7　真实RUL与预测RUL曲线
+Fig. 7　True RUL vs. predicted RUL curve
+为直观展现模型在退化过程中的预测效果并评估其鲁棒性与泛化能力，本文从测试集中随机选取了四台发动机并绘制其从健康状态至失效的全寿命RUL预测曲线，如图8所示。
+在大部分运行周期内，预测曲线都随着真实曲线呈现单调下降的趋势，且模型能精确识别退
+80
+100
+化拐点并紧密跟随真实曲线，证明了Informer在捕捉长程时间依赖关系方面的优势。对于ID49 和 ID68 在退化中期都出现了明显的工况波动和短期非线性波动，但并未发生发散现象，且在进入加速退化阶段后能快速收敛到真实曲线附近，证明了BiGRU 对局部时序特征的平滑作用，有效抑制
+
+≦ 14 ≧
+谢锋云，等：基于Informer-BiGRU概率剩余寿命预测与强化学习的预测性维护方法
+了高频噪声对长期预测的影响。
+引擎34
+120-100 80-60-40-20 -
+真实RUL 预测RUL
+S
+o
+120 100-80
+粤杂等顾 60
+40-20-
+0
+25
+真实RUL 预测RUL
+25
+50 50
+75 75
+100 飞行周期引擎68
+100 飞行周期
+125
+125
+150
+150
+175
+(a 200(c)
+175
+120 100-80 60 40-20
+120 100
+来 80
+60 40-20
+0 0
+真实RUL 预测RUL
+50
+真实RUL 预测RUL
+25
+50
+100
+75
+引擎49
+(b)
+150 飞行周期引擎100
+100 飞行周期
+200 125
+150
+250
+175
+300(d)
+200
+(a) 引擎34RUL预测对比；(b) 引擎49RUL预测对比；(c) 引擎68RUL预测对比；(d) 引擎100RUL预测对比
+图8　单引擎退化曲线
+Fig. 8　Single-engine degradation curve
+3.7　RUL预测模型复杂工况与泛化能力验证
+为了验证所提方法在复杂工业场景下的泛化能力，我们进一步在C-MAPSS 的FD003 和FD004
+RMSE
+（均方根误差）
+20-
+15-
+S
+10 5-
+10.13 FD001
+(1种工况.1种故障）
+14.47 FD003
+13
+数据集上进行了评估。这两个数据集分别引入了复合故障模式和多变运行工况，具有更高的预测
+难度。实验结果如图9所示。 Score（评分）
+19.99 FD004
+(6种工况．2种故障）
+(1种工况.2种故障）
+C-MAPSS子数据集（复杂度递增）图9　泛化能力验证
+Fig. 9　Generalization ability verification
+在FD003 数据集上，模型取得了RMSE=14.47 的成绩，与FD001(10.13)相比性能下降较小，表明 BiGRU 模块能够有效识别不同故障模式下的局部时序特征差异。在FD004 数据集上，由于数据集
+3000 2500 2000
+尔知 1500
+1000 500
+包含6种工况，模型性能有一些下降，但模型仍将 RMSE 控制在19.99。这归功于Informer 模块的稀疏自注意力机制，它能够在长序列中滤除工况波动带来的高频噪声，锁定全生命周期的全局退化
+
+≦ 15 ≧
+14
+铁道科学与工程学报
+趋势。综上所述，本文提出的双流混合架构在处理多故障和复杂工况场景时展现出了良好的鲁棒性与泛化潜力。
+3.8　RUL预测模型消融实验 3.8.1　模型各部分消融实验
+为了系统评估Informer-BiGRU 模型中每个组件对整体性能的贡献，设计并进行了消融实验。在这些实验中，逐步移除BiGRU 模块或Informer 模块，以创建具有部分结构的简化模型，并对它们的预测性能进行了详细分析。
+1）Informer：移除BiGRU 模块，验证局部时序平滑的必要性。
+2）BiGRU：移除Informer 模块，用于验证长程依赖捕捉的必要性。
+3）CNN-BiGRU：将前端Informer 替换为 CNN，保留后端BiGRU。构建经典的“卷积-循环”混合架构，对比局部和全局编码器差异。
+4）Informer-BiLSTM：保留前端Informer，将
+后端BiGRU替换为BiLSTM 的效率与适配性。
+[30]。对比不同循环单元
+5）Informer-BiGRU：本文提出的RUL 预测模型。
+五个模型均在FD001 上进行实验，实验结果如表3所示。
+表3　消融实验结果
+Table 3　Ablation study results
+模型 Informer BiGRU
+CNN-BiGRU Informer-BiLSTM Informer-BiGRU
+RMSE 16.45 15.82 14.45 13.65 10.13
+Score 512.8 465.2 365.2 342.3 313.5
+实验结果表明，与本文模型相比，Informer 模块的缺失导致了最为显著的性能下降，凸显了其在建模全生命周期长距离依赖关系和捕捉全局退化趋势中的关键作用。缺少该模块削弱了模型有效建模长序列动态变化的能力，使得预测难以跟踪设备从健康到失效的整体演变路径，从而对整体预测性能产生严重的负面影响。相比之下，尽管BiGRU 模块在局部时序特征提取和高频噪声平
+滑中发挥着重要作用，但其移除导致的准确率下降幅度小于移除Informer 模块的情况，这表明 Informer模块提供的全局视野在该任务中对模型性
+能的基准贡献更加明显。 3.8.2　横向对比消融实验
+为了进一步评估Informer-BiGRU 在RUL 预测任务中的先进性，本文将其与当前领域内的主流方法进行了横向对比。对比方法涵盖了经典深度学习模型（如CNN,LSTM）以及近年来提出的改进型混合架构（如CNN-BiGRU-A, CNN-Transformer, TCN-Transformer）。所有对比实验均基于C-MAPSS FD001数据集进行。
+对比结果如表4 所示。可以看出，传统的 CNN 和LSTM 模型虽然能够提取退化特征，但在处理长序列依赖和多变量耦合时存在局限性， RMSE 普遍在13.0 以上。基于注意力机制的方法（如Transformer）虽然提升了全局特征捕捉能力，但往往忽略了局部退化趋势的平滑性。
+表4　横向对比实验结果
+Table 4　Results of horizontal comparison experiments
+模型 CNN LSTM
+CNN-BiGRU-A CNN-Transformer TCN-Transformer Informer-BiGRU
+RMSE 18.45 17.14 16.86 12.61 11.56 10.13
+Score 1287 539.3 353.6 341.3 328.6 313.5
+相比之下，本文提出的Informer-BiGRU 方法在RMSE 和Score 指标上均取得了最优性能（RMSE=10.13）。这主要归功于模型独特的双流架构设计：Informer模块利用稀疏自注意力机制有效捕捉了全生命周期的长程退化趋势，而BiGRU 则精准修正了局部的时间序列波动。这种“全局-局部”协同建模的策略，使其在预测精度和可靠性上显著优于现有的单一或简单混合模型。
+这个结果进一步验证了Informer 和BiGRU 模块在该模型架构内的互补和协同作用：前者负责确立长期的退化趋势，后者负责修正短期的局部波动，两者结合实现了最优的预测精度。
+
+≦ 16 ≧
+谢锋云，等：基于Informer-BiGRU概率剩余寿命预测与强化学习的预测性维护方法
+3.9　维护决策效果分析
+为了验证提出的集成式风险感知维护决策方法的有效性，在NASA C-MAPSS FD001 数据集上进行系统性的对比实验。将基于DQN 的智能维护策略与工业界常用的基于固定阈值的规则策略进行了全方位对比，重点评估了两者在全生命周期
+15
+成本控制、系统可靠性保障以及决策稳定性方面的表现。在维护策略中，将最大的RUL 阈值设为 125，若真实RUL>125 则标签强制为125（健康状态），若真实RUL<125,才使用真实的线性RUL（退化状态）。
+核心性能指标对比
+300 250 200
+(iso)
+150 100 50 0
+296.9
+平均成本
+213.1
+规则策略（基准）
+DQN策略(本文)
+25
+18.8%
+图10　核心性能对比
+故障率(%)
+Fig. 10　Core performance comparison
+图10 直观展示了两种策略在平均维护成本与故障率两个核心指标上的对比结果，DQN 策略的单引擎平均维护成本为213.1，相比规则策略的 296.9，成本降低了28.2%。这一显著的成本节约主要得益于智能体学会了在理想维护窗口内进行操作，避免了过早维修造成的寿命浪费和过晚维修带来的高风险惩罚。更为关键的是在可靠性方面的表现，规则策略由于缺乏对传感器漂移等突发异常的感知能力，其故障率高达18.8%，这意味着近五分之一的设备在维护前就已发生功能性故障。相比之下，提出的DQN 策略将故障率彻底降低至0%。这一“零故障”的突破性成果，有力证明了引入双重风险指标并结合专家引导奖励机制，成功使智能体具备了在任何潜在风险下优先保障设备存活的能力。
+为了进一步评估DQN 策略的稳定性，对两种策略下的维护成本概率密度分布进行了分析，如图11所示。
+规则策略的成本分布呈现出明显的双峰特征，右侧500的高峰表明未能及时维护而导致设备故障
+0.0%
+20
+15 事刻
+10 5 o
+所产生的高额惩罚；左侧分布较为离散，且存在位于300-400 区间的次优决策，表明规则策略难以适应不同引擎个体之间巨大的退化模式差异，导致决策效果极不稳定。
+DQN 策略成本分布大多集中在200 左右，即一次理想维修的基础成本，并且完全消除了右侧代表故障的长尾分布，与上述的0% 故障率相互印证。
+为了验证智能体的决策逻辑，选取具有代表性的两类引擎进行全生命周期分析，如图12、图 13所示。
+图12 为250 个生命周期的长寿命引擎，DQN 智能体展现出了较强的前瞻性，智能体在设备早期健康运行时没有动作，而是耐心等待设备进入健康衰退期，当RUL 降至50 左右进入理想维修窗口，智能体准确识别风险并执行订购动作，随后继续运行以免过早维修造成浪费，当备件到达且 RUL 降至临界点时，智能体执行维修。整个过程实现了物流与设备寿命的完美匹配。
+图13 为50 个生命周期的短寿命引擎，该引擎
+
+≦ 17 ≧
+16
+0.010 0.008
+度0.006 深 0.004
+0.002 0.000
+300 250 200
+() 150
+100 50
+0
+100
+铁道科学与工程学报
+维护成本分布对比
+200
+300
+单台引擎总成本
+图11　维护成本分布对比
+400
+Fig. 11　Comparison of maintenance cost distribution
+智能体决策过程可视化（引擎#O）（长寿命
+50
+100
+时间步 (周期)
+150
+图12　长生命周期引擎决策
+200
+Fig. 12　Long-lifecycle engine decision-making
+寿命极短，传统预测方法常因数据积累不足而预测失效。由于采用了边缘填充技术，尽管引擎的历史数据严重不足，但预测曲线依旧保持相对平稳，将RUL 压制在较低的水平（120 左右），这证明了提出的边缘填充策略能有效解决了冷启动问题。在44 个周期左右，DQN 智能体捕捉到传感器漂移Ddrift 的变化，并执行订购动作，在第50 周期备件刚刚送达时就执行了维修策略，避免了引擎在第51 周期产生的故障。整个过程在故障前一刻完成维护的能力，证明了提出的混合感知机制（结合了预测RUL 和传感器实时特征），即使在预测模型因数据不足而表现一般的情况下，依然能通过捕捉实时信号（如传感器漂移）来强制触发
+规则策略（基准） DQN策略（本文）规则均值：296.9 DQN均值：213.1
+500
+真实RUL 预测RUL 订购动作维修动作
+物流等待(状态）库存就绪（状态）
+250
+保命操作，展示了系统极强的鲁棒性和对瞬态风险的捕捉能力。
+实验结果表明，本文提出的集成式维护决策框架在处理复杂工业维护问题上具有显著优势。通过融合概率预测与物理感知特征，并引入专家引导的强化学习训练，DQN 智能体不仅实现了全生命周期成本的显著降低（-28.2%），更在根本上解决了传统策略无法避免故障的痛点，实现了0% 的故障率。这些数据有力地证明了该方法在提升工业设备可靠性与经济性方面的巨大潜力。
+
+≦ 18 ≧
+4 结论
+谢锋云，等：基于Informer-BiGRU概率剩余寿命预测与强化学习的预测性维护方法
+智能体决策过程可视化（引擎5)（短寿命
+220
+真实RUL 预测RUL 订购动作维修动作
+200 180
+() 160
+140 120
+o
+10
+20
+时间步 (周期)
+30
+图13　短生命周期引擎决策
+40
+Fig. 13　Short-lifecycle engine decision-making
+物流等待（状态）库存就绪（状态）
+50
+17
+Where are we and where do we (need to) go in theory  and practice[J]. Reliability Engineering & System Safety, 
+1）针对剩余使用寿命（RUL）预测中长期退化趋势捕捉难、局部噪声干扰大及不确定性量化缺失的问题，提出了一种结合Informer 与BiGRU 的多尺度概率RUL预测模型。该方法利用Informer 编码器提取全生命周期的长程依赖特征，通过 BiGRU 层增强对局部时序波动的鲁棒性，并设计概率回归头同步输出RUL 均值与不确定性区间。实验结果表明，基于NLL 与MSE 混合损失函数的训练策略显著提升了预测精度，特别是在关键失效窗口期表现出极高的收敛性与置信度，验证了该模型在复杂工况下的有效性。
+2）针对传统维护策略中预测信息与决策行动割裂、稀疏故障样本下策略难以收敛的问题，构建了一种集成式风险感知维护决策框架。该方法将预测不确定性映射为前置失效概率，融合物理传感器漂移特征重构强化学习状态空间，并引入可靠性优先的奖励重塑与专家引导机制优化DQN 训练。仿真对比结果显示，该策略将系统故障率从18.8%彻底降至0.0%，同时降低了28.2%的全生命周期维护成本，验证了其在动态约束下实现
+“零故障”与成本最优平衡的能力。参考文献：
+[1]
+ZIO E. Prognostics and Health Management (PHM): 
+[2][3]
+[4][5]
+2022, 218: 108119.
+孙见忠,王卓健,闫洪胜,等. 航空预测性维修研究进展[J].航空学报,2025,46(07):6-29.
+SUN Jianzhong, WANG Zhuojian, YAN Hongshen, et al.  Research progress of predictive maintenance in aviation[J]. Acta Aeronautica et Astronautica Sinica, 2025, 46(07):6-29.
+董海,吴越童. 基于改进CNN-BiGRU-A 的涡扇发动机 RUL 智能预测与维护[J]. 电子测量技术,2025,48(18): 100-110.
+DONG Hai, WU Yuetong. Intelligent prediction and  maintenance of turbofan engine RUL based on improved  CNN-BiGRU-A[J]. Electronic Measurement Technology,  2025, 48(18): 100-110.
+盛润,徐劲松,韦宝涛,等. 基于CNN-Transformer 交互融合网络的航空活塞发动机进排气故障诊断[J]. 振动与冲击,2025,44(21):258-269.
+SHENG Run, XU Jinsong, WEI Baotao, et al. Fault  diagnosis of intake and exhaust systems in aviation piston  engines based on CNN-Transformer interactive fusion  network[J]. Journal of Vibration and Shock, 2025, 44(21): 258-269.
+谢锋云,宋成杰,宋明桦,等. 基于自适应JMD 分解和改进TimesNet网络的滚动轴承寿命预测[J/OL].铁道科学与工程学报,1-14[2025-11-26].
+XIE Fengyun, SONG Chengjie, SONG Minghua, et al.  Remaining life prediction of rolling bearings based on  adaptive JMD decomposition and improved TimesNet 
+
+≦ 19 ≧
+18[6]
+[7][8][9]
+network[J/OL]. 
+Journal 
+of 
+Engineering, 1-14 [2025-11-26].
+Railway 
+铁道科学与工程学报
+Science 
+and 
+蔡子龙,李嘉棋,沈赋,等.基于SDAE-EEMD降噪分解与改进Informer-BiLSTM 模型的电力短期负荷预测方法[J/OL].电网技术,1-16[2025-11-26].
+CAI Zilong, LI Jiaqi, SHEN Fu, et al. A short-term power 
+load 
+forecasting 
+denoising 
+method 
+decomposition 
+based 
+and 
+on 
+SDAE-EEMD 
+improved 
+Informer-
+BiLSTM model[J/OL]. Power System Technology, 1-16 [2025-11-26].
+张建宇,王留震,肖勇,等.滚动轴承的退化特征信息融合与剩余寿命预测[J]. 中国机械工程,2025,36(07):1553-1561.
+ZHANG Jianyu, WANG Liuzhen, XIAO Yong, et al.  Degradation feature information fusion and remaining  useful life prediction of rolling bearings[J]. China  Mechanical Engineering, 2025, 36(07): 1553-1561.
+段佳俊,陆中,王捷. 基于多尺度CNN 和Transformer 的航空发动机寿命预测方法[J/OL]. 航空动力学报,1-12[2025-11-26].
+DUAN Jiajun, LU Zhong, WANG Jie. Aeroengine  remaining useful life prediction method based on multi-scale CNN and Transformer[J/OL]. Journal of Aerospace  Power, 1-12 [2025-11-26].
+张代林, 孔康, 朱晨曦, 等. 基于CNN-Transformer  encoder-BiLSTM 模型的轴承剩余寿命预测[J/OL].华中科技大学学报(自然科学版),1-16[2025-11-26].
+ZHANG Dailin, KONG Kang, ZHU Chenxi, et al.  Bearing remaining useful life prediction based on CNN-Transformer encoder-BiLSTM model[J/OL]. Journal of  Huazhong University of Science and Technology (Natural Science Edition), 1-16 [2025-11-26].
+[10] 黄铝文, 刘宇航, 屈昆仪, 等. LSTM 与Informer 融合预
+测冠层区域温度[J]. 农业工程学报, 2025, 41(8):  222-232.
+HUANG Lüwen, LIU Yuhang, QU Kunyi, et al. Canopy  zone temperature prediction based on LSTM-Informer  fusion model[J]. Transactions of the Chinese Society of  Agricultural Engineering, 2025, 41(8): 222-232.
+[11] ZHU Junjie, LI Butong, ZHU Zhengbo, et al. Dynamic 
+predictive maintenance strategy for the multi-state system 
+based 
+on 
+remaining 
+life 
+prediction[J]. 
+Reliability 
+Engineering & System Safety, 2025, 264: 111289.
+[12] WANG Lubing, ZHU Zhengbo, ZHAO Xufeng. Dynamic 
+predictive maintenance strategy for system remaining 
+useful life prediction via deep learning ensemble method[J]. Reliability Engineering & System Safety, 2024, 245:  110012.
+[13] WANG Lubing, LI Butong, ZHAO Xufeng. Multi-
+objective predictive maintenance scheduling models 
+integrating  maintenance 
+remaining 
+useful 
+decisions[J]. 
+Computers 
+Engineering, 2024, 197: 110581.
+life 
+prediction 
+& 
+and 
+Industrial 
+[14] 王飚,王硕,李德智,等.基于数据驱动的风电机组预测性
+维护策略优化[J/OL].电网技术,1-9[2026-01-19].
+WANG Biao, WANG Shuo, LI Dezhi, et al. Optimization  of data-driven predictive maintenance strategy for wind  turbine units[J/OL]. Power System Technology, 1-9[2026-01-19].
+[15] 夏俊,彭皓杰,张家乐.基于自注意力机制的涡扇发动机
+动态预测性维修策略[J/OL].北京航空航天大学学报,1-15[2026-01-19].
+XIA Jun, PENG Haojie, ZHANG Jiale. Dynamic  predictive maintenance strategy for turbofan engines  based on self-attention mechanism[J/OL]. Journal of  Beijing University of Aeronautics and Astronautics, 1-15[2026-01-19].
+[16] 刘旋,项石虎,李奎.考虑失效阈值随机性的交流接触器
+预测性维修决策方法[J]. 仪器仪表学报,2025,46(03): 250-260.
+LIU Xuan, XIANG Shihu, LI Kui. A decision-making  method for predictive maintenance of ac contactors  considering randomness of failure threshold[J]. Chinese  Journal of Scientific Instrument, 2025, 46(03):250-260.
+[17] 唐仲杰,寇文珍,喻雪. 基于Q 学习组合模型的光伏电站
+发电功率预测方法研究[J]. 太阳能学报,2025,46(09): 618-625.
+TANG Zhongjie, KOU Wenzhen, YU Xue. Research on  photovoltaic power plant generation power forecasting  method based on Q-learning combined model[J]. Acta  Energiae Solaris Sinica, 2025, 46(09): 618-625.
+[18] VARALAKSHMI K, KUMAR J. Optimized predictive 
+maintenance for streaming data in industrial IoT 
+networks 
+using 
+deep 
+reinforcement 
+learning 
+and 
+ensemble techniques[J]. Scientific Reports, 2025, 15:  27201.
+[19] ZHOU Haoyi, ZHANG Shanghang, PENG Jieqi, et al. 
+Informer: beyond efficient transformer for long sequence  time-series forecasting[J]. Proceedings of the AAAI  Conference on Artificial Intelligence, 2021, 35(12): 11106
+
+≦ 20 ≧
+谢锋云，等：基于Informer-BiGRU概率剩余寿命预测与强化学习的预测性维护方法
+−11115.
+[20] YUNITA A, PRATAMA M I, ALMUZAKKI M Z, et al. 
+Performance analysis of neural network architectures for  time series forecasting: a comparative study of RNN,  LSTM, GRU, and hybrid models[J]. MethodsX, 2025,  15: 103462.
+[21] PAN Junlin, SUN Bo, WU Zeyu, et al. Probabilistic 
+remaining useful life prediction without lifetime labels: a  Bayesian deep learning and stochastic process fusion  method[J]. Reliability Engineering & System Safety,  2024, 250: 110313.
+[22] FAN Jianqing, WANG Zhaoran, XIE Yuchen, et al. A 
+theoretical analysis of deep Q-learning[C]. Learning for  Dynamics and Control. PMLR, 2020: 486-489.
+[23] 彭春华,张浩旗,孙惠娟,等.基于延迟感知多智能体深度
+强化学习的多光储直柔系统优化调度[J/OL]. 电工技术学报,1-12[2025-11-26].
+PENG Chunhua, ZHANG Haoqi, SUN Huijuan, et al. 
+Optimal  systems 
+scheduling 
+based 
+on 
+of 
+multi-pv-storage-dc-flexible 
+delay-aware 
+multi-agent 
+deep 
+reinforcement learning[J/OL]. Transactions of China  Electrotechnical Society, 1-12 [2025-11-26].
+[24] 梁佳鑫,马志赛,丁千,等.数据驱动的发动机剩余使用寿
+命直接预测[J/OL].振动、测试与诊断,1-8[2025-11-26]. LIANG Jiaxin, MA Zhisai, DING Qian, et al. Data-driven direct prediction of engine remaining useful life[J/ OL]. Journal of Vibration, Measurement & Diagnosis, 1-8 [2025-11-26].
+[25] 王昱,杨晓庆,李硕,等. 基于时空融合Transformer 的航
+空发动机RUL 预测[J]. 振动与冲击, 2025, 44(16): 318-328.
+19
+WANG Yu, YANG Xiaoqing, LI Shuo, et al. Aeroengine  RUL 
+prediction 
+based 
+on 
+spatiotemporal 
+fusion 
+Transformer[J]. Journal of Vibration and Shock, 2025, 44(16): 318-328.
+[26] HE Wenchong, JIANG Zhe, XIAO Tingsong, et al. A 
+survey on uncertainty quantification methods for deep  learning[J]. ACM Computing Surveys, 2026, 58(7): 1−35.[27] 蔡源,吴浩,唐丹. "基于特征挖掘与改进 TCN-BiGRU 
+的光伏功率区间概率预测."? Science Technology &  Engineering?25.10 (2025).
+CAI Yuan, WU Hao, TANG Dan. Interval probabilistic  prediction of photovoltaic power based on feature mining  and improved TCN-BiGRU[J]. Science Technology &  Engineering, 2025, 25(10).
+[28] 尚宇炜,王思懿,郭剑波,等. 电力机器学习分布外泛化:
+问题建模与分析框架[J/OL]. 中国电机工程学报,1-14[2026-01-19].
+SHANG Yuwei, WANG Siyi, GUO Jianbo, et al. Out-of-distribution generalization in power machine learning: 
+problem 
+modeling 
+and 
+analysis 
+framework[J/OL]. 
+Proceedings of the CSEE, 1-14[2026-01-19].
+[29] SONG Wanqing, WANG Zhen, KUDREYKO A. 
+Predictive framework for remaining useful life of roller 
+bearings: 
+degradation 
+Utilizing 
+model 
+fractional 
+in 
+generalized 
+performance 
+Measurement, 2025, 241: 115772.
+Pareto 
+evaluation[J]. 
+[30] SEABE P L, MOUTSINGA C R B, PINDZA E. 
+Forecasting cryptocurrency prices using LSTM, GRU,  and bi-directional LSTM: a deep learning approach[J].  Fractal and Fractional, 2023, 7(2): 203.
+

@@ -1,0 +1,365 @@
+2026-03-12 18:55:14
+
+≦ 1 ≧
+ 
+·154· 
+装 备 环 境 工 程 
+EQUIPMENT  ENVIRONMENTAL  ENGINEERING 
+第23 卷  第1 期  2026 年1 月 
+航空装备隐身涂层体系环境试验设计及展望 
+李旭
+1,2,3，胡锦阳
+1,2，刘群
+贺琼瑶
+1,2，肖安虹
+1,2,3，任宏宇
+1,3，罗丹
+1,2，吴帅
+1,2，李昊瑜
+1,2 
+1,2，刘聪
+1,2， 
+（1.西南技术工程研究所，重庆 401329；2.环境效应与防护重庆市重点实验室，重庆 401329；3.甘肃
+敦煌大气环境材料腐蚀国家野外科学观测研究站，甘肃敦煌 736200） 
+摘要：为了开展航空装备隐身涂层体系环境试验设计，建立不同典型环境条件下装备隐身涂层体系的试验设计方法，支撑航空装备隐身涂层环境适应性改进提升。通过航空装备隐身涂层实际服役的典型气候环境特点以及应用在装备上的具体部位，明确环境类型及特征环境因素，分析了实际服役环境对航空装备用隐身涂层体系产生主要影响的敏感环境因素，根据确定的敏感环境因素，结合隐身涂层在装备上的使用部位设计环境试验。概述了隐身技术的重要性，介绍了隐身涂层环境试验的现状，提供了应用在航空装备不同部位以及在不同复杂环境下服役的航空装备隐身涂层体系环境试验设计思路，并结合隐身涂层环境试验的实际需求提出了3 点展望。通过开展航空装备隐身涂层环境试验与评价设计，可为复杂战场使用的隐身涂层装备环境适应性考核与改进提升提供技术支持。为实现航空装备隐身涂层环境试验技术面向标准化、体系化、大型化、高度模拟自然实际环境等方向发展的需求，丰富和完善航空装备隐身涂层环境试验设计与评价体系是隐身涂层环境试验技术发展的重要研究方向。 
+关键词：隐身技术；隐身装备；RCS；隐身涂层；敏感环境因素；环境试验；环境适应性  中图分类号：TJ06       文献标志码：A       文章编号：1672-9242(2026)01-0154-09  DOI：10.7643/ issn.1672-9242.2026.01.018 
+Design and Prospects of Environmental Test for Stealth Coating  
+Systems of Aviation Equipment 
+LI Xu1,2,3, HU Jinyang1,2, LIU Qun1,2, XIAO Anhong1,3, LUO Dan1,2, WU Shuai1,2, LIU Cong1,2,  
+HE Qiongyao1,2,3, REN Hongyu1,2, LI Haoyu1,2 
+(1. Southwest Institute of Technology and Engineering, Chongqing 401329, China; 2. Chongqing Key Laboratory of Environ-ment Effect and Protection, Chongqing 401329, China; 3. Gansu Dunhuang National Observation & Research Station of Materi-
+als Corrosion in Atmospheric Environment, Gansu Dunhuang 736200, China) 
+ABSTRACT: Tocarry out environmental test design for the stealth coating system of aviation equipment, the work aims to es-tablish test design methods for the stealth coating system of equipment under different typical environmental conditions, and  support the improvement and enhancement of the environmental adaptability of the stealth coating of aviation equipment. Based 
+                            
+收稿日期：2025-08-27；修订日期：2025-12-17  Received：2025-08-27；Revised：2025-12-17 
+基金项目：科工局技术基础科研项目（JSHS2021610B001-2） 
+Fund：National Defense Science and Technology Industry Bureau's Basic Research Project on Technology (JSHS2021610B001-2)  引文格式：李旭, 胡锦阳, 刘群, 等. 航空装备隐身涂层体系环境试验设计及展望[J]. 装备环境工程, 2026, 23(1): 154-162. 
+LI Xu, HU Jinyang, LIU Qun, et al. Design and Prospects of Environmental Test for Stealth Coating Systems of Aviation Equipment[J]. Equipment En-
+vironmental Engineering, 2026, 23(1): 154-162.   
+
+≦ 2 ≧
+第23 卷  第1 期 
+李旭，等：航空装备隐身涂层体系环境试验设计及展望 
+·155· 
+on the typical climatic environment characteristics of the stealth coating for aviation equipment in actual service and the specific  parts applied to the equipment, the environmental types and characteristic environmental factors were defined, and the sensitive  environmental factors having a major impact on the stealth coating system for aviation equipment in the actual service environ-ment were analyzed. According to the determined sensitive environmental factors, the environmental test was designed in com-bination with the use parts of the stealth coating on the equipment.The significance of stealth technology was summarized, the  current status of environmental tests for stealth coatings was introduced, the design ideas were provided for environmental tests  of stealth coating systems for different parts of aviation equipmentin various complex environments, and three prospects were  put forward in combination with the actual needs of environmental tests for stealth coatings.By conducting environmental tests  and evaluation designs for stealth coatings on aviation equipment, technical support can be provided for the environmental  adaptability assessment and improvement of stealth coating equipment used in complex battlefields. To meet the demands of the  development of environmental test technology for stealth coatings of aviation equipment towards standardization, systematiza-tion, large-scale, and highly simulated natural actual environments, enriching and improving the design and evaluation system  for environmental tests of stealth coatings of aviation equipment is an important research direction for the development of envi-ronmental test technology for stealth coatings. 
+KEY WORDS: stealth technology; stealth equipment; radar cross section (RCS); stealth coating; sensitive environmental fac-tors; environmental test; environmental adaptability 
+隐身技术是对目标的特征信号进行有效的控制或抑制的技术，也叫低可探测技术[1-2]，是现代战争中提高装备生存能力的重要法宝，是增强装备突防能力的重要手段，是掌握战场主动权的重要王牌。它除了显著提高国防体系中军事目标的生存能力、武器系统的突防和纵深打击能力外[3-4]，还直接反映了各国在未来战争形态和科技竞争中的战略地位，是一个国家综合实力的象征，在军事领域意义重大。隐身技术的原理是通过降低或控制目标本征信号能量的时域、频域及空间等分布，从而降低目标被发现的概率和缩短被探测的距离，提高武器系统的生存和突防能力[5-6]。 
+目前，航空装备隐身技术呈现为以雷达隐身为主[1]，红外隐身[7]、射频隐身[8]、光学隐身[9]、声学隐身[10] 等共同发展的趋势。针对雷达隐身而言，外形隐身技术、结构隐身技术和材料隐身技术是实现装备雷达隐身的主要技术途径[4]。其中，材料隐身技术研究中属隐身涂层在军事领域应用最为广泛，可分为雷达波隐身涂层、红外隐身涂层、可见光隐身涂层、激光隐身涂层、声呐隐身涂层和兼容性隐身涂层（或称多功能隐身涂层）等[4]。通过在装备表面喷涂特定的吸波涂层材料，可以吸收雷达波，并减少自身红外辐射，从而最大限度地减少被敌方雷达侦察设备发现的可能性[11]。 
+随着隐身技术的蓬勃发展，隐身装备产品在复杂气候环境下使用时，作为常用防护手段之一的隐身涂层体系会经受各种应力（环境应力、机械应力）的作用，这些作用会导致其外观、力学性能和隐身性能发生变化，严重时甚至会导致其隐身性能的整体丧失[4]。例如，舰载机长期处于高湿、高盐雾和强光照等恶劣的海洋性环境中，受海雾、潮汐、海水飞溅等多种环境因素的影响，雷达吸波涂层极易发生腐蚀[12]。为应对
+ 
+海洋等自然环境以及装备工作时高温等复杂工况环境对隐身涂层的影响，研究人员一方面开展耐特殊环境的隐身涂层开发，一方面进行隐身涂层在复杂环境下的适应性分析。韩日飞等[13]针对现有红外隐身涂层体系无法在900 ℃高温环境下长时、有效地发挥红外隐身性能的问题，开发了适用于900 ℃高温环境的新型耐高温低红外发射率隐身涂层。许培伦等[14]针对隐身涂层在高湿热、高盐雾等服役环境下耐腐蚀性能差的问题，综述了隐身涂料的吸波机制，分析了隐身涂层的耐腐蚀机理，并对4 种隐身涂料的施工工艺、力学性能、耐环境性、吸波性能开展了适用性研究。针对隐身涂层体系面临的环境适应性问题，北京应用气象研究所的宿兴涛等[15]从样品制备、自然环境试验设计、涂层样品性能变化3 个方面着手，对一种在海洋大气环境下户外暴露1 a 的雷达吸波涂层的性能变化规律进行了研究，主要从宏观形貌、金相形貌、微观性能、附着力、抗冲击强度、红外光谱和反射率等常规物理性能和电性能进行了雷达吸波涂层性能变化分析。中国兵器工业第五九研究所田月娥等[16]采用海岸大气暴露、海洋平台大气暴露和海洋平台库内暴露的试验方式对2 种厘米波隐身涂层样品开展了热带海洋环境试验，通过对样品试验前后的外观、色差、附着力、反射率等检测，探讨了厘米波隐身涂层在海洋环境下性能和功能的变化规律。 
+从现有的研究报道来看，关于环境对隐身涂层的影响及隐身涂层环境适应性分析，都只面向高温、海洋等某一特定环境或环境因素开展针对性的研究，未全面考虑航空装备隐身涂层在全球多种复杂环境下使用时和多种环境因素共同作用的综合影响，未建立系统性的航空装备隐身涂层环境试验技术体系。因此，开展航空装备隐身涂层环境试验设计，为航空装
+
+≦ 3 ≧
+·156· 
+装 备 环 境 工 程 
+备用隐身涂层环境适应性考核提供试验思路及方法支持，支撑航空装备隐身涂层环境适应性改进提升具有重要意义。 
+1  航空隐身涂层环境试验与评价设
+计总体思路 
+航空隐身涂层环境试验与评价设计主要从环境试验设计和性能/功能检测设计2 个方面进行。环境试验包括自然环试验、实验室环境试验和使用环境试验[17]，其中使用环境试验常采用工况环境试验的形式展开，工况环境试验可与自然环境试验考核和实验室模拟环境试验考核联合开展，综合评价隐身涂层的环 
+ 
+境适应性。 
+2026 年1 月 
+环境试验设计从服役的自然环境和工况环境着手，GT 主要影响的特征环境因素及敏感工况因素，结合特征环境因素的历史数据，确定环境应力水平，振动和疲劳等工况因素可根据隐身涂层在装备中的使用部位参考标准或实测数据进行确定。环境应力作用时间根据需求方提出的试验考核时间，计算隐身涂层随装备执勤的频次及每种环境因素的作用时间比例来确定。检测分析主要分为宏观测试、微观测试、力学检测、功能检测和其他指定的性能或功能测试，根据需求方的具体要求选取适宜的测试类型，按照先开展非破坏性检测，后进行破坏性检测的原则设计检测流程。航空隐身涂层环境试验与评价总体流程如图1 所示。 
+航空隐身涂层环境试验设计与评价
+环境试验筛选与参数设计
+航空隐身涂层涂覆部位及环境分析
+自然环境分析
+涂覆位置工况环境分析
+特征环境因素
+红断
+航空装备隐身涂层环境试验试验的类型及方式
+户外暴露试验
+自然环境试验
+实验室环境模拟试验
+工况环境试验
+棚下暴露试验库房贮存试验
+单因素或多因素组合试验
+多因素耦合试验
+航空隐身涂层自然/实验室/工况环境试验方案
+性能/功能检测项目设计
+环境试验考核要求及隐身涂层类型分析
+环境试验目的分析
+隐身涂层类型分析
+关注的性能/功能种类
+航空隐身涂层性能/功能考核要求
+断
+航空装备隐身涂层性能/功能检测类型
+宏观测试微观测试力学测试功能测试其他测试
+航空隐身涂层性能/功能检测方案
+航空隐身涂层环境试验与评价方案
+ 
+图1  航空隐身涂层环境试验与评价总体流程 
+Fig.1 Overall flowchart of environmental test and evaluation of aviation stealth coatings 
+ 
+2  航空隐身涂层环境试验设计 
+航空装备用隐身涂层根据其使用环境、试验考核需求以及涂装的部位等，从自然环境试验、工况环境
+ 
+ 
+试验以及实验室模拟试验3 个方向进行环境试验设计，充分覆盖自然环境和工况环境因素对隐身涂层的影响，并为实验室加速模拟隐身涂层环境适应提供试验参考。 
+
+≦ 4 ≧
+第23 卷  第1 期 
+李旭，等：航空装备隐身涂层体系环境试验设计及展望 
+2.1  自然环境试验及试验条件 
+自然环境试验可根据隐身涂层的涂覆部位及使用状态，筛选户外自然暴露试验、棚下暴露试验、棚下贮存试验等方式进行考核，试验条件及具体操作可参考标准，具体推荐参考的试验信息详见表1。隐身装备在执勤时，工况环境的影响也不可忽视，建议在开展自然环境试验的同时，酌情考虑加入工况环境试验，综合评价工况因素和环境因素的共同作用，使得隐身涂层环境试验考核更加贴近真实环境的作用效果。 
+北京应用气象研究所的宿兴涛等[15]针对涂敷在机体表面的隐身涂层，开展了自然环境试验设计，试验中选择开展户外暴露试验来分析隐身涂层性能变化规律。 
+2.2  工况环境试验及试验条件 
+航空隐身装备产品在寿命期内，主要经历研发、制造、测试、包装、运输、仓储、安装、使用、维护、退役等阶段，其中工况环境主要涉及安装、运输、使用等过程。隐身涂层在涂装、随装备运输或飞机起降、执勤时，会经历振动、疲劳、温度冲击、高温、电磁干扰、气压差、气流冲刷等工况条件，根据不同的工况环境选取振动、疲劳、温度冲击、高温、电、磁、气压、气流等工作载荷作为工况环境下隐身涂层环境试验设计特征因素。 
+工况环境试验与隐身装备产品使用阶段经历的工作载荷类型及量值水平紧密联系。根据航空隐身装 
+ 
+·157· 
+备产品安装、运输、飞行等工作状态下经历的工况作用，结合隐身涂层在装备产品上的喷涂部位，考虑参考表2 列举的工况试验方案开展工况环境试验。 
+隐身涂层随航空装备飞行时，根据其涂层种类、涂装和部署的部位不同，经历的工况环境存在很大差异。其中，隐身飞机机头雷达罩、座舱、机身、机翼、尾翼、进气道、尾喷管等部位都涂覆了不同种类的隐身涂层。以隐身飞机进气道为例，隐身飞机飞行时，对涂敷在进气道的隐身涂层有影响的主要工况环境因素及推荐开展的环境试验等信息详见表3。建议推荐的试验全面开展，以充分分析进气道不同部位隐身涂层的环境适应性，若有特殊要求，可根据侧重选择相关试验类型。飞机其他部位涂敷的隐身涂层以及其他航空装备不同部位用隐身涂层的工况环境试验设计可参考执行。 
+2.3  实验室环境试验及试验条件 
+实验室加速环境试验根据航空隐身涂层实际使用环境及该环境下的特征环境因素类型，从高温试验、高低温试验、低温试验、温度冲击试验、湿热试验、光老化试验、盐雾试验、沙尘试验等着手选择对隐身涂层影响最明显的子试验进行试验考核，可采用单因素组合或多因素耦合的形式进行，在多因素耦合试验条件允许的情况下，建议首选多因素耦合试验。在开展实验室环境试验时，亦可综合考虑加入工况环境试验，更加贴近实际使用状态来考核航空隐身涂层的环境适应性。 
+表1  隐身涂层自然环境试验参考信息 
+Tab.1 Reference information for natural environment test of stealth coatings 
+隐身涂层涂覆部位 
+装备表面  半封闭的内表面  全封闭的内表面   
+在装备上使用情况  长期户外工作  长期贮存 
+户外执勤，库房停放  长期户外工作  长期贮存 
+户外执勤，库房停放 
+/ 
+推荐试验方式  户外暴露试验  库房贮存试验  棚下暴露试验  棚下暴露试验  库房贮存试验  棚下暴露试验  库房贮存试验 
+表2  工况环境试验考核参考信息 
+参考标准 
+GJB 8893.2—2017[18]  GJB 8893.4—2017[19]  GJB 8893.3—2017[20]  GJB 8893.3—2017[20]  GJB 8893.4—2017[19]  GJB 8893.3—2017[20]  GJB 8893.4—2017[19] 
+Tab.2 Reference information for working condition environment test evaluation 
+工况环境  安装  陆地运输  飞行 
+（包含起降）   
+工况环境下特征环境因素 
+振动  振动 
+振动、疲劳、温度冲击、高温、电磁干扰、气压差、气流冲刷 
+试验推荐  不考虑工况试验  振动试验 
+振动试验、疲劳试验、温度冲击试验、高温振动、气流冲刷试验
+…… 
+备注 
+时间短，不具备持续性，工况应力作用的影响不显著 
+— 
+根据隐身涂层喷涂部位的工作特征进行综合分析，选择符合实际工作状态的工况试验方案
+
+≦ 5 ≧
+·158· 
+涂装在进气道的部位 
+内壁  外壁  前缘 
+高温区（近发动机端）   
+装 备 环 境 工 程 
+表3  隐身飞机进气道隐身涂层试验推荐 
+Tab.3Recommended stealth coating test for stealth aircraft in air intakes 
+涂装的涂层种类 
+雷达波隐身涂层、耐高温红外隐身涂层等 
+雷达波隐身涂层、红外隐身涂层等 
+雷达波隐身涂层、抗雨蚀涂层等 
+耐高温雷达波吸波涂层、耐高温红外隐身涂层等 
+工况环境因素 
+高速气流冲刷（含沙尘和水汽）、温度冲击、高温、电磁干扰等 
+温度冲击、低温、气动载荷、电磁干扰等 
+气流冲刷、高速雨蚀、沙尘撞击、电磁干扰等 
+高温、温度冲击 ...... 
+我国幅员辽阔，环境特征多样化，根据国内航空装备实际使用环境以及对隐身涂层影响较大的环境类型具体情况，重点以高原低气压、高纬度寒冷、干热沙漠、湿热海洋等典型自然环境为例，探讨并推荐
+ 
+2026 年1 月 
+试验推荐 
+高速风洞试验、沙尘试验、温冲试验、高温试验、抗扰度试验等。 
+温冲试验、低温试验、风洞试验、抗扰度试验等。  高速风洞试验、淋雨试验、沙尘试验、抗扰度试验等 
+高温、温度冲击等 
+隐身涂层开展实验室环境试验的类型。针对在高原低气压、高纬度寒冷、干热沙漠、湿热海洋等典型环境下服役的隐身涂层试验考核，推荐参考表4 的方案开展实验室环境试验。 
+表4  实验室环境试验考核参考信息 
+Tab.4 Reference information for laboratory environmental test assessment 
+隐身涂层使用环境  高原低气压 
+高纬度寒冷  干热沙漠  湿热海洋   
+环境特征 
+高海拔、低气压、强辐射、日照长、含氧量低低温持续时间长、降雨量少、日照时间长、昼夜温差大 
+温差大，夏季最高温度超40℃、冬季低温、昼夜温差大、相对湿度小、太阳辐射强、降水稀少、沙尘暴频发 
+高温、高湿、高盐雾、强太阳辐射 
+…… 
+针对暴露在高原低气压环境下的航空装备，建议必须开展紫外光老化试验；暴露在高纬度寒冷环境下的航空装备，建议必须开展低温试验；暴露在干热沙漠环境下的航空装备，建议开展高速沙尘冲刷试验；暴露在湿热海洋环境下的航空装备，建议必须开展湿热试验、紫外光老化试验和盐雾试验。试验参数的选取可参考标准，或可根据历史数据极值进行剪裁[21]，也可编制实验室加速环境谱，用于指导开展实验室环境试验[22]。 
+航空装备隐身涂层通常是在多种敏感环境因素综合作用下导致涂层失效，在试验条件允许的前提下，建议开展多因素耦合的环境试验，能更加真实地模拟实际环境对隐身涂层的影响。对于隐身飞机进气道、发动机等部位涂覆的隐身涂层，存在高温气流冲刷工况环境作用，可考虑序列耦合试验，进行热-应力顺序耦合分析[23]。针对多因素耦合的实验室环境试
+ 
+特征环境因素  温度、太阳辐射、气压、含氧量 
+温度和太阳辐射 
+温度、太阳辐射、沙尘、相对湿度 
+温度、相对湿度、太阳辐射、盐雾 
+试验推荐 
+紫外光老化试验、高低温试验 
+低温试验、紫外光老化试验 
+高低温试验、紫外光老化试验、沙尘试验 
+湿热试验、紫外光老化试验、盐雾试验、 
+验设计，以舰载隐身飞机机身表面隐身涂层为例，设计机体表面隐身涂层多因素耦合环境试验方案。 
+1）舰载隐身飞机使用环境分析，舰载机服役环境通常为海洋环境，以典型热带海洋作为试验设计代表，其自然环境特点是高温、高湿、高盐雾、强太阳辐射、霉菌等。 
+2）工况环境因素分析，对机身表面隐身涂层产生影响的工况环境因素有，甲板起降冲击、振动、温度冲击、气流与颗粒冲刷。 
+3）敏感环境因素选取，根据自然环境特征及工况环境因素分析结果，敏感环境因素主要选取温度、湿度、盐雾、太阳辐射、霉菌、机械冲击、温度冲击、振动、气流冲刷。 
+4）需开展的环境试验类型，包括湿热试验、盐雾试验、紫外光老化试验、霉菌试验、冲击试验、高低温冲击试验、振动试验、高速气流冲刷试验等。 
+
+≦ 6 ≧
+第23 卷  第1 期 
+李旭，等：航空装备隐身涂层体系环境试验设计及展望 
+5）多因素耦合试验设计，结合市场化的装置能力，可设计温-湿-振动三综合耦合试验、温-湿-盐三综合耦合试验，试验装置可选用温度湿度振动三综合试验箱、温度湿度盐雾复合式试验箱等，未参与多因素耦合试验的敏感环境因素可开展多因素组合试验。根据报道，广东三木科技有限公司[24]公开了一种带有温度、湿度、冷热冲击、震动的四综合试验箱；重庆哈丁环境试验技术股份有限公司[25]公开了一种四综合海洋气候模拟试验箱，可模拟出同时包含温度、湿度、紫外线辐照和盐雾等4 种环境因素的海洋气候环境；苏州佳成机械制造有限公司[26]公开了一种四综合环境试验装置，可以模拟温度、湿度、振动、盐雾等 4 种变化因素的测试环境。若单位内部具备开展四综合试验的能力，亦可设计四综合试验与多因素组合试验的试验模式。 
+ 
+·159· 
+6）根据考核要求选择需开展的环境试验类型，首选多因素耦合试验，其次再考虑多因素组合试验和单因素试验。 
+3  航空隐身涂层环境试验评价 
+航空装备隐身涂层环境试验评价主要涉及性能检查，开展环境试验前后的性能测试包括宏观性能检测、微观性能检测、力学性能检测、隐身功能检测等 4 个方面，可根据隐身涂层环境适应性分析评价的不同需求选取主要关注的检测项目。由于航空隐身涂层的重要性，建议在隐身涂层环境试验开展前、试验期间、试验结束后，全面检查各项性能，便于充分评价其环境适应能力。推荐的检测手段及执行标准详见表5。 
+表5  推荐的性能检测手段及执行标准 
+Tab.5Recommended performance test methods and implementation standards 
+检测类型  1 宏观性能 
+2 微观性能  3 力学  4 隐身功能 
+   
+检测手段 
+1-1 拍摄外观照片 
+1-2 色差  1-3 光泽 
+1-4 涂层厚度 
+2-1 X 射线光电子能谱（XPS） 
+2-2 扫描电镜（SEM）  2-3 能量色散X 射线光谱（EDS） 
+2-4 傅里叶变换红外光
+谱（FTIR）  3-1 附着力 
+3-2 韧性与抗冲击性 
+3-3 硬度  4-1 发射率  4-2 反射率  4-3 RCS 
+测试要求建议 
+1）照片质量及清晰度高；2）构图时，样品居中放置，建议设置对比样；背景选用纯色，如黑色、白色、蓝色等；3）拍摄时，样品信息及试验信息应展示在照片中 
+1）测试条件一致，样品状态一致，同一样品测三次数据取平均；2）参考同一标准；3）数据记录完整 
+…… 
+保持样品整洁，根据设备测试要求制备检查样 
+…… 
+参考标准开展检查 
+1）韧性检测样品的基材一般选用马口铁；2）韧性检测保持匀速弯曲；3）抗冲击性检测根据涂层厚度选择冲击能量，锤头需为球形，光滑无磨损；4）抗冲击性检测的冲击位置间距≥20mm，单个样品测试3~5 个点 
+1）排除基材对涂层厚度的影响；2）做好较脆涂层防护，避免破坏涂层；3）同一样品的不同区域开展多点测试，至少测5 组数据取平均值 
+…… 
+1）明确测试波段；2）测试环境一致，消除环境背景影响；3）样品状态及样品规格需满足要求 
+1）明确测试频段；2）严格控制测试环境；3）明确测试角度和极化方式；4）样品尺寸及状态需满足测试要求  1）明确测试频段/频点；2）严格控制测试环境；3）样品尺寸及状态需满足测试要求 
+…… 
+执行标准 
+/ 
+GB/T11186.3—1989[27]  GB/T 9754—2007[28]  GB/T 13452.2—2008[29]
+GB/T 19500—2004[30] 
+        
+GB/T 5210—2006[31]  GB/T 1731—2020[32]  GB/T 1732—1993[33] 
+GB/T 4340.1—2009[34]  GB/T18449.1—2009[35]  ISO 14577—1:2015[36]  ASTM E2546-15(2023)[37]
+GJB5023.2—2003[38]  GJB 2038A—2011[39]  GJB 9885—2020[40]  GJB 8807—2015[41] 
+
+≦ 7 ≧
+·160· 
+4  展望 
+装 备 环 境 工 程 
+and Technology, 2006, 17(4): 22-25. 
+[4] 
+隐身技术是各国军事装备发展的重中之重。对复杂战场环境使用的航空装备隐身涂层开展环境试验，研究其在不同环境下的适应性，建立一套航空装备隐身涂层环境试验设计与评价技术体系是支撑隐身技术发展、提升武器装备战场生存能力及作战成功率的
+重要途径之一，可为航空装备隐身涂层试验考核提供方法支持。 
+随着装备产品迭代升级，我国航空隐身涂层环境试验技术也得到快速发展，取得了一定的成绩，但仍未形成体系化的标准规范，未全面发展结合工况环境和考虑整机级大型航空隐身产品的环境试验技术，不利于涂覆航空隐身涂层的装备产品环境适应性提升。为使今后航空隐身涂层装备产品环境试验技术面向标准化、大型化、高度模拟自然实际环境的方向发展，现针对性地提出以下3 点展望。 
+1）不同国家和行业开展隐身涂层环境试验标准和方法仍存在差异，针对不同装备部署的隐身涂层未建立针对性的环境试验标准规范，建议制定统一的隐身涂层环境试验标准和方法，提高隐身涂层环境试验结果的可比性和可靠性。 
+2）隐身涂层涂覆的厚度较大，在工作中存在因自然环境和工况环境因素综合作用而发生脱落的问题，这将导致目标暴露，遂行任务失败。因此，亟需发展隐身涂层贴近实际使用环境的自然环境-工况耦合试验考核能力，为隐身涂层结合力提升及其他功能改进提供数据支撑。 
+3）涂装隐身涂层的装备产品都具备重要的军事和经济意义，建议加大隐身装备产品环境试验考核力度，特别是全面发展完善整机级隐身产品的环境试验技术，以保障和提升隐身装备产品执行任务的生
+存能力。  参考文献： 
+[1] [2] 
+[3] 
+ 
+桑建华. 飞行器隐身技术[M]. 北京: 航空工业出版社,  2013: 1-346. 
+SANG J H. Low-Observable Technologies of Aircraft[M].  Beijing: Aviation Industry Press, 2013: 1-346. 
+张弛. 磁性石墨烯量子点复合材料的制备及其吸波特性分析[D]. 南京: 南京航空航天大学, 2021. 
+ZHANG C. Preparation and Microwave Absorbing Prop-erties of Magnetic Graphene Quantum Dots Compos-ites[D]. Nanjing: Nanjing University of Aeronautics and  Astronautics, 2021. 
+刘振兴, 姜宁. 高速飞行器的隐身技术现状及其发展[J].  航空科学技术, 2006, 17(4): 22-25. 
+LIU Z X, JIANG N. On Current Stealthy Technology and  Dvelopment of Aircraft Rampart[J]. Aeronautical Science 
+[5] [6] 
+[7] [8] [9] [10] [11] 
+[12] [13] 
+2026 年1 月 
+张洪彬, 闫杰, 王忠. 国内外隐身涂层环境适应性研究发展现状[J]. 环境技术, 2011, 36(5): 33-37. 
+ZHANG H B, YAN J, WANG Z. Research Status and  Development of Environmental Worthiness of Stealth  Coatings[J]. Environmental Technology, 2011, 36(5):  33-37. 
+邓龙江, 周佩珩, 陆海鹏, 等. 多频谱隐身涂层材料研究进展[J]. 中国材料进展, 2013, 32(8): 449-462. 
+DENG L J, ZHOU P H, LU H P, et al. Research Progress  in Multispectral Stealth Coating Material[J]. Materials  China, 2013, 32(8): 449-462. 
+何云飞, 徐晨, 徐国跃, 等. 低发射率涂层与超材料吸波体兼容性能的研究[J]. 兵器材料科学与工程, 2019,  42(2): 56-59. 
+HE Y F, XU C, XU G Y, et al. Compatibility Property of  Low Emissivity Coating with Metamaterial Absorbers[J].  Ordnance Material Science and Engineering, 2019, 42(2):  56-59. 
+陈彪, 张春元. 红外隐身技术在军事上的应用[J].光学技术, 2006, 32(S1): 577-580. 
+CHEN B, ZHANG C Y. Application of Infrared Stealth  Technology in Military[J]. Optical Technique, 2006,  32(S1): 577-580. 
+王谦喆, 何召阳, 宋博文, 等. 射频隐身技术研究综述[J].  电子与信息学报, 2018, 40(6): 1505-1514. 
+WANG Q Z, HE Z Y, SONG B W, et al. Overview on RF  Stealth Technology Research[J]. Journal of Electronics &  Information Technology, 2018, 40(6): 1505-1514. 
+程佳, 苏成欢, 郭嘉伟, 等. 光学隐身技术综述[J]. 激光与光电子学进展, 2025, 62(13): 1300015. 
+CHENG J, SU C H, GUO J W, et al. Review of Optical  Invisibility Technology[J]. Laser & Optoelectronics Pro-gress, 2025, 62(13): 1300015. 
+曲鹏. 飞机声学隐身技术[J]. 系统工程与电子技术,  1989, 11(9): 23-28. 
+QU P. Aircraft Acoustics Stealth Technology[J]. Systems  Engineering and Electronics, 1989, 11(9): 23-28. 
+常俊杰, 李咸君, 刘远, 等. 空气耦合超声隐身涂层脱粘缺陷检测技术[J]. 中国测试, 2025, 51(2): 148-154.  CHANG J J, LI X J, LIU Y, et al. The Technology for  Detecting Debonding Defect in Air-Coupled Ultrasonic  Stealth Coatings[J]. China Measurement & Testing Tech-nology, 2025, 51(2): 148-154. 
+武恒洲. 耐海洋环境雷达吸波涂层研究及应用[J]. 飞机设计, 2018, 38(3): 69-72. 
+WU H Z. Research and Application of Radar Absorbing  Coating for Marine Environment[J]. Aircraft Design,  2018, 38(3): 69-72. 
+韩日飞, 周琦, 史天杰, 等. YCrO3 钙钛矿陶瓷高温红外隐身涂层制备与性能研究[J]. 热喷涂技术, 2024,  16(3): 44-49. 
+HAN R F, ZHOU Q, SHI T J, et al. Research on Prepara-tion and Properties of YCrO3Perovskite High Temperature 
+
+≦ 8 ≧
+第23 卷  第1 期 
+李旭，等：航空装备隐身涂层体系环境试验设计及展望 
+Infrared Stealth Coating[J]. Thermal Spray Technology,  2024, 16(3): 44-49. 
+[14] [15] [16] [17] 
+[18] [19] [20] [21] 
+ 
+许培伦, 赵文忠. 耐海洋环境雷达隐身涂料的研究进展及应用[J]. 包装工程, 2024, 45(9): 270-279. 
+XU P L, ZHAO W Z. Research Progress and Applications  of Corrosion-Resistant Radar Stealth Coatings in Marine  Environments[J]. Packaging Engineering, 2024, 45(9):  270-279. 
+宿兴涛, 孙敬哲, 朱晓蕾. 雷达吸波涂层海洋大气环境适用性试验研究[J]. 装备环境工程, 2023, 20(2): 17-25.  SU X T, SUN J Z, ZHU X L. Experimental Study on Ap-plicability of Radar Absorbing Coating to Marine Atmos-pheric Environment[J]. Equipment Environmental Engi-neering, 2023, 20(2): 17-25. 
+田月娥, 袁艺, 邹莹. 海洋环境对厘米波隐身涂层的影响规律[J]. 装备环境工程, 2006, 3(3): 86-88. 
+TIAN Y E, YUAN Y, ZOU Y. Influencing Rule of Centi-meter Wave Camouflage Coatings in Seacoast Atmos-pheric Environment[J]. Equipment Environmental Engi-neering, 2006, 3(3): 86-88. 
+中国人民解放军总装备部. 装备环境工程通用要求:  GJB 4239—2001[S]. 北京: 总装备部军标出版发行部,  2000. 
+General Equipment Department of People's Liberation  Army of China. General Requirements for Equipment  Environment Engineering: GJB 4239—2001[S]. Beijing:  Military Standard Publishing and Distribution Department  of the General Equipment Department, 2000. 
+苏艳, 何德洪, 杜春兰, 等.军用装备自然环境试验方法: 第2 部分户外大气自然环境试验: GJB 8893.2—  2017[S]. 北京: 国家军用标准出版发行部, 2017. 
+SU Y, HE D H, DU C L, et al. Natural Environmental Test  Methods for Military Materiel: Part 2 Outdoor Atmos-pheric Weathering test: GJB 8893.2—2017[S]. Beijing:  National Military Standard Publishing and Distribution  Department, 2017. 
+苏艳, 朱玉琴, 刘益新, 等. 军用装备自然环境试验方法: 第4 部分库内大气自然环境试验: GJB 8893.4—  2017[S]. 北京: 国家军用标准出版发行部, 2017. 
+SU Y, ZHU Y Q, LIU Y X, et al. Natural Environmental  Test Methods for Military Materiel: Part 4 Indoor At-mospheric Weathering Test: GJB 8893.4—2017[S]. Bei-jing: National Military Standard Publishing and Distribu-tion Department, 2017. 
+苏艳, 朱玉琴, 杨万钧, 等. 军用装备自然环境试验方法: 第3 部分棚下大气自然环境试验: GJB 8893.3—  2017[S]. 北京: 国家军用标准出版发行部, 2017. 
+SU Y, ZHU Y Q, YANG W J, et al. Natural Environ-mental Test Methods for Military Materiel: Part 3 Under  Shelter Atmospheric Weathering Test: GJB 8893.3—  2017[S]. Beijing: National Military Standard Publishing  and Distribution Department, 2017. 
+苏艳, 张伦武, 朱玉琴. 自然环境试验剪裁技术探讨[J]. 标准科学, 2014(4): 47-50. 
+[22] [23] [24] 
+[25] [26] [27] 
+[28] [29] 
+·161· 
+SU Y, ZHANG L W, ZHU Y Q. Study on Natural Envi-ronmental Test Tailoring Technology[J]. Standard Sci-ence, 2014(4): 47-50. 
+王艳艳, 舒畅, 李超. 自然环境谱转化为加速试验环境谱的方法[J]. 装备环境工程, 2014, 11(1): 34-38. 
+WANG Y Y, SHU C, LI C. Method for Conversion of  Natural Environmental Spectra to Accelerated Test Envi-ronmental Spectra[J]. Equipment Environmental Engi-neering, 2014, 11(1): 34-38. 
+顾元宪, 赵红兵, 陈飚松, 等. 热-应力耦合结构灵敏度分析方法[J]. 力学学报, 2001, 33(5): 685-691. 
+GU Y X, ZHAO H B, CHEN B S, et al. Sensitivity  Analysis and Design Optimization of thermal-Stress Cou-pled Structures 1)[J]. ActaMechanicaSinica, 2001, 33(5):  685-691. 
+刘艳峰, 帅家雄, 戴权, 等. 一种带有温度、湿度、冷热冲击、震动的四综合试验箱: CN211706805U[P].  2020-10-20. 
+LIU Y F, SHUAI J X, DAI Q, et al. Four-in-One Compr-ehensive Test Box with Temperature, Humidity, Cold and  Hot Impact and Vibration: CN211706805U[P]. 2020-  10-20. 
+重庆哈丁环境试验技术股份有限公司.四综合海洋气候模拟试验箱: 中国, 202211403474.1[P].2025-08-05. 
+Chongqing Harding Environmental Testing Technology  Co., Ltd. 4 Integrated Marine Climate Simulation Test  Chamber: China, 202211403474.1[P].2025-08-05. 
+苏州佳成机械制造有限公司.一种四综合环境试验装置: 中国, 201921971477.9[P].2020-08-28. 
+Suzhou Jiacheng Machinery Manufacturing Co., Ltd. 
+Four-Comprehensive-Environment 
+Testing 
+China, 201921971477.9[P].2020-08-28. 
+Device: 
+国家市场监督管理总局. 漆膜颜色的测量方法第3 部分:色差计算: GB/T 11186.3—1989[S]: GB/T 11186.3—  1989[S]. 北京: 中国标准出版社, 1989. 
+State Administration for Market Regulation. Methods for  Measuring the Colour of Paint Films—Part 3:Calculation  of Colour Differences: GB/T 11186.3—1989[S]. Beijing:  Standards Press of China, 1989. 
+中国石油和化学工业协会. 色漆和清漆不含金属颜料的色漆漆膜的20°、60°和85°镜面光泽的测定: GB/T  9754—2007[S]. 北京: 中国标准出版社, 2008. 
+Paints and Varnishes—Determination of Specular Gloss  of Non-Metallic Paint Films at 20° 60°and 85°: GB/T  9754—2007[S]. Beijing: Standards Press of China, 2008.  国家质量监督检验检疫总局, 中国国家标准化管理委员会. 色漆和清漆漆膜厚度的测定: GB/T 13452.2— 2008[S]. 北京: 中国标准出版社, 2008. 
+General Administration of Quality Supervision, Inspec-tion and Quarantine of the People's Republic of China,  Standardization Administration of the People's Republic  of China. Paints and Varnishes-Determination of Film  Thickness: GB/T 13452.2—2008[S]. Beijing: Standards  Press of China, 2008. 
+
+≦ 9 ≧
+·162· 
+[30] [31] [32] 
+[33] [34] 
+[35] 
+ 
+装 备 环 境 工 程 
+国家市场监督管理总局. X 射线光电子能谱分析方法通则: GB/T 19500—2004[S].北京: 中国标准出版社,  2004. 
+State Administration for Market Regulation.General Rules  for X-ray Photoelectron Spectroscopic Analysis Method:  GB/T 19500—2004[S].Beijing: Standards Press of China,  2004. 
+国家标准化管理委员会. 色漆和清漆拉开法附着力试验: GB/T 5210—2006[S]. 北京: 中国标准出版社, 2007.  Standardization Administration of the People's Republic  of China. Paints and Varnishes - Pull-off Test for Adhe-sion: GB/T 5210—2006[S]. Beijing: Standards Press of  China, 2007. 
+国家市场监督管理总局, 国家标准化管理委员会. 漆膜、腻子膜柔韧性测定法: GB/T 1731—2020[S]. 北京:  中国标准出版社, 2020. 
+State Administration for Market Regulation, Standardiza-tion Administration of the People's Republic of China.  Determination of Flexibility of Coating and Putty Films:  GB/T 1731—2020[S]. Beijing: Standards Press of China,  2020. 
+国家技术监督局. 漆膜耐冲击测定法: GB/T 1732— 1993[S]. 北京: 中国标准出版社, 1993. 
+State Bureau of Quality and Technical Supervision of the  People's Republic of China. Determination of Impact Re-sistance of Film: GB/T 1732—1993[S]. Beijing: Stan-dards Press of China, 1993. 
+国家质量监督检验检疫总局, 中国国家标准化管理委员会. 金属材料维氏硬度试验第1 部分: 试验方法:  GB/T 4340.1—2009[S]. 北京: 中国标准出版社, 2010.  General Administration of Quality Supervision, Inspec-tion and Quarantine of the People's Republic of China,  Standardization Administration of the People's Republic  of China. Metallic Materials—Vickers Hardness Test: Part  1: Test Method: GB/T 4340.1—2009[S]. Beijing: Stan-dards Press of China, 2010. 
+国家质量监督检验检疫总局, 中国国家标准化管理委员会. 金属材料努氏硬度试验第1 部分: 试验方法:  GB/T 18449.1—2009[S]. 北京: 中国标准出版社, 2010.  General Administration of Quality Supervision, Inspec-tion and Quarantine of the People's Republic of China, 
+[36] [37] [38] 
+[39] [40] [41] 
+2026 年1 月 
+Standardization Administration of the People's Republic  of China. Metallic Materials—Knoop Hardness Test: Part  1: Test Method: GB/T 18449.1—2009[S]. Beijing: Stan-dards Press of China, 2010. 
+International Organization for Standardization. Metallic  Materials: Instrumented Indentation test for Hardness and  Materials Parameters: Part 1 Test method: ISO 14577-1:  2015[S]. Switzerland: International Organization for  Standardization, 2015: 54. 
+American Society for Testing and Materials. Standard  Practice for Instrumented Indentation Testing: ASTM  E2546-15(2023)[S]. American: American society for  testing and materials, 2023. 
+胡文智, 朱晓芳, 马勇辉, 等. 材料和涂层反射率和发射率测试方法第2 部分: 发射率: GJB5023.2—2003[S].  北京: 国家军用标准出版社, 2003. 
+HU W Z, ZHU X F, MA Y H, et al. The method of Meas-uring Reflectivity and Emissivity for Material andCoating  Part2: Emissivity: GJB5023.2—2003[S]. Beijing: Stan-dards Press of National Military, 2013. 
+巢增明, 孙金海, 何山, 等.雷达吸波材料反射率测试方法: GJB 2038A—2011[S]. 北京：国家军用标准出版社, 2011. 
+CHAO Z M, SUN J H, HE S, et al. The Measurement  Methods for Reflectivity of Radar Absorbing Material:  GJB 2038A—2011[S]. Beijing: Standards Press of Na-tional Military, 2011. 
+王焕青, 肖志河, 巢增明等，雷达吸波材料表面波衰减率测试方法: GJB 9885—2020[S].北京：国家军用标准出版社, 2021. 
+WANG H Q, XIAO Z H, CHAO Z M, et al. Test Methods  for Travelling Wave Attenuation Ratio of Radar Absorb-ing Materials: GJB 9885—2020[S]. Beijing: Standards  Press of National Military, 2021. 
+戴朝明, 巢增明, 肖志河.室内场缩比目标雷达散射截面测试方法: GJB 8807—2015[S]. 北京: 国家军用标准出版社, 2015. 
+DAI C M, CHAO Z M, XIAO Z H. Method for Meas-urement of Radar Cross Section of Scale Target Indoor  Range: GJB 8807—2015[S]. Beijing: Standards Press of 
+National Military, 2015. 
+ 
+

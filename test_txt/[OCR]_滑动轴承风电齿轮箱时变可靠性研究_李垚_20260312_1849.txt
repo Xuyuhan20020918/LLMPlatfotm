@@ -1,0 +1,747 @@
+2026-03-12 18:49:46
+
+≦ 1 ≧
+第47卷　第2期 2026年2月
+太 阳 能 学 报 ACTA ENERGIAE SOLARIS SINICA
+DOI：10.19912/j.0254-0096.tynxb.2024-1851　　　　文章编号：0254-0096（2026）02-0579-10
+滑动轴承风电齿轮箱时变可靠性研究
+李　垚
+1~3，胡　骏
+1，吴小龙
+1，邓　月
+1，3，张　栓
+Vol. 47， No. 2 Feb.， 2026
+1，朱才朝
+（1. 三峡大学机械与动力学院，宜昌 443002；2. 重庆大学高端装备机械传动全国重点实验室，重庆 400044；
+3. 水电机械设备设计与维护湖北省重点实验室（三峡大学），宜昌 443002）
+2
+摘　要：针对大兆瓦风力机滑动轴承齿轮箱疲劳可靠性问题，以6.2 MW 浮式风电齿轮箱为研究对象，综合考虑齿轮内外部激励、随机载荷、电磁特性、滑动轴承等，建立随机风速作用下风电齿轮箱机电耦合动力学模型，研究随机风速作用下传动构件的动态特性；采用断裂力学理论，表征传动构件在全生命周期的强度退化过程；基于可靠性设计理论和模糊可靠性理论，建立考虑许用磨损量的模糊性的滑动轴承风电齿轮箱时变可靠性模型，探究强度退化和低速级滑动轴承对风电齿轮箱时变可靠性的影响规律。通过试验对比验证，理论模型精度满足工程需求。
+关键词：海上风电机组；齿轮传动系统；可靠性分析；强度退化；失效率；滑动轴承中图分类号：TH17                                  文献标志码：A
+0　引　言
+风电机组大型化、智能化、高塔化已成为必然发展趋势。大功率风电齿轮箱延用传统技术路线，大尺寸滚动轴承的应用增大了轴承滚珠、滚道与轴承内外圈的磨损、疲劳剥落等失效风险，制约了齿轮箱服役可靠性与度电成本。而“以滑代滚”在传动链关键位置采用滑动轴承代替滚动轴承，是解决风电齿轮箱大型化和降本增效的主要路径。因此，研究滑动轴承风电齿轮箱时变可靠性具有重要工程价值。
+国内外学者在滑动轴承风电齿轮箱工程应用方面进行
+［1］通过改进滑动轴承材料的摩擦和磨损
+了一定研究。陈军等
+［2］考虑
+性能，减少了风电齿轮箱的故障率和维护需求；唐浩等
+轴颈-轴套时变偏心量的附加偏心修正力的计算方法建立了高精度的时变线性刚度-阻尼模型；Majumdar 等
+［3］采用一阶时
+变摄动法计算了滑动轴承的线性支撑刚度和阻尼系数，并应
+［4］通过建立非线性动力学，分析了
+用于水润滑轴承；李同杰等
+非线性油膜力和齿侧间隙对啮合稳定性、动态响应和系统振动形态的影响；Decker 等
+［5］提出风力机行星齿轮箱中使用滑
+动轴承代替滚动轴承用于预测风电机组齿轮箱中滑动轴承磨损的模拟方法；Rolink 等
+［6］研究了轴承的几何参数对流体
+动力压力分布的影响。关于滑动轴承风电齿轮箱可靠性问
+［7］提出基于PC-Kriging 模型和蒙特卡洛模拟方
+题，李志川等
+法，基于IEGO 学习函数，建立了单桩式海上风力机基础可靠
+［8］分析了大
+性分析模型，并验证了所提方法的精确性；崔策等
+型风力机液力变桨系统的失效机理，基于三参数威布尔　　　　　　　　　　　　
+（Weibull）分布函数拟合可靠性衰变规律；陈建兵等
+［9］采用联
+合概率（Copula）方法建立了风-浪多参数非线性相关的联合概率分布模型，引入概率密度演化理论，分析了浮式风力机
+［10］建立了风电齿轮箱齿轮-轴承耦合
+结构的可靠性；宋礼睿等
+动力学模型，结合线性损伤理论和非线性损伤理论，获得轴承的接触疲劳寿命和动态可靠度。
+“以滑代滚”是解决风电齿
+轮箱大型化和降本增效的主要路径，然而滑动轴承风电齿轮箱的疲劳可靠性问题尚未得到充分研究。现有研究主要集中在滑动轴承的动态特性分析，而忽略了强度退化和滑动轴承对齿轮箱服役可靠性的影响。
+因此，本文以6.2 MW 浮式风电齿轮箱为研究对象，基于拉格朗日法，建立考虑齿轮强度退化和滑动轴承磨损的机电耦合动力学模型，将低速行星级轴承“以滑代滚”，将强度退化与滑动轴承的影响纳入风电齿轮箱时变可靠性分析框架，建立考虑许用磨损量模糊性的滑动轴承风电齿轮箱时变可靠性模型，运用基于干涉模型的滑动轴承磨损量计算方法，研究低速级滑动轴承与齿轮强度退化对风电齿轮箱服役可靠性的影响规律。
+1　滑动轴承风电齿轮箱多体动力学建模 1.1　齿轮箱工作原理与几何参数
+齿轮箱是风电机组的关键部件，主要包括箱体、齿轮、齿轮轴、内齿圈和行星架等构件，其结构如图1 所示。齿轮箱包含两级行星齿轮传动和一级平行轴齿轮传动，将主轴的低
+　收稿日期：2024-10-08
+　基金项目：国家自然科学基金（52405067）；湖北省教育厅科学技术研究项目（Q20241205）
+　通信作者：李　垚（1989—），男，博士、讲师，主要从事机械系统可靠性方面的研究。yao_li_@outlook.com
+
+≦ 2 ≧
+ 580
+太  阳  能  学  报
+速、大扭矩机械能转换为发电机所需的转速转矩范围以获得较优的发电效率。
+ݏ׮ᇠӵ
+z
+y x
+߁׮ᇠӵ ྛྒ   Ԃ ᇠ
+ྛྒ   Ԃ 
+նaཬԂ   ဝ 
+图1　滑动轴承风电齿轮箱结构简图
+Fig. 1　Structure diagram of sliding-bearing WT gearbox 风电齿轮箱的几何参数和物理参数包括齿轮箱各构件
+的齿数、齿宽、模数、变位系数和螺旋角等。表1 为风电齿轮箱的关键几何参数。
+表1　风电齿轮箱几何参数
+Table 1　Geometric parameters of wind turbine gearbox
+传动级第一级行星级
+第二级行星级
+第三级平行轴系
+参数齿数
+变位系数齿宽/mm 模数/mm 螺旋角/（ °）齿数
+变位系数齿宽/mm 模数/mm 螺旋角/（ °）
+齿数
+变位系数齿宽/mm 模数/mm 螺旋角/（ °）
+1.2　气动载荷计算
+内齿圈 93 0.7973 500
+118 0.99 320
+大齿轮 143 0.2817 320
+行星轮 29 0.836 550 24 5 47 0.518 360 17 8.5
+10 11.8
+太阳轮 32 0.8591 550
+23 0.535 370
+小齿轮 32 0.3440 330
+气动载荷是风电机组重要的外部激励，风速和风向的剧
+47卷 
+烈波动严重影响风力机的可靠性、安全性和发电效率。通过数值模拟风速波动，评估风电机组在正常和极端工况下整机服役可靠性。单一参数风速分布模型无法全面模拟风速特
+［11］。相比
+性；威布尔分布可模拟极端风速，但预测能力有限
+之下，联合概率模型综合考虑平均风速、显著波高和光谱峰值周期等参数，可提供更全面的风速描述。因此，以平均风速为主参数进行建模，函数表达式为：
+f (v,Hs,Tp ) = fvHsTp (v,h,t)
+= fv (v)·fHs|v (h|v)·fTp|Hsv (t|h,v)
+（1）
+式中：f (v,Hs,Tp )——风速v（被选为主参数，m/s）、显著波高 Hs (m) 和光谱峰周期Tp (s) 的联合概率密度函数； fvHsTp (v,h,t)——在给定显著波高Hs 和光谱峰周期Tp 的条件下风速v 的条件概率密度函数；fHs|v (h|v)——在给定风速v 的条件下显著波高Hs 的条件概率密度函数；fTp|Hsv (t|h,v)——在给定显著波高Hs 和风速v 的条件下光谱峰周期Tp 的条件概率密度函数。
+将求得的风速数据导入FAST 软件中，模拟随机风速计算得出的每个区段施加在气动中心点的气动力。图2 为x 方向上风载荷随时间的变化情况。将生成的随机风载荷数据作为齿轮箱的重要外部激励，这些激励共分为6 组，分别对应x、y、z 3 个方向上的力和力矩，仿真时间设定为600 s。在轮毂中心处建立力元，获得轮毂处随时间变化的力和
+力矩。
+6.5
+  Mx/(106 N·m)
+5.5 4.5 3.5 2.5 1.5
+0
+100
+200
+300     t/s
+400
+500
+图2　x方向上风载荷随时间的变化
+Fig. 2　Variation of wind load in x-direction
+1.3　坐标系定义
+600
+坐标系定义和表征是风电齿轮箱动力学建模的基础。构件简化为阻尼器和弹簧构成的质量体，且具有独立的坐标系。局部坐标系通过六自由度相互影响，原点位于轮毂中心；主旋转轴定义为x 轴，与水平方向对齐，z 轴为竖直向上且与塔筒相反的方向，y 轴垂直于x、z 轴。机舱底板坐标系作为全局参考坐标系，部件局部坐标系通过变换矩阵与全局坐标系关联，实现精确的坐标转换。
+
+≦ 3 ≧
+ 581  李　垚等：滑动轴承风电齿轮箱时变可靠性研究
+（2）式中：T i——部件局部坐标系ei 转换至全局坐标系e0 的转换
+ei = T ie0  2期
+矩阵。
+变换矩阵展开可得：
+的齿数差；xg 和xp——主动轮和从动齿轮的轴向距离，m；（3）
+αgp——主动轮与从动齿轮啮合的端面压力角，rad；βgp——主动轮与从动齿轮啮合的螺旋角，rad；egp——平行齿轮啮合副轮和从动齿轮的径向距离，m；zg 和zp——主动轮和从动齿轮 ê ù
+ú ú
+ú ú
+ú
+úúú
+ú ú
+ú ú
+û
+X
+Z
+Y
+é ê
+ê ê
+ê
+êêê
+ê ê
+ê ê
+ë
+ù ú ú ú
+úúú
+ú ú
+û
+cos γ sin β cos α + sin γ sin α sin γ sin β cos α - cos γ sin α cos β cos α
+的当量啮合误差，μm。
+cos γ sin β sin α - sin γ cos α sin γ sin β sin α + cos γ cos α
+cos γ cos β sin γcos β-sin β
+é ê ê ê
+êêê
+ê ê
+ë
+=
+ê ù ú
+ú
+ú ú
+ú
+úúú
+ú ú
+ú ú
+û
+B
+C
+A é ê
+ê ê
+ê
+êêê
+ê ê
+ê ê
+ë
+cos β sin α
+式中：A、B、C——部件局部坐标系；X、Y、Z——部件全局
+在动力学方程中，广义坐标将系统的运动分解为基本
+坐标系；α、β 和γ——物体绕各轴的旋转角，rad。
+的、可独立处理的部分，这些部分由多个参数组合而成，共同［12］。
+构成了动力学方程组
+1.5　滑动轴承动力学建模 1.4　齿轮传动系统动力学建模
+创建基于力-位移特性的力元来模拟滑动轴承，评估其对
+系统性能的影响。滑动轴承润滑膜的厚度和压力分布是决
+图3 为风电齿轮箱动力学模型太阳轮与行星轮以及行星轮与内齿圈的内啮合位移关系式分别为：
+定轴承动态响应的关键因素。为模拟这一特性，在第一级行
+动轴承的关键部分，每个质量单元都具有相应的惯量，轴承星齿轮原滚动轴承处引入两个质量单元EHD 模块来代表滑
+（4）
+（6）式中：h——油膜厚度，m；p——油膜压力，Pa；μ——润滑油黏润滑膜的厚度和压力分布状况通过雷诺方程来模拟：度，Pa·s；U——轴承线速度，m/s；L——轴承长度，m。 = -6μU h
+L
+)
+h3 dp dx
+dx( d
+1.6　风电齿轮箱动力学模型
+基于拉格朗日方程建立风电齿轮箱传动系统动力学模
+型。由系统的总能量守恒可得：
+式中：ys——行星轮的节圆半径，m；φsn、φrn——第一级第n 个行星轮的夹角，φsn = φn −asn，φrn = φn + arn，其中φn 为第一级的节圆半径，m；asn、arn——太阳轮和内齿圈与第n 个行星轮的啮合角，rad；ur——太阳轮的轴向速度，m/s；un——内齿圈齿轮螺旋角，rad；xs——太阳轮的节圆半径，m；rn——内齿圈的轴向速度，m/s；es (t)、er (t)——第一级太阳轮与行星轮啮合
+δsn = ys cos φsn - xs sin φsn - rn sin asn -δrn = yr cos φrn - xs sin φrn + rn sin arn -tn cos asn + us + un + es (t) tn cos arn + ur - un + er (t)
+ì ï
+ïïï
+í
+ï ï
+ïïï
+ï î
+（7）
+叶片的俯仰角交会的轮毂中心点作为广义坐标原点，由式中：T——总动能，J；V——总势能，J。 L = T - V
+以及第一级行星轮与内齿圈啮合的误差函数。
+3；
+综合考虑多种边界条件，包括叶片与轮毂的连接刚度、（8）
+（9）叶片受到的外力矩Qb 主要由风速引起，根据公式确定： 2；CP——功率系数；λ——叶尖速式中：La——拉格朗日函数；Qb、Qg——叶片和齿轮箱受到的式中：Twind——风力产生的扭矩，N·m；ρ——空气密度，kg/m 2 ρACP (λ, βa )v3
+= Qb
+= Qg
+比；βa——桨距角，rad；v——风速，m/s。- ∂La
+- ∂La ∂θb
+∂θg
+Qb = Twind = 1
+)
+) ∂La
+∂La ∂ωg
+b
+A——叶片的扫掠面积，m
+∂θ
+dt(
+dt( d
+d 拉格朗日方程得：
+外力矩，N·m。
+第二级行星齿轮传动系统与第一级行星齿轮传动系统 Fig. 3　Dynamic model of wind turbine gearbox 图3　风电齿轮箱动力学模型
+啮合位移关系式相同。主动轮与从动齿轮之间的外啮合关
+系为：
+（5）
+齿轮箱的支撑条件以及控制系统所施加的约束。为准确模
+式中：δgp——主动轮与从动齿轮之间的啮合位移，m；ug 和 up——主动轮和从动齿轮的轴向速度，m/s；yg 和yp——主动
+ug + up + (yg - yp )sin αgp + ( zg - zp )cos αgp ·]
+          cos βgp + (xg - xp )sin βgp + egp δgp = [
+
+≦ 4 ≧
+ 582
+太  阳  能  学  报
+47卷 
+（Basquin）公式确定
+［15］，平均应力按古德曼（Goodmam）法进行
+拟控制系统施加的约束，引入随机风速模型，采用联合密度
+分布函数来描述风速的概率分布特性，计算气动载荷对系统
+［13］。为精确描述系统的动力学行为，采用弹
+动态特性的影响
+簧-阻尼系统表征叶片与轮毂连接的刚度特性，其运动方程为：
+m d2θ dt2 + c dθ
+（10）
+dt + kθ = T (t)
+式中：m——叶片质量，kg；θ——叶片与轮毂的相对角度； c——阻尼系数；k——刚度系数；T (t)——风力随时间变化的扭矩，N·m。
+综上，基于拉格朗日方程，建立风电齿轮箱动力学模型，考虑系统的边界条件和随机风速等激励，采用威布尔分布描述风速的概率密度函数，计算风力气动载荷对系统动态特性的影响。图4 为低速级行星轮滑动轴承径向载荷。
+1.4
+ ཟ Fa/(105 N)
+1.2 1.0 0.8
+0.6
+0
+100
+200
+300   t/s
+400
+500
+600
+图4　低速级行星轮滑动轴承径向载荷
+Fig. 4　Radial load of planetary sliding bearing at low-speed stage 2　风电齿轮箱齿轮时变可靠性模型 2.1　考虑强度退化下的齿轮可靠性建模
+随着齿轮箱零部件服役时间的增长以及承受的载荷次数的累积，其材料性能会逐步降低。退化过程对零件的可靠性有直接影响，金属材料的强度退化通常为非线性，式（11）为基于断裂力学理论，以金属材料的韧性作为损伤变量，建立非线性疲劳损伤累积模型。在工程应用中，如果不考虑载荷顺序的影响，在经历复杂变化的载荷历程时，可近似地
+［14］。
+根据恒定幅度循环加载下的性能退化规律来进行分析
+Di = 1 - (
+)
+1 - t Lfi
+T (
+σM,-σ = 1 -)
+a lg
+1 1 - Ti
+1
+| σM/σ-1(
+σˉ
+)
+|
+（11）（12）
+式中：Di——累积损伤；Lfi——疲劳极限；Ti——材料属性； a—— 材料常数，金属材料取0.7；σM—— 最大应力，MPa；
+σ-1(
+σˉ ——平均应力下的疲劳极限，MPa。)
+疲劳极限由材料的载荷寿命（S-N）曲线根据巴斯奎恩
+修正，疲劳寿命为：
+（13）
+Nf = C·σ-m
+M
+基于非线性损伤累积模型，由S-N 曲线确定的齿轮剩余强度预测模型为：
+0 - ( Si( )t = Si( )
+Si( )
+)
+（14）
+0 - Sai Di
+式中：Si( )t ——t 时刻的齿轮剩余强度，MPa；Si( )
+0 ——齿轮初
+始静强度，取材料抗拉极限值，MPa；Sai——零平均应力下的循环应力峰值，MPa。
+考虑齿轮应力服从正态分布，根据应力-强度干涉理论，计算齿轮强度大于应力的概率，得到考虑强度退化的可靠
+［16］：度为
+Ri = Pr(gi (t) > 0) = Pr(Si( )t - σi > 0)
+（15）
+齿轮接触应力和弯曲应力由式（16）计算得到，相关参数
+由GB/T 3480—1997 确定。
+ì
+ï ïïï í ï ï ïïï ï î
+μˉH = ZHZEZεZβ μˉF = Fˉ
+bm KFYFYSYβ t
+Fˉ t
+bd1
+· u + 1
+u
+KH
+（16）
+齿轮失效并非在某一时刻突然发生，由于齿轮的许用应力σc 具有模糊性，当应力达到许用应力邻域范围时，齿轮可能发生故障失效。因此，考虑使用渐进的边界条件，将确定的失效边界替换为模糊失效边界，对于许用应力模糊集合，采用偏小型的梯形隶属函数来描述，其中模数上/下界α1、α2
+［17］，取下界-β=1，上界βˉ=1.1，则
+由扩增系数β 表示 α1 = -β ri( )t ，α2 = βˉri( )t 。
+yi( y 1
+0
+0
+) σ =
+ì ïïï í ï ïïï î
+1，σ ≤a1 a2 - σ
+，a1 < σ ≤a2
+a2 - a1 0，σ > a2
+a1
+图5　降半梯形隶属函数
+a2
+σ  
+Fig. 5　Semi trapezoidal membership function
+（17）
+结合式（11）~式（17），考虑强度退化下的齿轮零件可靠度为：
+
+≦ 5 ≧
+ 583  李　垚等：滑动轴承风电齿轮箱时变可靠性研究
+y
+1.0
+0.5
+Lt Lc a3
+0 0.0
+Fig. 6　Membership function of reduced normal distribution 图6　降半正态分布隶属函数
+根据可靠性理论，由超越函数积分公式求解，滑动轴承
+t—— 实际间隙均值，mm；δLc—— 许用间隙方差；式中：δΔmax——最大磨损量的方差；δΔ ——实际磨损量的方差。（23）
+（24）
+为对比研究，建立径向磨损量Δ 与最大磨损量Δmax 干涉模型，Δ 与Δmax 均服从正态分布且相互独立，可靠度为：·
+f (Δmax )d(Δmax ) d(Δ)
+ù ú ú
+úúú
+ú
+û
+)
+Lt Lc + 2δ2
+ù
+úúú
+û
++
+Lc δ2
+)
+ù ú ú
+úúú
+ú
+û
+--Lt
+2
+δ2
+Lt
+δLt
+Lc + 2δ2)
+a3 - -Lt
+Lt dLt
+- Φ(
+δ2
+·
+(
+é ê ê
+êêê
+ê
+ë
+a3 - -Lt 2 δLt
+- 
+)
+·e
+)
+f (
+)
+Δ Δmax + δ2
+Lt
+Δmax - Δ
+Lc + 2δ2
+a3 - -Lt
++∞
+∫Δ
+)
+δLt
+1 - Φ(
+Lt
+Lc δ2
+f (Δ) é êêê
+ë
+y (
+δ2
+δLt——实际间隙方差。 δ2
+R ( )t = ∫-∞ +∞
+= Φ(
+é ê ê
+êêê
+ê
+ë
+R = ∫-∞ +∞
+= Φ(
+可靠度为： 
+式中：Lˉ
+式中：μˉi——各齿轮应力均值，MPa；gi (t)——概率分布函数；（18）
+Si（t）——各齿轮t 时刻剩余强度，MPa；δi——各齿轮应力标准差；Φ(x)——标准正态分布函数；f (x)——标准正态分布概-
+ü ï
+ý
+þ
+)
+ù
+úúú
+û 1.1Si( )t - μˉi
+)
+Si( )t - μˉi δi
+δi
++
+)
+- f (
+Si( )t - μˉi 1.1Si( )t - μˉi Φ( δi
+)
+) 1.1Si( )t - μˉi μˉi,t gi( )t dσi
+Si( )t - μˉi Φ( δi
+)
+)
+(
+f (
+ì
+í
+î 0.1Si( )t
+é
+êêê
+ë
+yi (
+δi
+率密度函数。
+                       ( 1
+                       
+Ri( )t = ∫-∞ +∞
+          =
+ 2期
+   
+2.2　滑动轴承时变可靠度建模
+考虑将低速级行星轮轴承替换为滑动轴承，基于模糊可
+靠性理论对低速级行星轮滑动轴承进行可靠性分析。滑动
+轴承通常以磨损失效为主，影响滑动轴承性能的因素主要为
+［18］，其中：轴承压力p、滑动转速v 和pv 值
+式中：F——滑动轴承径向载荷，N；B——轴承有效宽度，mm；（19）
+考虑边界磨损条件下，根据Archard 磨损理论，滑动轴承磨损体积与滑行距离l 为线性关系，用磨损系数K 估算径向 D——轴承直径，mm；[ pv ]——许用pv 值，MPa·m/s。 BD ≤[ pv ]
+pv = Fv
+2.3　滚动轴承时变可靠度建模
+（20）
+许用间隙具有随机性，设其服从正态分布Lc~N（μLc，δLc），当滑动轴承实际间隙可由轴承初始配合间隙L0 与径向磨损量Δ 来确定。由于环境、制造误差等因素，不同滑动轴承实际间隙Lt 超过许用间隙Lc 时可认为滑动轴承发生磨损 DB l = Kpvt
+3/（N·m）。 Δ = Kpl = K F 式中：K——磨损系数，mm 磨损量Δ 为：
+失效。
+（25）
+［19］，可靠式中：Lb——疲劳寿命；C——额定动载荷；P——当量动载滚动轴承时域可靠度服从三参数威布尔分布根据相关国家标准，滚动轴承疲劳寿命为： 10
+3 60n ( )
+荷；10 3——滚子轴承的寿命指数。 C
+P Lb = 106
+（21）
+Lc 处的模糊性最大。因此，采用图6 所示的偏小型的降半正态分布函数来表示，在 Lc 作为对应的取值，则隶属由于许用间隙Lc 作为判断磨损失效的边界条件也具有 Lc = L0 + Δ = L0 + Kpvt 明显的模糊性，且在许用间隙均值-隶属度为0.5 时将许用间隙均值-
+函数为：
+（26）
+程上规定可靠度为0.9 时的寿命为额定寿命，则η1.5= L1.5/ln（1/ 式中：γa——位置参数，滚动轴承取γa = 0；η——尺度参数，工 ù
+ú ú
+úúú
+ú
+û
+βa
+)
+t - γa η
+-(
+é ê ê
+êêê
+ê
+ë
+R ( )t = exp 度为：（22）式中：Lt——实际配合间隙，mm；δLc——许用间隙方差；a3—— c 为许用间隙均值，mm。 δLc ，Lt > a3
+1，Lt ≤a3 ù
+ú ú
+úúú
+ú
+û Lt - a3 é ê ê
+êêê
+ê
+ë
+-
+e c )=0.5，其中Lˉ ì
+ïïï
+í
+ïïï
+î
+Lt =)
+yi( 模糊上界；y(Lˉ
+
+≦ 6 ≧
+ 584
+太  阳  能  学  报
+0.9）；βa——形状参数，轴承一般为滚子轴承，取βa = 1.5。
+1.000
+3　滑动轴承风电齿轮箱时变可靠性分析 3.1　齿轮系统可靠性分析
+根据式（21）计算齿轮接触和弯曲疲劳可靠度，图7 为考虑强度退化下的齿轮接触和弯曲疲劳可靠度，其中二级行星轮处的接触、弯曲疲劳可靠度最低，其次为三级小齿轮，外齿圈对应的可靠度最高。由图7 可知，齿轮的接触和弯曲疲劳可靠度均随时间衰减。二级行星轮衰减速率最高，三级小齿轮次之，外齿圈最低。这主要归因于材料的强度随服役时间退化导致其抗疲劳性能劣化。二级行星轮与三级小齿轮因承受高载荷且齿根部位存在应力集中，更易发生疲劳破坏，进一步降低了其疲劳可靠性。
+1.000 0.998
+Ԃ  Ԩ    ؇R Ԃ ຕ     ؇R
+0.996 0.994 0.992 0.990 0.988
+1.000 0.999 0.998 0.997 0.996 0.995 0.994 0.993
+0 0
+st1 ဝ  st1ྛྒ  st1Ԃ  st2 ဝ  5
+10
+st2ྛྒ  st2Ԃ  st3  Ԃ  st3ᇶ׮ 
+ 
+15
+  t/a a. 接触疲劳
+st1 ဝ  st1ྛྒ  st1Ԃ  st2 ဝ 
+5
+st2ྛྒ  st2Ԃ  st3  Ԃ  st3ᇶ׮ 
+10
+  t/a
+15
+20 20
+b. 弯曲疲劳
+图7　考虑强度退化下齿轮疲劳可靠度
+25 25
+Fig 7　Gear fatigue reliability considering strength degradation 由图8 可知，由于应力与强度之间的相对大小是动态变化的，使得齿轮构件在服役过程中的可靠性呈现动态性。以低速级太阳轮为例，在25 a 服役期间内，考虑强度退化和不考虑强度退化下太阳轮接触疲劳可靠度衰退速度分别为 0.37%/a 和0.02%/a，弯曲疲劳可靠度衰退速度分别为0.09%/a 和0.03%/a；因此，考虑强度退化齿轮可靠度在系统服役后期衰减速度更快，考虑强度退化与许用应力的模糊性能准确地
+计算出齿轮在整个服役期内的时变可靠性。
+Ԃ  Ԩ    ؇R
+0.998 0.996 0.994 0.992
+1.0000
+Ԃ ຕ     ؇R
+0.9996 0.9992 0.9988
+0
+st1ྛྒ  st1Ԃ  5
+st1 ဝ  st2ྛྒ  st2Ԃ 
+10
+15   t/a
+a. 接触疲劳 st1 ဝ  st1ྛྒ  st1Ԃ 
+st2 ဝ  20
+st2 ဝ  st2ྛྒ  st2Ԃ 
+0.9984 0.9980
+0
+5
+10
+15
+20
+  t/a b. 弯曲疲劳
+图8　不考虑强度退化下齿轮疲劳可靠度
+47卷  25
+25
+Fig. 8　Gear fatigue reliability without considering strength 
+degradation
+3.2　轴承系统可靠性分析
+对于低速行星级滚动替换的滑动轴承，根据式(23)计算滑动轴承模糊可靠度，由式(24)探究基于许用磨损量与实际磨损量干涉模型的滑动轴承可靠度。图9 为低速行星滑动轴承可靠度，结果表明，滑动轴承可靠度前期高，后期急剧下
+降，且基于干涉模型计算的滑动轴承可靠度在滑动轴承服役后期下降速度更快。根据式(26)计算滚动轴承的三参数威布尔分布可靠度，图10 为二级行星轮系和三级定轴轮系中滚动轴承可靠度。随着服役时间的增长，轴承间隙逐渐增大，
+导致其可靠性下降。
+1.000
+߁׮ᇠӵ  ؇R
+0.980 0.960 0.940
+0.920 0.900
+0
+ ޴  ྟ   ۄ  ྘
+5
+10
+  t/a
+15
+20
+25
+图9　低速行星级滑动轴承可靠度
+Fig. 9　Reliability of low-speed planetary sliding bearings
+
+≦ 7 ≧
+ 2期 ݏ׮ᇠӵ  ؇R
+1.0000 0.9925 0.9850 0.9775 0.9700
+0
+st2ྛྒ A st2ྛྒ B st2ྛྒ A st2ྛྒ B
+st3  Ԃ 1 A st3  Ԃ 1 B st3  Ԃ 1 C st3  Ԃ 2 A st3  Ԃ 2 B st3  Ԃ 2 C
+5
+10
+  t/a
+李　垚等：滑动轴承风电齿轮箱时变可靠性研究
+2.0
+Ē5) ༢๤ ི λ(t)/(10
+15
+20
+25
+图10　行星架滚动轴承可靠度
+Fig. 10　Reliability of rolling bearings in planetary carrier 
+3.3　风电齿轮箱时变可靠性分析
+机械系统可靠性通常有独立相关和非独立相关失效计算原则，采用独立相关失效原则，相关性为零，即各部件的失效互相独立，风电齿轮箱系统可靠度为：
+α = 0 = ∏ n
+R(
+)
+i = 1
+Ri = RsiRriRbRpiRgi，i = 1, 2
+（27）
+式中：Rsi——两级太阳轮接触弯曲疲劳可靠度；Rri——内齿圈接触弯曲疲劳可靠度；Rb——轴承系统可靠度；Rpi——两级行星轮可靠度；Rgi——三级齿轮接触弯曲疲劳可靠度。根据计算得到的传动构件时变可靠度，结合式（4）~ 式（11），获得风电齿轮箱系统的失效率随时间的变化趋势。
+λ( )t = - R′( )t
+R ( )t
+= - d ln R ( )t dt
+（28）
+图11 为考虑强度退化和不考虑强度退化下风电齿轮箱系统可靠度及系统失效率曲线。由图11a 可知，在服役初期，考虑强度退化的系统可靠度略高于未考虑强度退化时；服役时间超过12 a 后，考虑强度退化的系统可靠性呈现急剧下降的趋势。根据图11b，不考虑强度退化的系统失效率呈现出常见的“盆浴曲线”，即系统出现早期失效。齿轮与滑动轴承
+在强度退化及磨损作用下，进一步削弱了整体系统的可靠性。随着服役时间的增加，系统失效率不断上升，且考虑强度退化时的系统失效率高于不考虑强度退化时的失效率，强度退化导致系统可靠度降低、失效率增大。
+1.00
+Ԃ ད༢๤  ؇R
+0.90 0.80 0.70 0.60
+0
+5
+10
+  t/a a. 可靠度
+   ؇๼߄ ໃ   ؇๼߄
+15
+20
+25
+1.5 1.0 0.5
+0.0
+0  
+5
+10
+ 
+  t/a
+   ؇๼߄ ໃ   ؇๼߄
+15
+20
+b. 失效率
+图11　风电齿轮箱系统可靠度与失效率
+ 585  25
+Fig. 11　Wind turbine gearbox system reliability and failure rate 3.4　试验验证与分析
+为验证滑动轴承替代滚动轴承在实际应用中的疲劳可靠性，采集20 组不同年限的风电齿轮箱低速级行星轮滑动轴承振动信号，并在实际工况下通过图12 所示试验台架测得数据。
+?
+?
+?
+?
+?
+?
+?
+1. 控制柜； 2. 驱动电机； 3. 加载装置； 4. 副试齿轮箱；  5. 负载调节器； 6. 连接轴； 7. 主试齿轮箱； 8. 振动传感器。
+图12　试验台结构简图 Fig. 12　Test bench structure diagram
+?
+根据台架试验数据，计算获得系统时变失效率和时变可
+靠性，与仿真模型得到的系统失效率和可靠性进行对比。如图13 所示，试验结果与仿真预测的走势一致，关键特征点吻合较好，表明该模型对滑动轴承疲劳可靠性的整体趋势把握准确，拟合效果总体上非常理想。试验基于高精度测试设备开展实证研究，有效验证了模型在模拟滑动轴承风电齿轮箱磨损与疲劳方面的可靠性。
+1.00
+ٟᆇ    ဒ  
+0.90
+༢๤  ؇R
+0.80 0.70
+0.60
+0
+5
+10
+  t/a a. 可靠性
+15
+20
+25
+
+≦ 8 ≧
+ 586
+Ē5) ༢๤ ི λ(t)/(10
+2.0 1.5 1.0 0.5 0.0
+0
+5
+ٟᆇ    ဒ  
+10
+  t/a
+15
+20
+太  阳  能  学  报
+［1］［2］
+25
+b. 失效率
+图13　风电齿轮箱系统可靠度与失效率仿真-试验对比
+Fig. 13　Wind turbine gearbox systems reliability and failure rate 
+simulation-test comparison
+通过将试验测试数据与仿真计算结果进行对比分析，发现计算值与实测值最大偏差为7.6%。这种差异在实际工程上属于可接受范围内，特别是对于疲劳可靠性的晚期预测，实际运行中可能因初期磨合不均或后期损伤机理复杂化而
+高于理论计算，仿真值可对其进行适当修正。 4　结　论
+本文针对大兆瓦风电机组服役可靠性问题，研究了滑动轴承风电齿轮箱时变可靠性，得到如下主要结论：
+1）考虑齿轮强度退化特性和许用应力的模糊性，实现了齿轮剩余强度表征与预测。结果表明，考虑强度退化下齿轮疲劳可靠度在服役后期衰减速度加快，强度退化对齿轮可靠度影响较大。
+2）考虑滑动轴承磨损失效时，滑动轴承可靠度在服役前期较高，服役时间超过12 a 后急剧下降，且基于干涉模型获得的滑动轴承疲劳可靠度在服役后期衰减加快。采用模糊可靠性方法和干涉模型计算的齿轮箱服役25 a 的可靠度分别为0.9251 和0.7043。
+3）根据齿轮和滑动轴承的可靠性分析结果，在服役时间不超过12 a 时，考虑强度退化下风电齿轮箱可靠度高于不考虑时，然而服役时间超过12 a 后，齿轮箱可靠性出现明显下降趋势。考虑强度退化和不考虑强度退化作用下，齿轮箱服役25 a 的可靠度分别为0.6223 和0.6435；不考虑强度退化下系统失效率呈现出常见的“盆浴曲线”，且考虑强度退化下系
+统失效率高于不考虑时。
+4）采用模糊可靠性理论，将齿轮许用应力和滑动轴承许用间隙的模糊性纳入可靠性模型，提高了模型的准确性，且实验验证了模型可靠性。滑动轴承在风电齿轮箱中具有应用潜力，尤其是在低速级行星轮中替代滚动轴承，能有效提高齿轮箱的服役可靠性和寿命。
+［3］［4］
+［5］［6］［7］
+［8］［9］
+［参考文献］
+47卷 
+CHEN J， MIN J H， LI L J， et al. Friction and wear  performances of materials for wind turbine sliding bearing  bushes［J］. Applied sciences， 2024， 14（10）： 3962.  唐浩， 谭建军， 李浩， 等. 应用滑动轴承的风电齿轮箱行星轮系动力学建模及解耦方法［J］. 中国机械工程，  2024， 35（4）： 591-601.
+TANG H， TAN J J， LI H， et al. Research on dynamic  modeling and decoupling methods of planetary gear trains  in wind turbine gearboxes with journal bearings［J］. China  mechanical engineering， 2024， 35（4）： 591-601. 
+MAJUMDAR B C， PAI R， HARGREAVES D J. Analysis  of water-lubricated journal bearings with multiple axial  grooves［J］. Proceedings of the institution of mechanical  engineers， part J： journal of engineering tribology， 2004，  218（2）： 135-146. 
+李同杰， 靳广虎， 鲍和云， 等. 滑动轴承-行星齿轮耦合系统非线性动力学特性研究［J］. 船舶力学， 2018， 22（4）： 499-508.
+LI T J， JIN G H， BAO H Y， et al. Study on coupling  nonlinear dynamics of planetary gear train supported by a  slide bearing［J］. Journal of ship mechanics， 2018， 22（4）： 499-508. 
+DECKER T， JACOBS G， GRAESKE C， et al. Multiscale-simulation method for the wear behaviour of planetary  journal bearings in wind turbine gearboxes［J］. Journal of  physics： conference series， 2024， 2767（5）： 052012.  ROLINK A， JACOBS G， SCHRÖDER T， et al.  Methodology for the systematic design of conical plain  bearings for use as main bearings in wind turbines［J］.  Forschung im ingenieurwesen， 2021， 85（2）： 629-637.  李志川， 祁雷， 刘小燕， 等. 基于PC-Kriging模型的极端环境下海上风机基础可靠性分析［J］. 船海工程， 2024，  53（3）： 84-89.
+LI Z C， QI L， LIU X Y， et al. Reliability analysis of  offshore wind turbine foundation in extreme environments  based on PC-Kriging model［J］. Ship & ocean engineering，  2024， 53（3）： 84-89. 
+崔策， 石新发， 贺石中， 等. 基于Weibull 分布的大型风机液力变桨系统可靠性评估［J］. 液压与气动， 2020， 44（12）： 8-13.
+CUI C， SHI X F， HE S Z， et al. Reliability evaluation of  hydraulic pitch system for large-scale wind turbine based  on   Weibull   distribution［J］.   Chinese   hydraulics   &  pneumatics， 2020， 44（12）： 8-13. 
+陈建兵， 宋玉鹏. 海上浮式风机的一体化建模及其整体
+
+≦ 9 ≧
+ 2期
+ 587 
+李　垚等：滑动轴承风电齿轮箱时变可靠性研究
+可靠性［J］. 空气动力学学报， 2022， 40（4）： 191-202.
+［15］段红燕， 唐国鑫， 盛捷， 等. 一种新型的疲劳强度预测
+CHEN J B， SONG Y P. Integrated dynamic modeling and  global reliability analysis of floating offshore wind turbines
+［J］. Acta aerodynamica sinica， 2022， 40（4）： 191-202. ［10］宋礼睿， 崔权维， 周建星， 等. 风电齿轮箱高速轴轴承
+疲劳寿命及动态可靠性分析［J］. 太阳能学报， 2023， 44（8）： 437-444.
+SONG L R， CUI Q W， ZHOU J X， et al. High speed  bearing fatigue life and reliability analysis of wind turbine  gearbox under random load［J］. Acta energiae solaris  sinica， 2023， 44（8）： 437-444. 
+［11］LI Y， ZHU C C， CHEN X， et al. Fatigue reliability 
+analysis of wind turbine drivetrain considering strength  degradation and load sharing using survival signature and  FTA［J］. Energies， 2020， 13（8）： 2108. 
+［12］路志成， 周建星， 崔权维， 等. 基于动力学的风力机齿
+轮传动系统可靠性研究［J］. 太阳能学报， 2023， 44（9）：  397-404.
+LU Z C， ZHOU J X， CUI Q W， et al. Research on  reliability of gear transmission system of wind turbine  based on dynamics［J］. Acta energiae solaris sinica， 2023，  44（9）： 397-404. 
+［13］YIN M H， CHEN G D， SU H. Theoretical and 
+experimental studies on dynamics of double-helical gear  system supported by journal bearings［J］. Advances in  mechanical engineering， 2016， 8（5）： 1687814016646977.
+［14］方义庆， 胡明敏， 罗艳利. 基于全域损伤测试建立的连
+续疲劳损伤模型［J］. 机械强度， 2006， 28（4）： 582-586. FANG Y Q， HU M M， LUO Y L. New continuous fatigue  damage model based on whole damage field measurement［J］. Journal of mechanical strength， 2006， 28（4）： 582-586. 
+模型［J］. 上海交通大学学报， 2022， 56（6）： 801-808. DUAN H Y， TANG G X， SHENG J， et al. A novel  prediction  model  for  fatigue  strength［J］.  Journal  of  Shanghai Jiao Tong University， 2022， 56（6）： 801-808. 
+［16］严茉芯， 崔权维， 周建星， 等. 考虑失效相关的风电齿
+轮传动系统动态可靠性研究［J］. 太阳能学报， 2024， 45（8）： 477-485.
+YAN M X， CUI Q W， ZHOU J X， et al. Research on  dynamic reliability of wind power gear transmission system  considering failure correlation［J］. Acta energiae solaris  sinica， 2024， 45（8）： 477-485. 
+［17］朱才朝， 徐向阳， 陆波， 等. 大功率船用齿轮箱传动系
+统模糊可靠性优化［J］. 船舶力学， 2010， 14（8）： 915-921.
+ZHU C C， XU X Y， LU B， et al. Fuzzy reliability  optimization for transmission system of high-power marine  gearbox［J］. Journal of ship mechanics， 2010， 14（8）：  915-921. 
+［18］赵军， 陶友瑞. 一种基于概率-证据理论的滑动轴承可
+靠性优化设计［J］. 润滑与密封， 2021， 46（9）： 128-133. ZHAO J， TAO Y R. A reliability optimization design of  sliding bearing based on probability-evidence theory［J］.  Lubrication engineering， 2021， 46（9）： 128-133. 
+［19］蔡文斌， 李文， 胥元刚. 基于三参数威布尔分布模型的
+超高强度抽油杆概率疲劳寿命曲线［J］. 中国石油大学学报（自然科学版）， 2022， 46（4）： 79-85.
+CAI W B， LI W， XU Y G. Probabilistic fatigue life curve  of ultra-high strength sucker rods based on a three-parameter Weibull distribution model［J］. Journal of China  University  of  Petroleum（edition  of  natural  science），  2022， 46（4）： 79-85. 
+
+≦ 10 ≧
+ 588
+太  阳  能  学  报
+RESEARCH ON TIME-VARYING RELIABILITY OF SLIDING-BEARING WIND TURBINE GEARBOX
+Li Yao
+1-3，Hu Jun
+1， Wu Xiaolong
+1，Deng Yue
+1，3，Zhang Shuan
+1，Zhu Caichao
+（1. College of Mechanical & Power， China Three Gorges University， Yichang 443002， China；
+2
+47卷 
+2. State Key Laboratory of Mechanical Transmission for Advanced Equipment， Chongqing University， Chongqing 400044， China； 3. Hubei Key Laboratory of Hydroelectric Machinery Design & Maintenance（China Three Gorges University）， Yichang 443002， China）
+Abstract：Due to the fatigue reliability issues of sliding-bearing gearboxes in large-megawatt wind turbines， the 6.2 MW WTG is taken  as the research object. Internal and external excitations of gears， random loads， electromagnetic characteristics， and sliding bearings  are comprehensively considered. The electromechanical coupling dynamics model of the WTG is built under random wind speed. The  dynamic characteristics of the transmission components are studied. The strength degradation process of the transmission components  throughout their life cycle is characterized using fracture mechanics theory. Based on reliability design theory and fuzzy reliability  theory， a time-varying reliability model of a sliding-bearing WTG considering the fuzziness of allowable wear is established. The  influences of strength degradation and sliding bearings on WTG′s time-varying reliability are explored. Through experimental comparison  and verification， the accuracy of the theoretical model meets engineering requirements. 
+Keywords：offshore wind turbines； gear transmission system； reliability analysis； strength degradation； failure rate； sliding bearing
+

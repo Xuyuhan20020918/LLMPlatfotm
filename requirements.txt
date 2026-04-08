@@ -1,0 +1,10 @@
+requests
+
+flask
+flask_sqlalchemy
+pymysql
+
+python-docx
+openai
+sentence_transformers
+pyvis

@@ -1,0 +1,271 @@
+2026-03-12 18:55:38
+
+≦ 1 ≧
+S 特别策划
+PECIAL REPORT
+DOI: 10.3969/j.issn.1673-4440.2026.02.002
+面向云端拜占庭故障的列控应用
+安全计算架构芦泽和，朱  力，梁雅楠（北京交通大学，北京  100044）
+摘要：云原生列控应用在开放计算环境中面临逻辑劫持、时序攻击和拜占庭失效等安全挑战，为此，提出一种逻辑- 时序双维度可信验证架构（Logic-Temporal Dual-dimension  Verification, LTDV）。该架构通过Paillier 同态加密构建逻辑证据链以验证程序控制流的完整性，利用时序哈希链绑定时间戳以确保行为的实时性，并基于结果驱动的过滤式多数表决机制实现轻量级的拜占庭容错。在云化列控仿真平台的临时限速场景实验中，结果表明该架构能够有效检测多种典型攻击场景，平均检测率达97.8%，在正常工况测试中，系统误报率低于 0.1%。与此同时，系统时延稳定在百毫秒级别，确保开销可控。总体而言，该架构在毫秒级响应时间内显著提升云端列控计算的可信性，具有良好的工程应用前景。
+关键词：云端列控；临时限速；逻辑验证；时序哈希链；同态加密；拜占庭容错
+中图分类号：TN915.08 ；U284.48       文献标志码：A        文章编号：1673-4440(2026)2-0010-07 Secure Computing Architecture for Cloud-Based Train Control 
+Applications Under Byzantine Faults
+Lu Zehe, Zhu Li, Liang Yanan(Beijing Jiaotong University, Beijing    100044, China)
+Abstract: Cloud-native train control applications face security challenges such as logic hijacking,  timing attacks, and Byzantine failures in open computing environments. To address these issues, this  paper proposes a Logic-Temporal Dual-Dimension Veriﬁcation (LTDV) architecture. The proposed  architecture leverages Paillier homomorphic encryption to construct a logic evidence chain for  verifying the integrity of program control ﬂow, employs a temporal hash chain to bind timestamps  for ensuring real-time behavior, and implements a result-driven filtering-based majority voting  mechanism to achieve lightweight Byzantine fault tolerance. Experiments conducted on a cloud-
+基金项目：国家重点研发计划项目(2024YFB3108600) ； 北京市自然科学基金重点项目(L251011)
+第一作者：芦泽和（2003—），男，硕士，主要研究方向：轨道交通网络安全、列控可信计算，邮箱：1335340874@qq.com。引用格式：芦泽和，朱力，梁雅楠. 面向云端拜占庭故障的列控应用安全计算架构[J]. 铁路通信信号工程技术，2026，23（2）：10-16.
+Lu Zehe, Zhu Li, Liang Yanan.Secure Computing Architecture for Cloud-Based Train Control Applications Under Byzantine Faults[J].  Railway Signalling & Communication Engineering, 2026, 23(2): 10-16.
+10
+铁路通信信号工程技术(RSCE)  2026年2月，第23卷第2期
+
+≦ 2 ≧
+SPECIAL REPORT
+based train control simulation platform for temporary speed restriction scenarios demonstrate that the  proposed architecture eﬀectively detects various types of typical attack scenarios, achieving an average  detection rate of 97.8% and a false positive rate of less than 0.1% under normal operating conditions.  Meanwhile, the system latency remains stable at the hundreds of milliseconds level, ensuring  controlled overhead. Overall, the proposed architecture signiﬁcantly enhances the trustworthiness of  cloud-based train control computing within the constraints of millisecond response times, offering  promising prospects for practical engineering deployment.
+Keywords: cloud-based train control; temporary speed restriction; logic veriﬁcation; temporal hash  chain; homomorphic encryption; Byzantine fault tolerance
+1 概述
+随着我国铁路向智能化纵深发展，中国列车运行控制系统的云化部署已成为实现资源高效利用、运维智能化转型的关键工程路径。通过将列控核心功能迁移至云平台，可显著提升系统弹性与数据分析能力，为运输效率的跃升提供支撑。然而，这一转型也使得传统依赖于专用硬件和物理隔离的安全体系面临重构
+[1-4]。云端虚拟化环境的资源共享特性、复杂调度机制带来的时序不确定性，以及多节点部署中潜在的共谋风险，共同构成了对列控系统逻辑完整性、行为确定性与运行高可靠性的严峻挑战
+[5-6]。
+目前，针对数据安全的加密传输技术与传统拜占庭容错机制，难以直接应对这些云原生环境下的新挑战。加密技术侧重于保护数据在传输与静态存储中的机密性，却无法验证云端计算过程本身的逻辑是否正确、是否被恶意跳过或篡改。而经典的拜占庭协议依赖于节点间复杂的多轮签名与消息交换，其固有的高通信与计算开销，使其无法满足列控系统对于移动
+授权等关键指令的毫秒级实时响应要求
+[7-10]。
+针对上述工程问题，提出一种基于可验证计算与轻量级共识的安全方法，本文的主要贡献如下： 1）构建基于同态加密的逻辑可信证据链。利用 Paillier 同态特性建立密文代数映射，使云端计算过程的任何逻辑分支篡改均可被确定性检测； 2）设计时序哈希链验证机制。通过多阶段时序绑定与哈希迭代，对计算过程施加连续的时间维度
+特别策划
+约束，有效防御延迟注入与重放攻击；
+3）提出结果驱动的过滤式拜占庭容错机制。基于生成的双维证据链进行前置过滤，将传统共识的高开销通信转化为单向验证，实现列控微周期约束
+下的轻量级容错。 2 场景分析
+在高速铁路列控业务逐步向云端迁移的大背景下，云端无线闭塞中心（RBC）需依据列车实时状态，快速完成包含限速判断、制动距离计算等关键步骤的移动授权（Movement Authority，MA）生成。在典型的临时限速（Temporary Speed  Restriction，TSR）场景中，如图1 所示，列车接近限速区时需实时计算MA 终点并执行制动距离校验
+[11-13]，因此云端计算过程的安全性与实时性对行车安全至关重要。
+SV
+rro roro
+云服务平台
+··· 上报列车实时信息
+RBC
+···
+RBC
+完成验证与共识
+RBC
+···
+下发列车移动授权MA
+TSR 区段
+图1　TSR场景下云化列控业务架构与数据交互 Fig.1    Service architecture and data interaction of  cloud-based train control under TSR scenarios
+No.2 芦泽和，朱 力，梁雅楠：面向云端拜占庭故障的列控应用安全计算架构
+11
+
+≦ 3 ≧
+S 特别策划
+PECIAL REPORT
+当前云化列控系统在应用于TSR 场景时暴露出以下突出问题：
+1）云端容器若遭受恶意篡改，可能出现跳过限速判断、修改分支路径、跳过制动距离计算等情况，云端计算过程缺乏逻辑可信性验证；
+2）云平台调度、容器迁移、资源争抢均可能造成执行延迟，甚至出现如人为延迟注入、资源抢占导致的微阻塞等行为；
+3）若多节点基于相同镜像被批量篡改，则所有节点可能输出一致错误结果，传统多数表决无法识别此类拜占庭攻击；
+4）现有的强安全机制虽然可提升安全等级，但部署复杂、性能开销高，难以直接应用于列控业务的实时微周期中。
+因此，要支撑TSR 等场景安全上云，新型安全机制应兼顾轻量化、低开销与高可信等方面，以协同解决上述逻辑验证、时序保障与可靠共识问题。 3 方法设计与系统模型
+本文提出一种LTDV 机制，其核心思路是首先利用同态加密技术，为云端执行的关键控制逻辑生成不可篡改的证明凭证，检测计算步骤的缺失或篡改。再通过时序绑定与验证机制，对计算过程施加连续的时间约束，以保障行为的实时可信。最后基于生成的可靠证明，设计一种高效的结果比对与共识机制，在满足严格时限的前提下实现容错一致。 3.1 逻辑可信证据链构建
+在云端黑盒环境下，验证程序控制流完整性的核心难点在于如何在保护列控数据隐私的前提下，确保计算过程严格遵循预设的安全逻辑路径输出。研究利用Paillier 算法的加法同态特性，建立程序控制流图与密文代数域之间的同态映射关系
+[14-19]。
+云端节点在执行计算任务时，同步在密文域内对经过的路径标识进行同态累加。因此安全表决器只需对最终的密文签名进行单次解密，即可还原出执行路径的代数特征值，从而完成对程序分支选择逻辑的验证。 Paillier 算法加密体制包含密钥生成、加密和
+12
+解密三元组Π ＝(Gen，Enc，Dec)。密钥生成过程为选取两个素数p 和q，计算模数n ＝pq 及最小公倍数λ ＝lcm (p －1，q －1) ；定义辅助函数
+n2 使得
+L（x）=（x －1）/n，并选取生成元g ∈
+*
+gcd（L（gλmodn2），n）=1。计算参数μ=（L（gλ 
+－1modn，生成公钥pk ＝(n，g) 与私钥 modn2））
+sk ＝(λ，μ)。加密过程针对明文m ∈
+n，选取随 m · r
+机数r ∈
+n，计算密文c ＝g
+nmodn2。最后解
+*
+密利用私钥还原明文m=L（cλmodn2) · μmodn。基于上述同态特性，设计3 阶段逻辑证据链构建机制。 1）离线分支编码                                                                           设列控应用的关键逻辑分支集合为B ＝{B1， B2…Bk}。安全表决器预先分配一个素数集合 P ＝{p1，p2 …pk}，建立映射关系f : Bi →pi，在系统初始化阶段将该映射f 与公钥pk 通过加密通道一同下发至各云端节点。对于任意一条合法执行路径πj，其路径特征值定义为该路径上所有分支标识的代数
+和，如公式（1）所示。 σπj ＝∑Bi ∈πj f (Bi)	
+	 	 	
+ （1）
+由于素数的选取性质，不同路径的特征值σ 在模n 域下具有极高的区分度，能够有效抵抗路径混淆攻击。
+2）在线密态累加
+在每个控制微周期的起始时刻t0，安全表决器生成一个随机基码Xbase∈   n，计算初始签名密文S0 ＝ Enc（Xbase，r0）并通过加密通道将S0 下发至云端。云端节点在执行过程中，每当程序指令流跳转至分支Bi，即触发密态更新操作，如公式（2）所示。 S1 ＝S0 · Enc（ f（Bi），ri）mod n2	
+ （2）
+其中：S1 为更新后的中间态逻辑签名；ri 为每次加密使用的随机数。该操作利用同态性质，在密文S 中累加了当前分支的标识f (Bi)。当计算结束时，如公式（3）所示，节点生成的最终逻辑签名Sf 实质上包含了基码与路径特征值的密态和。
+Sf ＝Enc（Xbase ＋∑ Bi ∈πj  f （Bi）)	 	 3）解密与逻辑验证
+ （3）
+安全表决器收到Sf 后，利用私钥sk 进行解密，
+铁路通信信号工程技术(RSCE)  2026年2月
+
+≦ 4 ≧
+并扣除预置的基码Xbase，如公式（4）所示，得到实际执行路径的特征值VL。
+VL ＝Dec（Sf）－Xbase mod n	
+ （4） 	
+若VL 属于预置的合法路径特征集合Σ ＝{σπ1… σπm}，则判定该节点的逻辑完整性有效。即逻辑可
+信谓词PL 如公式（5）所示。 PL（Sf）＝1
+(Dec（Sf）－Xbase ) ∈Σ	  （5）
+若PL ＝0，则判定该节点发生逻辑劫持、分支跳过或计算过程被篡改，其输出不参与后续表决。 3.2 行为可信证据构建
+逻辑签名机制仅能验证功能路径是否合规，无法识别云环境中的恶意延迟注入、资源争抢导致的超时或重放等时序异常。为此，引入时序哈希链（Temporal Hash Chain，THC）机制
+[20-22]。
+THC 机制基于时间触发架构，将列控微周期 Tcycle 划分为数据输入、MA 核心计算、数据组帧等 h 个关键阶段。利用哈希函数的单向性与抗碰撞性，将各阶段的物理时间戳与前序状态进行链式绑定。 1）链式初始化
+在周期起始时刻t0，安全表决器生成一次性随机数序列{nonce0…nonceh}，并通过加密通道下发至各节点，并结合基码计算初始哈希值H0，如公式
+（6）所示，以防止预计算攻击。 H0 ＝Hash（t0‖Xbase‖nonce0)	
+	
+ （6）
+其中：Hash( · ) 为SHA-256 函数；‖ 表示比
+特串连接操作。 2）动态扩展
+云端节点在完成第k（1 ≤k ≤h) 个微周期阶段时，记录本地系统时间戳tk，并利用上一阶段的哈希值Hk －1 迭代计算当前阶段的哈希指纹，如公式（7）所示。
+Hk ＝Hash（tk‖Hk －1‖noncek)	
+	
+ （7）
+最终生成的行为可信证据链Et ＝〈Hh，{t1, t2… th}〉包含了最终哈希摘要及各阶段的时间戳序列。 3）多维时序约束验证
+安全表决器收到证据链后，首先依据公式(7)
+calc 与接收值Hh
+recv 是否
+重构哈希链，核对计算值Hh
+SPECIAL REPORT
+特别策划
+一致以确保数据未被篡改。随后执行以下三维时序约束检查，如公式（8）所示。
+≤
+≤
+                 （8）
+其中：Tmax 为列控业务允许的最大端到端总时延；ΔTlimit 为单个计算阶段允许的最大处理时延上限；t0，th 分别为业务起始与结束时刻。满足完整性与约束判定PT（Et）＝1，否则为时序异常节点。 3.3 结果驱动的增强型过滤式拜占庭容错
+基于上述L1/L2 证据链，设计一种结果驱动的过滤式表决机制，流程如图2 所示。安全表决器作为系统的信任锚点，部署于云平台管理域的可信执行环境，与云端业务计算节点物理隔离。该机制利用证据链的不可伪造性替代了传统共识中的节点间交互与签名核实，实现了轻量级的拜占庭容错
+[23]。
+数据采集与离线配置安全表决器关键分支映射 Bi→wi
+合法路径集合Σ 车载ATP 周期上报列车实时信息
+实时控车
+证据生成云端节点集群 L1：同态累加生成逻辑签名
+L2:迭代计算时序哈希链
+节点生成三元组结果
+在线表决安全表决器逻辑可信过滤 LogicSig → 判定  PL=1/0
+行为可信过滤哈希链验证→ 判定  
+PT=1/0 若|Trusted| ≥ 2f+1 多数一致性表决返回MA 结果
+图2　LTDV双证据验证与过滤式表决流程 Fig.2    Process of dual-evidence verification and
+ filtering-based voting of LTDV
+设云端计算集群包含节点集合N ＝{n1…nN}，系统可容忍的拜占庭节点数为f，满足N ≥3 f ＋1。每个节点返回的三元组为Ri ＝(MAi，Sf, i，Et, i)。步骤1: 逻辑可信过滤
+安全表决器首先计算逻辑可信集合C1，剔除发生逻辑劫持或计算错误的节点，如公式（9）所示。
+C1 ＝{i ∈N | PL（Sf, i）＝1}	 步骤2: 行为可信过滤
+No.2 芦泽和，朱 力，梁雅楠：面向云端拜占庭故障的列控应用安全计算架构
+	
+ （9） 13
+
+≦ 5 ≧
+S 特别策划
+PECIAL REPORT
+在C1 的基础上，进一步剔除时序异常的节点，如公式（10）所示，得到最终可信节点集合Ctrusted。
+Ctrusted ＝{i ∈C1 | PT （Et, i）＝1}	 步骤3: 多数一致性决策
+（10）
+若|Ctrusted|<2 f ＋1，说明系统处于高风险状态，直接触发导向安全侧机制。否则，对可信集合中的MA 执行多数表决，输出安全移动授权数据 MAout，如公式（11）所示。
+MAout=Majority( {MAi | i ∈Ctrusted} )        （11）该机制将共识过程的通信轮次从3 轮降至1 轮，且完全消除了节点间的广播通信，在理论上将端到端延迟控制在列控系统微周期预算范围内。同时保证了针对逻辑篡改和时序攻击的f 容错能力。
+4 实验分析 4.1 实验设置
+搭建基于Kubernetes 的云化列控仿真实验平台，模拟包含5 个计算节点的云端TSR 场景。硬件环境为AMD Ryzen9 7945HX，32 GB 内存，操作系统为Ubuntu 22.04。软件环境采用Python 3.9 实现核心算法，采用phe 库实现Paillier 同态加密，密钥长度为1 024 bit，大数运算采用gmpy2 库加速，时序哈希链基于SHA-256 算法构建。网络环境通过注入服从高斯分布的时钟偏差与服从均匀分布的随机抖动模拟真实云端通信特性，其中时钟偏差标准差 σ ＝5 ms，随机抖动范围为±10 ms，参数设置参考公有云平台实测数据。每种场景独立
+执行1 000 个计算周期以确保统计显著性。 4.2 典型攻击的检测
+实验场景覆盖典型的逻辑篡改以及时序延迟注入等类型，选取双节点共谋（C）与全节点同源（M）两类典型冗余失效模式，分别刻画多副本被协同控制导致错误输出与云原生镜像复用下的全副本同错。危险场景检测效果如图3 所示，对逻辑篡改类攻击，主要由L1 逻辑证据触发制动，说明逻辑路径偏移，如跳过限速判断、跳过关键制动距离校验等能够被逻辑证据链稳定捕获；对于时序攻击，由
+14
+L2 时序证据主导触发制动，表明延迟注入会破坏时序一致性并被快速定位；参数篡改与同源一致性攻击在多数节点输出表面一致时，通过安全定量过滤触发制动，验证了在路径不变但数值被操纵的情况下，物理约束校验是对现有逻辑验证体系的关键补充与完善，少量漏检情况反映弱参数扰动可能落入容忍区间，后续可通过更精细阈值与统计进行建模优化。混合攻击体现多证据链的互补性，当攻击同时作用于逻辑与时序结果时，系统可由确定的证据链优先触发制动。
+100 危险MA处置结果占比/% 80
+60 40 20 0
+逻辑篡改-C
+逻辑篡改-M
+参数篡改-C
+参数篡改-M
+时序攻击-C
+时序攻击-M
+混合攻击-C
+混合攻击-M
+图例：■L1拦截    ■L2拦截    ■安全定量拦截    ■漏检图3　LTDV在共谋与同源攻击下的分层检测贡献分解 Fig.3    Breakdown of contributions of hierarchical detection of 
+LTDV under collusive and homologous attacks 4.3 实时性与轻量级开销
+为评估引入LTDV 安全架构对系统性能的影响，在MA 计算链路基础上，引入LTDV 架构，以不含验证机制的基线系统（Baseline）为对照组，记录两者在相同负载下的端到端延迟，并绘制累积分布函数曲线进行对比分析。如图4 所示，LTDV 曲线相对Baseline 整体呈现右移趋势，表明验证机制带来一定额外处理开销，但两条曲线在高分位区间的斜率与形态基本一致，表明LTDV 未引入显著的尾部时延恶化，整体分布特态保持稳定。就分位点指标而言，P95 时延增量在百毫秒量级范围内，符合工程上轻量级安全验证预期。进一步的开销分解分析表明，增量来源主要集中在逻辑证据校验与参考计算，而时序链校验与投票决策的开销相对较小。
+铁路通信信号工程技术(RSCE)  2026年2月
+
+≦ 6 ≧
+1.0
+累计概率分布（CDF） 0.8
+0.6 0.4 0.2 0.0 200
+250
+LTDV P95 381.6 ms
+Baseline P95 331.1 ms
+300
+350 400 端到端时延/ms
+450
+500
+图例：        Baseline            LTDV
+图4　基于累积分布函数的端到端时延对比 Fig.4    Comparison of end-to-end latency based on
+ cumulative distribution function
+550
+实验结果表明该架构在显著增强攻击拦截能力的同时，对时延带来的额外负担较小，具备云端列控场景工程落地的可行性。后续可通过预计算与批
+处理进一步压缩验证开销。 5 总结
+针对列控系统云化部署面临的逻辑完整性、时序确定性及拜占庭攻击等安全挑战，本文提出一种 LTDV 架构，能够有效解决逻辑篡改、延迟注入以及多节点共谋等问题。在云化列控仿真实验平台进行实验，该架构在各类攻击场景下均能触发安全侧响应，系统开销增幅可控，满足列控微周期的实时性约束。本研究为列控业务上云提供了兼具高安全与毫秒级实时响应能力的安全计算框架，可支持云端列控系统的可靠部署与安全运行。
+参考文献  
+[1] 秦树增，魏峰. 铁路新型列车运行控制系统技术创新及
+应用[J]. 中国铁路，2023（6）：55-60. 
+Qin Shuzeng, Wei Feng. Innovation and Application of New  Railway Train Operation Control System[J]. China Railway,  2023(6): 55-60.
+[2] 郭弘倩，南迪. 基于云架构的城市轨道交通信号系统方
+案研究[J]. 铁路通信信号工程技术，2024，21（2）： 72-77. 
+Guo Hongqian, Nan Di. Research on Urban Rail Transit  Signal System Scheme Based on Cloud Architecture[J].  Railway Signalling & Communication Engineering, 2024,  21(2): 72-77.
+SPECIAL REPORT
+特别策划
+[3] 彭轶华，刘明远，郜帅，等. 轨道交通行业网络空间安
+全现状与未来发展[J]. 中国工程科学，2023，25（6）： 137-149. 
+Peng Yihua, Liu Mingyuan, Gao Shuai, et al. Current Status  and Future Development of Cyberspace Security in Rail  Transit Industry[J]. Strategic Study of CAE, 2023, 25(6):  137-149.
+[4] 鲁金钿，肖睿智，金舒原. 云数据安全研究进展[J]. 电
+子与信息学报，2021，43（4）：881-891. 
+Lu Jintian, Xiao Ruizhi, Jin Shuyuan. A Survey for Cloud  Data Security[J]. Journal of Electronics & Information  Technology, 2021, 43(4): 881-891.
+[5] 阎士奇. 一种轨道列车车载通信系统信息安全风险评估方
+法[J]. 铁路通信信号工程技术，2024，21（4）：57-62. Yan Shiqi. Cyber Security Risk Assessment Approach for  Rolling Stock Onboard Communication Systems[J]. Railway  Signalling & Communication Engineering, 2024, 21(4): 57-62.
+[6] Tabrizchi H, Kuchaki Rafsanjani M. A Survey on Security 
+Challenges in Cloud Computing: Issues, Threats, and  Solutions[J]. The Journal of Supercomputing, 2020, 76(12):  9493-9532.
+[7] 冯浩楠，潘明，姜庆阳，等. 轨道交通云平台研究[J].
+城市轨道交通研究，2024，27（10）：183-187. 
+Feng Haonan, Pan Ming, Jiang Qingyang, et al. Research on  Rail Transit Cloud Platform[J]. Urban Mass Transit, 2024,  27(10): 183-187.
+[8] 李凤岐，宋晴晴，徐辉，等. 面向工业物联网的区块
+链高效拜占庭容错共识算法[J]. 通信学报，2024，45（5）：165-177. 
+Li Fengqi, Song Qingqing, Xu Hui, et al. Blockchain  Eﬃcient Byzantine Fault Tolerance Consensus Algorithm for  IIoT[J]. Journal on Communications, 2024, 45(5): 165-177.
+[9] 柴蓉，艾莉萍，杨泞渝，等. 支持拜占庭容错的分布式
+物联网访问控制机制[J]. 通信学报，2025，46（4）： 174-186. 
+Chai Rong, Ai Liping, Yang Ningyu, et al. Byzantine Fault-Tolerant Distributed Access Control Mechanism for the  Internet of Things[J]. Journal on Communications, 2025,  46(4): 174-186.
+[10] 王谨东，李强. 基于Raft 算法改进的实用拜占庭容错
+共识算法[J]. 计算机应用，2023，43（1）：122-129.  Wang Jindong, Li Qiang. Improved Practical Byzantine  Fault Tolerance Consensus Algorithm Based on Raft  Algorithm[J]. Journal of Computer Applications, 2023,  43(1): 122-129.
+[11] 谢生智. 基于北斗的重载铁路列控系统临时限速系统方
+案安全性分析[J]. 铁路通信信号工程技术，2025，22
+No.2 芦泽和，朱 力，梁雅楠：面向云端拜占庭故障的列控应用安全计算架构
+15
+
+≦ 7 ≧
+S 特别策划
+PECIAL REPORT（1）：44-50. 
+Xie Shengzhi. Safety Analysis of Temporary Speed  Restriction System Scheme for BDS-Based Train Control  System for Heavy Haul Railways[J]. Railway Signalling &  Communication Engineering, 2025, 22(1): 44-50.
+[12] 许加龙，武鹏，黄琨，等. 移动闭塞列控系统临时限速
+应用技术研究[J]. 铁道通信信号，2025，61（5）：1-7. Xu Jialong, Wu Peng, Huang Kun, et al. Research on  Temporary Speed Restriction Technology for Moving  Block Train Control System[J]. Railway Signalling &  Communication, 2025, 61(5): 1-7.
+[13] 郝建，杨志杰，卢佩玲，等. 新型列控系统无线闭塞中
+心测试平台研究[J]. 铁道标准设计，2024，68（4）： 211-219.
+Hao Jian, Yang Zhijie, Lu Peiling, et al. Research on the  Test Platform for Radio Block Center of New Train Control  System[J]. Railway Standard Design, 2024, 68(4): 211-219.
+[14] 李洋，王萌萌，朱建明，等. 一种基于Paillier 和FO
+承诺的新型区块链隐私保护方案[J]. 信息安全研究， 2023，9（4）：306-312. 
+Li Yang, Wang Mengmeng, Zhu Jianming, et al. A Novel  Blockchain Privacy Preserving Scheme Based on Paillier  and FO Commitment[J]. Journal of Information Security  Research, 2023, 9(4): 306-312.
+[15] 李世敏，王欣，薛锐. 具有隐私保护的可验证计算研究
+进展[J]. 信息安全学报，2024，9（4）：180-203. 
+Li Shimin, Wang Xin, Xue Rui. A Survey on Verifiable  Computation with Privacy Protection[J]. Journal of Cyber  Security, 2024, 9(4): 180-203.
+[16] 马莉莉，阎红灿，谷建涛. 一种多素数和公共模数联合
+的Paillier 优化算法[J]. 信息安全研究，2024，10（10）：952-957. 
+Ma Lili, Yan Hongcan, Gu Jiantao. A Paillier Optimization  Algorithm Combining Multiple Prime Numbers and Public  Modules[J]. Journal of Information Security Research,  2024, 10(10): 952-957.
+[17] 付爱英，熊宇峰，曾勍炜. 同态加密下用户隐私数据
+传输的安全保护方法[J]. 吉林大学学报（理学版）， 2025，63（2）：573-579. 
+Fu Aiying, Xiong Yufeng, Zeng Qingwei. Security  Protection Method for User Privacy Data Transmission  under Homomorphic Encryption[J]. Journal of Jilin  University (Science Edition), 2025, 63(2): 573-579.
+16
+[18] 杨帆，张鹏，王展，等. 基于在网计算加速的拜占庭容错
+算法[J]. 计算机研究与发展，2021，58（1）：164-177.  Yang Fan, Zhang Peng, Wang Zhan, et al. Accelerating  Byzantine Fault Tolerance with In-Network Computing[J].  Journal of Computer Research and Development, 2021,  58(1): 164-177.
+[19] 郝旭龙，刘明曦，董国芳. 基于同态加密的智能电网
+多维数据聚合方案[J]. 计算机工程与设计，2023，44（4）：984-990. 
+Hao Xulong, Liu Mingxi, Dong Guofang. Smart Grid  Multi-Dimensional Data Aggregation Scheme Based on  Homomorphic Encryption[J]. Computer Engineering and  Design, 2023, 44(4): 984-990.
+[20] 李莉，杜慧娜，李涛. 基于群签名与属性加密的区块
+链可监管隐私保护方案[J]. 计算机工程，2022，48（6）：132-138. 
+Li Li, Du Huina, Li Tao. Blockchain Supervisable Privacy  Protection Scheme Based on Group Signature and Attribute  Encryption[J]. Computer Engineering, 2022, 48(6): 132-138.
+[21] 李为，冯伟，秦宇，等. 基于动态完整性度量的机密计
+算运行时监控方案[J]. 计算机研究与发展，2024，61（10）：2482-2500. 
+Li Wei, Feng Wei, Qin Yu, et al. Scheme of Runtime  Monitoring in Confidential Computing with Dynamic  Integrity Measurement[J]. Journal of Computer Research  and Development, 2024, 61(10): 2482-2500.
+[22] 谢晴晴，董凡. 轻量级区块链技术综述[J]. 软件学报，
+2023，34（1）：33-49. 
+Xie Qingqing, Dong Fan. Survey on Lightweight  Blockchain Technology[J]. Journal of Software, 2023,  34(1): 33-49.
+[23] 谢勇，孙传恒，罗娜，等. 面向物联网的改进拜占庭容
+错共识算法[J]. 计算机工程与设计，2025，46（2）： 360-367.
+Xie Yong, Sun Chuanheng, Luo Na, et al. Improved  Byzantine Fault-Tolerant Consensus Algorithm for Internet  of Things[J]. Computer Engineering and Design, 2025,  46(2): 360-367.
+（收稿日期：2025-12-22）（修回日期：2026-01-26）
+铁路通信信号工程技术(RSCE)  2026年2月
+

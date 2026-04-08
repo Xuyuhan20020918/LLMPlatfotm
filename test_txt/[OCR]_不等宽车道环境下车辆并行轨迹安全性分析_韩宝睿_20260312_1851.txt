@@ -1,0 +1,418 @@
+2026-03-12 18:51:52
+
+≦ 1 ≧
+交通运输
+9e CN -43A
+系统工程与信息 HRRNLOFTRINPUTOTK
+SISTENS INGINTERING ANG INFCMATION TECINOLOGY
+交通运输系统工程与信息 
+Journal of Transportation Systems Engineering and Information Technology  ISSN 1009-6744,CN 11-4520/U 
+   
+ 
+ 
+《交通运输系统工程与信息》网络首发论文   
+题目：  作者： 
+收稿日期： 
+网络首发日期：  引用格式： 
+       
+ 
+nki中国知網
+不等宽车道环境下车辆并行轨迹安全性分析 
+韩宝睿，范佳祺，纪宇轩，王方旭，赵顗，朱震军 
+2025-02-24  2026-03-04 
+韩宝睿，范佳祺，纪宇轩，王方旭，赵顗，朱震军．不等宽车道环境下车辆
+并行轨迹安全性分析[J/OL]．交通运输系统工程与信息.  https://link.cnki.net/urlid/11.4520.U.20260304.1014.006 
+ 
+网络首发：在编辑部工作流程中，稿件从录用到出版要经历录用定稿、排版定稿、整期汇编定稿等阶
+段。录用定稿指内容已经确定，且通过同行评议、主编终审同意刊用的稿件。排版定稿指录用定稿按照期刊特定版式（包括网络呈现版式）排版后的稿件，可暂不确定出版年、卷、期和页码。整期汇编定稿指出版年、卷、期、页码均已确定的印刷或数字出版的整期汇编稿件。录用定稿网络首发稿件内容必须符合《出版管理条例》和《期刊出版管理规定》的有关规定；学术研究成果具有创新性、科学性和先进性，符合编辑部对刊文的录用要求，不存在学术不端行为及其他侵权行为；稿件内容应基本符合国家有关书刊编辑、出版的技术标准，正确使用和统一规范语言文字、符号、数字、外文字母、法定计量单位及地图标注等。为确保录用定稿网络首发的严肃性，录用定稿一经发布，不得修改论文题目、作者、机构名称和学术内容，只可基于编辑规范进行少量文字的修改。 
+出版确认：纸质期刊编辑部通过与《中国学术期刊（光盘版）》电子杂志社有限公司签约，在《中国学术期刊（网络版）》出版传播平台上创办与纸质期刊内容一致的网络版，以单篇或整期出版形式，在印刷出版之前刊发论文的录用定稿、排版定稿、整期汇编定稿。因为《中国学术期刊（网络版）》是国家新闻出版广电总局批准的网络连续型出版物（ISSN 2096-4188，CN 11-6037/Z），所以签约期刊的网络版上网络首
+发论文视为正式出版。   
+
+≦ 2 ≧
+网络首发时间：2026-03-04 16:02:09       网络首发地址：https://link.cnki.net/urlid/11.4520.U.20260304.1014.006
+不等宽车道环境下车辆并行轨迹安全性分析 
+韩宝睿，范佳祺，纪宇轩，王方旭，赵顗，朱震军
+（南京林业大学 汽车与交通工程学院，江苏 南京 210037） 
+* 
+摘要：为明晰不等宽车道组合环境下车辆并行驾驶安全性，并探索其横断面优化设计，本文设计了不同宽度组合（3.5m、3.25m、3.0m 内车道）的模拟驾驶试验，提出了一种基于信号波形分析的驾驶安全性评价框架，将采集的车辆横向摆动轨迹与驾驶人心率数据视为非平稳信号，运用小波多级分解、希尔伯特包络谱及正交匹配追踪（OMP）方法，从频域特性和信号构成角度，定量揭示了不同侧向压力下的车辆运动特征与驾驶人风险感知规律。研究结果表明：（1）随着车道宽度缩窄，测试车与小型车并行时，测试车横向摆动波形出现频率降低、幅值增大的变化趋势，驾驶稳定性提升；与大型车并行时，测试车摆动频谱向着多频率、低功率的趋势变化，驾驶紧张感增强；（2）驾驶人心率变化相较于驾驶场景（尤其是与大型车并行）存在显著的“滞后效应”，表明仅依赖生理信号评估瞬时风险存在局限；（3）将轨迹波形分解出5 级不同频率波形，发现d3 波形与驾驶人心理紧张程度之间具有较为显著的相关性，可做为驾驶特征频谱。研究为车辆驾驶安全远程监控提
+供了新的思路和视角。   
+关键词：公路运输；驾驶行为；不等宽车道；并行轨迹；小波分解 
+                 文献标志码：A   
+Safety Analysis of Parallel Vehicle Trajectories in Unequal 
+width Lane Environments 
+HAN Baorui, FAN Jiaqi, JI Yuxuan, WANG Fangxu, ZHAO Yi, ZHU Zhenjun* （College of Automobile and Traffic Engineering, Nanjing Forestry University, Nanjing 210037, China）  Abstract: To clarify the safety characteristics of parallel driving under unequal lane-width  combinations and to explore their implications for cross-sectional design optimization, this study  conducted a series of driving simulation experiments with different lane-width configurations, in  which the inner lane widths were set to 3.5 m, 3.25 m, and 3.0 m, respectively. A signal 
+waveform–based framework for driving safety evaluation was proposed, in which vehicle lateral  oscillation trajectories and drivers’ heart rate data were treated as non-stationary signals. By 
+applying multilevel wavelet decomposition, Hilbert envelope spectrum analysis, and orthogonal  matching pursuit (OMP), the vehicle motion characteristics and drivers’ risk perception patterns  under varying levels of lateral pressure were quantitatively revealed from both frequency-domain  features and signal composition perspectives. The results indicate that: (1) as lane width decreases,  when driving in parallel with passenger cars, the test vehicle exhibits a trend of reduced oscillation  frequency and increased oscillation amplitude, accompanied by improved driving stability; when                                                          
+收稿日期：2025-02-24             修回日期：2026-01-14          录用日期：2026-02-05  基金项目：国家自然科学基金/ National Natural Science Foundation of China（62303228）。 
+作者简介：韩宝睿（1973—），男，山东安丘人，副教授，博士。 *通信作者：zhuzhenjun@njfu.edu.cn  引用格式：韩宝睿 ，范佳祺，纪宇轩，等. 不等宽车道环境下车辆并行轨迹安全性分析[J]. 交通运输系统
+工程与信息, 2026, 26(2): 00-00. [HAN B R, FAN J Q, JI Y X, et al. Safety Analysis of Parallel Vehicle  Trajectories in Unequal width Lane Environments[J]. Journal of Transportation Systems Engineering and  Information Technology, 2026, 26(2): 00-00.] 
+
+≦ 3 ≧
+driving in parallel with large vehicles, the oscillation spectrum of the test vehicle shifts toward  multi-frequency and low-power characteristics, reflecting increased driving tension; (2) drivers’  heart rate responses show a significant “lag effect” relative to driving scenarios, particularly in  interactions with large vehicles, suggesting that reliance on physiological signals alone has 
+limitations in assessing instantaneous risk; and (3) by decomposing the trajectory signal into five  frequency bands, the d3 component shows a relatively significant association with drivers’ 
+psychological tension level, indicating its potential as a driving characteristic spectrum. This study 
+offers a new perspective for remote monitoring of driving safety.    
+Key words: highway transportation；driving behavior；unequal width lane；parallel 
+trajectory；wavelet decomposition  0 引言 
+近年来，随着智慧交通建设的深入，车道精细化管控需求愈发突出。通过全息感知交通流状态，以及车路协同设施动态控制车道级交通流在各车道的车型分布、速度与密度，以达到提前消除交通拥堵隐患、降低行车风险的目标。传统路段交通流管控方法多局限于纵向速度与间距调节，其效果有限。当前利用发光可变标线等新技术可以实现车道宽度和数量在路段上动态变化，可实现不同车型分道管理或消除移动瓶颈，这也是提升道路时空资源利用率的重要趋势。 
+现行公路与城市道路路线设计规范面向固定等宽车道的横断面模式，对于远期车道功能调整与智慧道路建设还缺乏基础性研究。不等宽车道组合形式改变了车辆行驶的旁侧净空与并行环境，其产生的侧向压迫对驾驶人风险感知及操作稳定性的影响机制尚不清晰，尤其是旁侧交通为大型货车队列（未来自动驾驶常见场景）时可能带来墙壁效应，产生安全隐患，因此有必要对非等宽车道的交通流横向交互作用进一步开展研究。 
+既有研究已证实车道宽度对交通流特性和驾驶行为具有显著影响。在车道窄化影响方面， WEN 等[1]发现窄车道对车速具有约束作用，表明合理设置车道宽度有利于提高驾驶安全性； HAN 等[2]研究发现超窄车道（2.8m）平均车速显著降低且更稳定，且存在交错跟驰现象； HAN 等[3]通过模拟驾驶试验和实地观测，收集了不同宽度车道上的轮迹分布数据，发现在有对向车辆驶来和较狭窄的车道宽度上，车辆横向偏移增大。而较宽的车道赋予驾驶人更高的期望车速[4]，但多基于等宽车道或单一窄路段场景，而在不同宽度车道并存条件下，车辆因车道宽度差异可能产生的速度分化、并行干扰及其对驾驶安全感和行驶稳定性的影响仍缺乏系统研究。 
+车辆行驶过程中的侧向约束主要源于道路设施的几何空间与旁侧动态交通流的共同作用。WAN 等[5]发现隧道侧向净宽显著影响车速与横向位置，窄净宽诱导车辆减速并向车道中心偏移，且入口段驾驶员对侧向压迫的反应更为剧烈；林国涛等[6]通过回归分析研究高速公路左侧侧向余宽对驾驶行为的影响，发现余宽增加显著减小横向偏移并提升车速。针对车辆并行场景，研究聚焦于车型构成与运行速度产生的侧向压迫，MA 等[7]利用贝叶斯生存分析与二维代理安全指标（ACT）研究卡车编队与旁车的侧向交互，发现卡车位置及车头时距显著影响侧向风险；LIN 等[8]基于模拟驾驶实验，分析了驾驶员在超越自动驾驶卡车编队时的并行行驶特征，结果显示编队卡车数量增加会促使驾驶员保持更大的横向间距。 BUDHKAR 等[9]分析弱车道纪律混行交通中的横向交互行为，发现横向间距随交互车辆平均速度呈显著变化，且同类车辆对的横向净距小于异类车辆对。 
+车辆行驶稳定性来自于纵向和横向两个维度，驾驶稳定性越高，车辆行驶过程就越安全[10]，而车辆横向摆动可作为反映驾驶平稳性的关键指标[11]。车辆轨迹的变化来自于驾驶人
+
+≦ 4 ≧
+的操作，其摆动的幅度和轨迹包含有驾驶信息，若能提取出轨迹信息，也可从新的角度解读车辆以及驾驶人的状态。徐进等[12]进行实车试验，通过车辆横向摆动行为发现了车辆在立交匝道上的运动偏好特征；DING 等[13]收集车辆轨迹数据，选取车辆横向摆动摆幅和波长两个指标，对比不同车型、车道位置和车速条件下轨迹摆动的异同，结果发现小型车横向摆动最为复杂，速度是影响车辆摆动的重要因素；庄稼丰等[14]分析高速公路直线段车辆轨迹摆动特征，发现行驶速度是影响轨迹摆动的主导因素，并基于摆动幅度与安全余量提出了小客车专用车道宽度的推荐值。 
+综合分析上述研究，现有研究多基于横向偏移量或摆动统计特征分析侧向约束对驾驶行为的影响，而车辆横向摆动本质上是一类非平稳信号，其波形结构中可能蕴含驾驶操作与风险感知的动态信息，此外，在并行和超车时，不等宽车道组合上车辆行驶环境差异对驾驶行为和心理的影响与普通行车环境有较大不同，需要进一步解析其风险来源和构成。 
+该研究假设车辆行驶时的横向摆动轨迹是驾驶人决策实施路径的体现，而驾驶人心率变化能有效反映其在驾驶时的紧张程度，两者可以一定程度表达车辆的基本运动特征以及驾驶人主观感知风险。通过模拟驾驶试验收集不等宽车道组合并行场景下的上述数据，并将其视作一种波形信号，利用小波分解、希尔伯特包络谱和正交匹配追踪法，从物理波形的角度分析驾驶人在不等宽车道上的驾驶行为，找出与常规车道驾驶的差异。 
+1 试验方案设计  1.1 试验目的 
+本试验旨在探究不等宽车道组合背景下不同并行场景对驾驶安全性的影响，对比不同车道宽度约束和侧向并行车辆压力下驾驶行为变化，明晰不等宽车道组合对驾驶人驾驶操
+作以及心理负荷的影响，判断不等宽车道组合设置的合理性。  1.2 试验场景设计 
+本试验采用三自由度模拟驾驶平台，如图2 所示，该平台具有驾驶操作、三维仿真、车辆动力学系统和数据采集系统，具备与实车相近的驾驶体验。试验道路横断面参考双向四车道一级公路，根据《公路路线设计规范（JTG D20-2017）》，将外侧车道宽度设置为 3.5m。为适应小型车驾驶，将内侧车道设置为3.5m、3.25m、3m 三种宽度，探究其与常规车道组合的安全性。同时内侧车道左侧设有宽度为0.5m 路缘带，外侧车道右侧设有宽度为 1.5m 的路肩，道路横断面示意图如图1 所示。测试车车型设置为小型车且只在内侧车道行驶，根据已有窄车道车速研究经验[15]，将车道车速限定为60km/h，同时考虑不同车型并行影响，在外侧车道设置混合交通流，根据我国相同级别公路实际情况，将交通流大小设置为700veh/h/ln，小型车和大型车比例设置为7:3。通过设置较多大型车，模拟更为不利情况，测试驾驶人在安全压力下的驾驶行为。道路模拟效果图如图3 所示。驾驶人驾驶时会与旁侧车道车辆形成并行场景，如表1 所示。 
++1.5 3.5 × 3.25 +95 3.25 × 3.5 ±1.5
+05
+图1  3.25m/3.5m 宽-窄车道组合道路横断面示意图 
+Fig. 1 Cross-sectional diagram of the 3.25m/3.5m wide-narrow lane combination road 
+ 
+
+≦ 5 ≧
+是业林育大会
+通实批
+图2 三自由度模拟驾驶仪 
+Fig.2 Three degrees of freedom simulated pilot 
+图3 道路模拟效果图  Fig.3 Road simulation effect 
+表1 不同车道宽度组合下的车辆并行试验场景设置 
+Tab.1 Sets the vehicle parallel test scenarios under different lane width combinations 
+场景  A  B  C  D  E  F 
+内车道宽度(m) 
+3  3.25  3.5  3  3.25  3.5 
+外车道宽度(m) 
+    3.5m 
+并行车型 
+ 
+试验车-小型车 
+   
+试验车-大型车 
+ 
+为克服驾驶时间过短造成的驾驶员无法充分适应的问题，根据单程驾驶时间不短于 5min 来设置驾驶段，建立长度为5km 的试验路段。为避免道路线型与坡度对驾驶人驾驶产生影响，将道路线型设置为直线型，道路纵坡设置为0 度。驾驶人依次驾驶小型车在三
+种宽度场景下的内车道行驶。  1.3 试验对象 
+试验公开招募25 名具有中国驾驶执照的非职业驾驶人，驾驶里程均在3000 公里以上，身体各项机能正常满足试验条件。驾驶人共18 名男性，7 名女性；年龄范围为22~52 岁（平均值为33.4，标准差为3.4）；驾龄范围为4~27 年（平均值为11.9，标准差为
+2.3），所有驾驶员3 年内违章次数在2 次以内。  1.4 试验流程 
+在正式试验开始前，先进行10min 预试验，让驾驶人熟悉操作环境与驾驶流程。为测试行驶时旁侧车辆对驾驶人的干扰，驾驶过程中不允许换道。选择实时心率作为生理信号，采用无线生理模块对驾驶人心率进行采集。模拟驾驶仪实时记录试验车辆的横向摆动数据，一次横向摆动包括横摆幅值d、横摆时长T、横摆波长l 等参数，如图4 所示。试验结束后，试验记录人员观看驾驶录像回放，采用人工方法记录并行开始时间与结束时间，并据此对车辆并行数据进行截取。 
+行款力向
+ 
+图4 车辆横向摆动示意图  Fig.4 Lateral swing of the vehicle 
+对于车辆并行时刻的标定，如图5 所示。试验车a 在内车道，旁侧车b 在外车道。当
+
+≦ 6 ≧
+a 车头与b 车尾间距hab≤0 时，两车并行；当a 车尾与b 车头间距hba≥0 时，并行结束。以hab=0 和hba=0 时刻分别作为并行开始和结束，截取并行时段数据。 
+试验车辆a
+旁侧车辆b
+行驶方向
+图5 车辆并行状态识别示意图 
+旁侧车辆b
+Fig.5 Schematic diagram of vehicle parallel state recognition 
+2 数据采集与描述性统计分析   2.1 数据采集与筛选 
+试验车辆a
+ 
+为防止驾驶员在驾驶前期和后期存在操作失误，选取2000-3000m 距离段并行数据进行分析，根据人工记录的并行时间对并行轨迹数据进行截取，将存在缺失值、异常值、重复值的轨迹数据定义为无效数据进行剔除，共获得与小型车并行有效轨迹237 条，与大型车并行有效轨迹206 条。 
+鉴于多位驾驶人在同一试验场景进行试验，有必要对不同驾驶人之间的心率变化及车辆摆动数据差异性进行检验。考虑每位驾驶人基础心率不同，为更精确反映交通环境对驾驶心理影响，引入心率增长率指标以反映驾驶人心理变化。采用Kruskal-Wallis H 检验对心率增长率数据和车辆横向摆动数据进行分析，结果如表2 所示。 
+表2 同一场景下不同驾驶人心率增长率及车辆轨迹数据Kruskal-Wallis H 检验结果  Tab.2 Results of Kruskal-Wallis H test on driver heart rate growth rate and vehicle trajectory data 
+场景  A  B  C  D  E  F 
+并行状态 
+ 
+试验车-小型车 
+   
+试验车-大型车 
+ 
+车道宽度 
+3.5m  3.25m  3m  3.5m  3.25m  3m 
+心率增长率渐近显
+著性  0.000  0.000  0.000  0.000  0.000  0.000 
+车辆横向摆动值渐
+近显著性  0.071  0.042  0.082  0.091  0.066  0.073 
+检验结果显示，除场景B 外，其他场景车辆横向摆动值渐近显著性P＞0.05，同一场景下不同驾驶人的横摆数据无显著差异，驾驶行为表现出较强一致性。场景B 部分数据存在异常，因此采用Nemenyi 检验进行事后检验，剔除异常数据。同样，对六场景的车辆横向摆动值也采用Kruskal-Wallis H 检验，结果发现P＜0.05，不同场景的车辆轨迹数据存在显著差异，可进行下一步分析。 
+各场景下不同驾驶人心率增长率的渐近显著性P＜0.05，不同驾驶人心率变化存在显著性差异，进一步采用Bonferroni 法校正显著性水平的事后检验，对驾驶人心率变化数据进行两两对比检验，将具有显著差异的数据剔除，保留具有一致性的主体驾驶数据并将其进行平
+滑处理后用于后续分析。  2.2 描述性统计分析 
+试验车并行场景下其横向摆动统计量如表3 所示，与小型车并行时，随着车道宽度缩窄，试验车横摆摆幅均值略微减小、横摆波长略微增大，横摆摆幅的标准差逐渐减小，横摆波长标准差在3.25m 达到最大后逐渐减小，证实了窄车道对车辆轨迹的约束作用；试验车与
+
+≦ 7 ≧
+大型车并行时，试验车横摆摆幅均值在3.25m 达到最小值，而标准差则达到最大，横摆波长随着车道宽度的缩窄逐渐增大，离散程度有所降低。为直观展现车道宽度对车辆轨迹的约束作用，绘制车辆摆动幅值箱线图，如图6 所示。发现与小型车并行时，随着车道宽度的缩窄，车辆摆动幅值有所降低，与大型车并行时，对车道宽度对车辆摆动的约束作用不明显。 
+表3 并行场景下试验车横向摆动统计量 
+Tab.3 Lateral swing statistics of the test vehicle in parallel scenario 
+指标 
+车道宽度  并行场景  平均值/m  标准差/m  最大值/m  最小值/m 
+偏度  峰度 
+变异系数   
+0.8 0.6
+横向摆幅/m
+0.4 0.2 0.0
+横摆摆幅 
+3.5m  0.29  0.24  0.77  0.01  1.05  0.34  0.83 
+3.5m
+3.25m 
+3m 
+横摆波长 
+3.5m 
+3.25m 
+试验车-小型车并行 
+0.23  0.21  0.68  0.01  0.64 -0.50  0.91 
+0.21  0.21  0.47  0.01  1.24  2.15  1 
+3.25m
+115.3  41.6  206.6  57.4  0.76 -0.20  0.36 
+119.4  57.16  314.1  54.4  0.76 -0.20  0.49 
+ 10%~90%
+ 1.5IQR内的范围
+ 中位线  均值  异常值
+3.0m
+3m  126.4  49.7  276.6  58.5  1.41  2.07  0.42 
+1.0 0.8
+横向摆幅/m
+0.6 0.4 0.2 0.0
+横摆摆幅 
+3.5m  0.33  0.23  0.93  0.01  0.15 -0.45  0.69 
+3.5m
+3.25m 
+3m 
+横摆波长 
+3.25m 
+试验车-大型车并行 
+0.31  0.26  0.75  0.01  0.50  0.43  0.84 
+0.34  0.23  0.93  0.01  0.88  1.29  0.74 
+3.25m
+193.3  97.83  477.5  77.77  1.58  2.22  0.51 
+3.25m  199.4  81.66  450.2  107.9  1.58  3.40  0.42 
+ 10%~90%
+ 1.5IQR内的范围
+ 中位线  均值  异常值
+3.0m
+ 
+（a）测试车与小型车并行                          （b）测试车与大型车并行 
+图6 不同并行场景测试车辆横向摆幅箱线图 
+Fig.6 Lateral swing box diagram of vehicles in different parallel scenes 
+3 基于小波多级分解的信号分析方法 
+3m  202.7  80.3  423.4  91.1  0.99  1.20  0.40 
+ 
+车辆轨迹摆动原因来源于驾驶人校正行为以及车辆受到外部作用力，如横风、机械振动等综合构成，因此车辆摆动信息蕴含以上作用力信息。通过试验车运动位置参数绘制车辆横向摆动信号图，发现原始轨迹信号杂乱无章，无法观察车辆横向摆动的运动规律及变化特征。从信号频域特征和构成角度对比分析车辆横向摆动波形特征差异性，分析流程如图7 所示，包括（1）利用小波多级分解提取试验车横向摆动波形特征信号；（2）采用希尔伯特-包络谱分析特征信号频域特性；（3）利用正交匹配追踪对特征信号进行重构，观察信号组成情况。 
+
+≦ 8 ≧
+小波多级分解
+希尔伯特-包络谱分析
+正交匹配追踪
+3.1 小波多级分解 
+特征信号提取频域特性分析信号构成匹配
+图7 数据分析流程图  Fig.7 Data analysis flow chart 
+轨迹数据降噪波形频域幅值规律
+波形构成
+ 
+车辆在行驶过程中产生的横向摆动轨迹属于典型的非平稳信号，既包含整体趋势，又夹杂突发性的修正动作。传统的频域分析方法如傅里叶变换等，仅适用于平稳信号，难以处理非平稳信号，因此，本研究选用小波变换对车辆横向摆动信号进行分解与分析，以更全面揭示驾驶人在不同场景下的横向行为特征。小波多级分解是一种基于小波变换的信号分析方法，通过对信号进行多次迭代，将信号逐级分解为低频和高频分量，得到信号在不同尺度上的频率特征，其能在杂乱信号中提取有效信息。调用数学处理软件中的wavemenu 小波工具箱，选取Daubechies 小波作为基函数，并取小波序号N 值为4，对车辆横向摆动信号进行5 层小波分解，既能有效保留低频成分所反映的驾驶人主动操作与车辆整体行驶趋势，又能捕捉高频成分所包含的瞬时干扰与微小波动，同时避免过深分解导致的细节丢失与计算复杂度增加。 
+Decompositionatlevel5:s=a5+d5+d4+d3+d2+d1
+0.5-05 0.4
+as d
+d
+0.2-0.2 02
+-0.2 0.2
+01 0.1 0.02-0.02-0.04 0.01
+0.01
+w
+w
+100
+>
+wwwwwww
+w
+200
+300
+400
+500
+图8 对原始信号进行5 层小波分解 
+600
+Fig.8 Five-layer wavelet decomposition of the original signal 
+700
+ 
+d1、d2、d3、d4、d5 为小波分解后不同频率段所对应的细节信号，a5 为近似信号，d1、d2 信号十分杂乱且周期性变化不明显，无法得到较多有用信息，d3 相较于d4 和d5 噪声减少且具有明显周期性，因此选用d3 作为特征信号。 
+
+≦ 9 ≧
+3.2 希尔伯特-包络谱分析 
+希尔伯特-包络谱法主要用于分析非线性系统频谱。首先对车辆摆动和驾驶人心率特征信号进行傅里叶变换，将信号从时域转换为频域，得到频谱F(ω)。为满足希尔伯特变换对称性要求，将该频谱的正频率部分延拓到负频率部分，得到延拓后的频谱，对该频谱进行希尔伯特变换，得到频谱H(ω)，将H(ω)与F(ω)进行复数乘积，得到包络谱E(ω)。通过该谱能直观观察到不同频率成分下车辆横向摆动强度，进而识别出反应车辆驾驶状态的关键频率段。  3.3 正交匹配追踪 
+正交匹配追踪算法主要用于信号重构，应用于车辆横向摆动信号处理中，首先定义测量矩阵与观测信号，并初始化残差与已选列矩阵。随后在迭代过程中计算投影系数，选择最大投影系数的列，更新已选列矩阵与残差，直至达到迭代次数或残差阈值。最后利用记录的位置与计算的系数重构信号。此过程有助于提取车辆横向摆动信号的关键特征，实现行驶状态的精确监测。 
+4 不同并行场景驾驶状态分析  4.1 并行场景下试验车摆动波形分析 
+4.1.1 希尔伯特包络谱摆动波形频域对比分析 
+对车辆横向摆动信号进行小波分解，得到特征信号，利用希尔伯特-包络谱进行分析，得到车辆摆动频谱如图9 所示。测试车与小型车并行时，随着车道宽度缩窄，摆动向低频区域集中，并且低频特征对应的谱功率也逐渐增大，这说明车道缩窄使得车辆横向摆动距离增长，横摆波形频率降低，较大摆幅的短时摆动明显减少，轨迹波形趋于统一，驾驶操作更为稳定。当试验车与大型车并行时，频谱线向着多频率、低谱功率的趋势变化，低频摆动谱功率增加，说明驾驶人更为紧张，车辆轨迹出现“抖动”现象，这与我们直观感受一致，但3.25 米车道谱功率与3.5 米常规车道线几乎一致，说明3.25 米宽车道符合驾驶人正常驾驶需求。 
+ 3.50m宽度
+100 80
+谱功率
+60 40 20 0
+0
+20
+频率
+40
+  3.25m宽度   3.00m宽度
+60
+ 
+120 90
+谱功率
+60 30 0
+0
+20
+40
+频率
+（a）测试车与小型车并行                          （b）测试车与大型车并行 
+图9 不同并行场景测试车摆动波形频谱图 
+Fig.9 Spectrum diagram of oscillating waveform of the test vehicle in different parallel scenarios 
+4.1.2 正交匹配追踪摆动波形构成对比分析 
+ 3.50m宽度   3.25m宽度   3.00m宽度
+60
+对特征信号进行正交匹配追踪分析，得到车辆摆动波形原子构成占比如图10 所示。为较为全面的展示波形特性，选取dct、db4-lev5、wpsym4-lev5、sym4-lev5 四种原子作为原子库原子备选，其中dct 原子周期性显著且能量集中在低频部分。为方便表述，将该原子命名为α 原子。db4-lev5、wpsym4-lev5、sym4-lev5 均为不同小波基函数经5 层分解后得到的原子，将上述原子命名为β 原子，其具有较强的多尺度特性和非平稳性。 
+随着车道宽度的缩窄，试验车与小型车并行时，试验车横向摆动波形构成中β 原子占比逐渐降低，α 原子占比保持稳定，表明车辆驾驶稳定性有所增强，证实了窄车道对车辆摆动
+ 
+
+≦ 10 ≧
+o aso
+db4-levs
+de
+wpsym4-levs sym4-levs
+db4-levs
+det
+wpsymt-levs sym4·levs
+db4-evs
+asso
+dat
+sym4-levs
+的约束作用（图10（a）（c）（e））。在3.5m 宽度车道上与大型车并行时，试验车横向摆动波形仅有β 原子参与重构，车辆轨迹最为紊乱（如图10（b））。车道宽度缩窄至3.25m 时，α 原子参与信号重构，β 原子占比有所降低，车辆轨迹趋于稳定（图10（d））。宽度缩窄至3m 时，试验车横摆信号仍与3.25m 宽度场景保持类似特征，并未呈现进一步稳定趋势（图10（f））。 
+Signal characterization degree 02
+02 0.4 06
+（a）3.5m 场景测试车与小型车并行 
+05
+64 02 0.1
+-a.t
+Signal characterization degree
+-0.2-0.4 0.5
+（c）3.25m 场景测试车与小型车并行 
+03 0.4 02
+02 06 O
+（e）3m 场景测试车与小型车并行 
+Signal characterization degrcc
+     
+e oo
+eaistosoo
+db4-levs wpsym4-levs sym4.kevs
+（b）3.5m 场景测试车与大型车并行 
+dh4-lev5
+det
+wpsyra4-Jevs sym4-levs
+（d）3.25m 场景测试车与大型车并行 
+db4-levs
+o
+dc
+wpsym4-Jevs sym4-levs
+（f）3m 场景测试车与大型车并行 
+图10 不同并行场景测试车摆动波形构成图 
+Fig.10 Composition diagram of vehicle swing waveform in different parallel scenes 
+4.2 并行场景下驾驶人心率波形分析 
+4.2.1 希尔伯特-包络谱心率波形频域对比分析 
+驾驶人并行时段的心率波形进行小波分解，提取特征信号并进行希尔伯特-包络谱分析，得到不同场景驾驶人心率变化频谱如图11 所示。随着车道宽度缩窄，谱功率逐渐增大，说明驾驶人心率更容易出现大幅波动。在相同车道宽度条件下与大型车并行时，其心率谱功率大于与小型车并行时，说明与大型车并行时驾驶人心理更为紧张，并且大型车给驾驶人带来的压迫感远大于车道宽度给驾驶人带来的压迫感。 
+02 94
+12 0.8
+Signal characterizaton erce
+ 
+0.6
+Signal characterization degree 0.4
+0.2 02-0.4
+Signal 0.4
+04-0.6
+characterization degree
+ 
+ 
+
+≦ 11 ≧
+与大车并行
+与小车并行
+谱功率
+80000 60000 40000 20000
+0
+0
+2
+频率
+4
+ 3.50m宽度   3.25m宽度   3.00m宽度
+6
+谱功率  
+80000 60000 40000 20000
+0
+0
+2
+频率
+4
+（a）测试车与小型车并行                          （b）测试车与大型车并行 
+图11 不同并行场景驾驶人心率变化频谱图 
+Fig.11 Frequency spectrum of driver heart rate change in different parallel scenarios 
+4.2.2 心率波形时域分析 
+ 3.50m宽度   3.25m宽度   3.00m宽度
+为了分析驾驶人心率与并行状态之间的关系，选取一位驾驶人在不同宽度车道与不同车型并行时的心率变化情况绘制心率变化图，如图12 所示。当驾驶人在3m 和3.25m 宽度车道与大型车并行时，其心率变化未发现明显变化，但在并行结束后，其心率值急剧升高到达极大值点，随后快速下降，即驾驶人心率变化存在“滞后性”，驾驶人心率变化慢于驾驶场景变化，出现“后怕”现象。与小型车并行时，驾驶人心率变化特征无明显规律，并行结束后，其心率出现不同幅度下降，“后怕”现象不明显。当车道宽度缩窄为3m 时，驾驶人无论与何种车型并行后，其心率均存在不同程度增加。在较窄车道下，“后怕”现象更常发生。 
+心率变化
+可小车准
+（a）3.5m 场景  5 结论 
+与大车并行
+ 
+与大车并行
+与大车并行
+与大车并行
+小车
+（b）3.25m 场景 
+心率变化
+与大车并
+ 
+图12 驾驶人心率与并行状态关系图 
+Fig.12 Relationship between a driver's heart rate and parallel state 
+6
+与小车并行
+ 
+与大车并行
+（c）3m 场景 
+本研究测试了内侧车道在不同宽度下的轨迹表现，基于轨迹频谱分析与驾驶人心率数据分析发现： 
+（1）当试验车与小型车并行时，随着车道缩窄，车辆摆动波的高频段振动（机械振动/摆动）减弱，低频段振动（人为因素）增强，摆幅降低，表明驾驶横向稳定性有所提升。在以小型车为主的交通流条件下，缩窄车道至3m 宽依然可以在满足速度要求下保持安全性，但仍存在精神和肌肉紧张导致的机械微摆动。 
+（2）当试验车与大型车并行时，车道轨迹更为集中，车道缩窄导致轨迹波形频谱更为杂乱，存在人为“抖动”现象，说明驾驶人在旁侧有大型车行驶时较为紧张，但数据显示3.25m 车道与3.5m 常规车道波形与振幅一致，表明3.25m 宽度与常规车道无显著差异，能完全满
+心率变化小车开
+ 
+
+≦ 12 ≧
+足安全性要求。因此，外侧车道大型车占比较高时，由于3.25m 以下车道宽度对于车辆轨迹约束作用不明显，可将3.25m 宽度作为车道宽度影响临界点，宜采用3.25m+3.5m 车道组合形式，在保障安全性的同时进一步节约土地资源。 
+（3）采用小波分解、希尔伯特包络谱法对车辆轨迹摆动波和驾驶人心率变化波进行分析，轨迹波形频谱图能有效发现驾驶人心理与行为的变化特征。采用正交匹配追踪分析，α 原子占比反应轨迹稳定性，β 原子占比能显示轨迹的复杂程度，车道缩窄导致并行时驾驶人心率更容易出现大幅波动，心率变化更容易发生滞后现象，说明仅采用心率数据监测驾驶人及车辆安全无法及时准确发现风险，而车轮轨迹及方向盘转动频谱更加具有实时追踪效果。 
+需要说明的是本研究在模拟驾驶平台上开展，其模拟环境与真实环境不可避免的存在差异。但本研究着眼于驾驶人在不同旁侧车辆下的方向盘输出，当加入任务奖惩机制时，这种操作与真实情况基本一致，因而波形研究是有效的。 
+另一方面，由于不等宽车道组合会导致各车道交通流的速度不平衡以及跟驰行为变化，这也会引发交通流密度有不连续变化，从而可能导致现有理论通行能力和服务水平划分异于传统道路，后期可针对混合交通流背景下车型比例变化造成的跟驰模型差异性以及交通流密度波变化方式开展通行能力和交通流理论研究，结合驾驶行为数据建立宽窄组合车道通行能力与不等宽车道交通流模型。 
+最后，本研究初步探索了轨迹波形的分解结构，未来若从方向盘转动波形出发，分析不同驾驶人的驾驶特征，从而拟合类人驾驶模式，则可拓展出具有更可靠性的安全舒适型模型，为智能网联环境下的公路交通流监测和远程控制提供了新的思路和视角。 
+ 
+参考文献 
+[1] WEN H Y, Du Y X, Chen Z, et al. Analysis of factors contributing to the injury severity of 
+overloaded-truck-related crashes on mountainous highways in China[J]. International journal  of environmental research and public health, 2022, 19(7): 4244. 
+[2] HAN B R, SONG W L, KHANI A, et al. Stability and mechanism of speed distribution in ultra-
+narrow vehicle lane traffic flow[J].Proceedings of the Institution of Civil Engineers-Transport,  2023, 176(2): 88-97. 
+[3] HAN B R, ZHU R T, DONG R, et al. Research on vehicle driving characteristics in narrow 
+lanes based on different vehicle-following states[J]. Transportmetrica B: Transport Dynamics,  2023, 11(1): 938-957. 
+[4] WU K F K, LIN T. Investigating the effects of travel lane configuration and lane width on 
+traffic safety where powered-two-wheelers (PTWs) share with larger vehicles: A micro  perspective[J]. Accident Analysis & Prevention, 2022, 172: 106682. 
+[5] WAN L, ZHOU M, LIU G, et al. Interactive influence analysis of tunnel lateral clearance on 
+driving behavior using expressway field data[J]. Journal of advanced transportation, 2021,  2021(1): 5552099. 
+[6] 林国涛,杨学良,董从雷,等.基于车辆横向偏移的高速公路左侧侧向余宽及C 值确定
+[J/OL].中外公路,1-17[2026-01-08]. [LIN G T, YANG X L, DONG C L, et al. Left-side Lateral  Residual Width and C Value of Expressway Based on Vehicle Lateral Deviation[J/OL]. Journal  of China & Foreign Highway, 1-17[2026-01-08].] 
+[7] MA X X, XIANG M X, JIANG X G, et al. Bayesian survival analysis of interactions between 
+truck platoons and surrounding vehicles through a two-dimensional surrogate safety  measure[J]. Accident Analysis & Prevention, 2025, 213: 107945. 
+[8] LIN Z J, CHEN F, ÖZTÜRK İ, et al.Overtaking automated truck platoons: Effects of platoon 
+
+≦ 13 ≧
+organisations and traffic situation on driving behaviours of nearby manual vehicle  drivers[J].Transportation Research Part F: Psychology and Behaviour, 2025, 109:1208-1228. 
+[9] BUDHKAR A K, MAURYA A K. Characteristics of lateral vehicular interactions in 
+heterogeneous traffic with weak lane discipline[J]. Journal of Modern Transportation, 2017,  25(2): 74-89. 
+[10] 马永锋,喻铃华,陈淑燕,等.自然驾驶状态下重型工程车驾驶人驾驶稳定性分析[J].中国公
+路学报,2022,35(1):169-179. [MA Y F, YU L H, CHEN S Y, et al. Analysis of Driving-stability  Factors for Heavy-duty Truck Drivers Under Naturalistic Driving Conditions[J]. China Journal  of Highway and Transport, 2022, 35(1): 169-179.] 
+[11] 付锐, 张海伦, 刘文晓, 等. 驾驶人意图识别综述[J]. 长安大学学报( 自然科学
+版),2022,42(1):33-60. [FU R, ZHANG H L, LIU W X, et al. Review on Driver Intention  Recognition[J]. Journal of Chang'an University(Natural Science Edition), 2022, 42(1): 33-60.] 
+[12] 徐进,张玉,戴振华,等.人类自然驾驶状态下车辆轨迹摆动特性与车道宽度[J].汽车安全与
+节能学报,2022,13(4):718-728. [XU J, ZHANG Y, DAI Z H, et al. Vehicle trajectory oscillation  characteristics and lane width control under human natural driving conditions[J]. Journal of  Automotive Safety and Energy, 2022, 13(4): 718-728.] 
+[13] DING R, PAN C S, DAI Z H, et al. Lateral Oscillation Characteristics of Vehicle Trajectories 
+on the Straight Sections of Freeways[J]. Applied Sciences, 2022, 12(22): 11498. 
+[14] 庄稼丰,李正军,丁瑞,等.高速公路车辆轨迹摆动特征与小客车道宽度研究[J].交通运输系
+统工程与信息,2023,23(01):324-336. [ZHUANG J F, LI Z J, DING R, et al. Vehicles  Trajectory Oscillation Characteristics and Passenger Cars' Lane Width for Freeways[J]. Journal  of Transportation Systems Engineering and Information Technology, 2023,23(01):324-336.] 
+[15] 韩宝睿,宋婉璐,于晓妹,等.城市道路同向窄路段车速统计特性研究[J].武汉理工大学学报
+(交通科学与工程版),2020,44(05):818-822. [HAN B R, SONG W L, YU X M, et al. Study on  Statistical Characteristics of Vehicle Speed in Urban Narrow Road Section with the Same  Direction[J]. Journal of Wuhan University of Technology(Transportation Science & 
+Engineering), 2020, 44(05): 818-822.]   
+

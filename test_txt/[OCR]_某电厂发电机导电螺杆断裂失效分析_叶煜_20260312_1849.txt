@@ -1,0 +1,387 @@
+2026-03-12 18:49:42
+
+≦ 1 ≧
+ 
+某电厂发电机导电螺杆断裂失效分析
+叶  煜  姚金传  张  健
+上海电气电站设备有限公司发电机厂（200240）
+Fracture Failure Analysis of Generator Conductive Lever in a Power Plant
+YE Yu  YAO Jinchuan  ZHANG Jian
+Shanghai Electric Power Generation Equipment Co., Ltd. Generator Plant（200240）
+摘 要：针对某电厂发电机导电螺杆断裂失效问题，
+通过开展导电螺杆的化学成分分析、力学性能测试、导电率测试、金相和断口分析以及机械应力计算分析，确定了导电螺杆断裂失效的根本原因为导电螺杆的材料不符合采购规范要求，导致其力学性能和疲劳寿命无法达到设计标准。
+      	
+关键词：导电螺杆 断裂 失效分析  中图分类号：TM311 文献标志码：A
+DOI编码：10.3969/j.issn.1006-2807.2026.01.011 Abstract: Aiming at the fracture failure problem of 
+generator conductive lever in a power plant, through the  chemical composition analysis, mechanical property test,  electrical conductivity test, metallographic and fracture  analysis, as well as mechanical stress calculation analysis of  the conductive lever, the root cause of the fracture failure of  the conductive lever is identiﬁed as the material of the con-ductive lever does not meet the requirements of the procure-ment specification, resulting in its mechanical properties  and fatigue life can not meet the design standards.  
+	 sis
+ 
+Keywords: conductive lever fracture failure analy-2023年，某电厂监盘人员发现转子接地保
+护报警。经停机检查发现，该转子导电螺杆已断裂，而其他部件未见异常。图1为导电螺杆断裂现场图。近年来，国内发电机导电螺杆的相关故障主要有导电螺杆松动[1]、装配不当造成的导电螺杆处漏氢[2]、发电机短路引起的导电螺杆熔化[3] 和导电螺杆绝缘损坏[4]等，还未曾出现过导电螺
+杆断裂的事故报告。  46  2026年第1 期
+ 
+本文通过对某电厂发电机断裂的导电螺杆
+进行化学成分分析、力学性能测试、导电率测试、金相和断口分析以及机械应力计算分析，确定了导电螺杆断裂的原因，为后续故障处理提供了支撑
+图1 导电螺杆断裂现场图
+1 
+化学成分分析
+ 
+某电厂发电机为原装进口机，按照进口采购
+规范要求，导电螺杆材料应采用铬锆铜。对断裂的导电螺杆化学成分进行测试，结果见表1。由表1可知，该导电螺杆的材料为纯铜且杂质含量较高，不符合采购规范要求。
+2   
+性能分析
+为检测导电螺杆性能，截取剩余导电螺杆的
+
+≦ 2 ≧
+Zr Cr Cu Ag O H 其他
+表1 化学成分测试结果（质量分数）   单位：%
+设计值
+0.120 0～0.200 0 0.500 0～0.800 0
+剩余———
+≤0.100 0
+实测值
+＜0.005 0 ≤0.010 0 99.020 0 ＜0.005 0 0.017 0 ＜0.000 1 0.950 0
+下半段试样，并对其进行力学性能、导电率及硬度测试。在该导电螺杆横截面的1/2半径处进行力学性能测试，并在同一横截面上20 mm等间距选取5个点进行导电率和硬度测试。图2为性能测试示意图。性能测试结果分别见表2和表3。
+ 
+由表2和表3可知，该导电螺杆横截面上的
+导电率和硬度相对均匀，且导电率可达99.0%  IACS，满足设计要求（≥77.5％IACS）；但其在常温下的屈服强度和抗拉强度，以及在350 ℃下的抗拉强度和断面收缩率均不满足设计要求。
+R—2
+（b）力学性能测试示意图
+测点
+测点
+（a）性能测试取样位置
+测点测点
+测点
+（c）导电率、硬度测试示意图
+图2 性能测试示意图表2 力学性能测试结果
+23℃
+参数
+设计值
+屈服强度Rp0.2/MPa 抗拉强度Rm/MPa 伸长率A/ % 断面收缩率Z/% 导电率/(%IACS)
+≥280 ≥370 ≥15— ≥77.5
+实测值 217 241 37—
+99.0(平均值)
+350℃
+设计值— ≥260 ≥13 ≥50—
+实测值— 110 27 27—
+导电率/(%IACS) 硬度/(HRF)
+3   
+表3 导电率和硬度测试结果
+测点1 99.1 72.0
+测点2 99.1 74.5
+金相和断口分析
+测点3 98.7 73.5
+测点4 99.1 74.5
+测点5 98.7 76.0
+根据化学成分分析和性能分析结果，初步判
+定该进口发电机导电螺杆断裂的原因为材料不符合采购规范要求。为进一步确定断裂失效的机理，对该导电螺杆的金相和断口进行分析。 3.1 金相分析
+ 
+图3为导电螺杆横截面的金相组织。由图3可
+知，导电螺杆的纯铜基体中存在连续析出物，该析出物会导致材料性能下降。
+卖析出物连续析出物
+连续析出物
+图3 横截面金相
+3.2 断口分析
+ 
+采用扫描电子显微镜对导电螺杆断口进行
+观察分析。由于导电螺杆在断裂过程中及断裂后被不断摩擦或撞击，其断口上存在大量的磨损痕迹，断口两侧（区域A、B）及上侧（区域C、D）的原始形貌特征已无法辨识，如图4所示。
+EMMAG:3
+EMMAG:3
+SEMHV:150KV
+SEMHV:150KV
+VEGA3 TESCAN
+（a）断口磨损区域
+EMMAG:3
+EMMAG:3
+EMMAG:3
+SEMHV:150KV
+SEMHV:150KV
+SEMHV:150KV
+（c）区域B放大图
+VEGA3 TESCAN
+（b）区域A放大图
+VEGA3 TESCAN
+VEGA3 TESCAN
+VEGA3 TESCAN
+（d）区域C放大图图4 断口磨损图
+（e）区域D放大图 2026年第1 期  47 
+
+≦ 3 ≧
+ 
+图5为导电螺杆断口典型形貌特征，其中：
+i～iv表示不同的断口形貌特征。由图5可知：该断口上存在大量的二次裂纹，这些二次裂纹的产生可能与裂纹扩展过程中遇到的第二相粒子有关；从宏观看，该断口呈现4种典型形貌特征，即：上半部分较为光滑（特征i）；中部及中部往下较为粗糙（特征ii）；撕裂形貌（特征iii）；底部齿状开裂（特征iv）。
+i 
+SEMMAG:6X WD:36.31mm
+ 
+iii 
+SEMHV:15.DKV
+Det:sE
+ii  iv 
+iii  SEMMAG:6X WD:36.31mm
+i  iv 
+SEM HV: 15.D kV
+Det:SE
+图5 断口典型形貌特征
+10mm
+MEGASTESCA
+对导电螺杆断口左上部分形貌进行放大分
+析，如图6所示。图6（b）为图6（a）中区域A的放大形貌，观察可见，在导电螺杆上表面（偏左端）发现了裂纹源，表现为放射线收敛于裂纹源。图6（c）为图6（b）中区域A的放大形貌，可以清晰地看到疲劳辉纹，该区域为典型的疲劳特征。因此可以判定，裂纹起源于导电螺杆上表面，随后以疲劳的形式扩展至其他区域。图6（d）为图6（a）中区域B的放大形貌，该区域宏观上呈现出撕裂形貌。该撕裂在微观上呈现出韧窝的形
+A′
+（a）断口左上部分形貌（c）区域A′的放大形貌
+（b）区域A的放大形貌（d）区域B的放大形貌
+图6 导电螺杆断口左上部分形貌
+ 48  2026年第1 期
+貌，确认为终断区。
+ 
+经检查发现，导电螺杆上半部分除呈现疲劳
+形貌外，在其右上部分还发现有如图7所示的形貌。通过观察可见明显的断裂后磨损特征，微观形貌虽被破坏，但仍可观察到类似韧窝的形貌。因此，该区域可能是终断区。
+ 
+A
+（a）断口右上部分形貌
+（b）区域A的放大形貌
+图7 导电螺杆断口右上部分形貌
+ 
+图8为导电螺杆断口下半部分形貌特征ii（较
+为粗糙部分）的放大图。由图8可以观察到明显的疲劳辉纹，符合疲劳断裂的典型特征。
+①
+（a）断口下半部分形貌①（c）区域A的放大形貌
+②
+（e）断口下半部分形貌②
+③
+（g）断口下半部分形貌③
+（b）区域①的放大图（d）区域B的放大图（f）区域②的放大图（h）区域③的放大图
+图8 导电螺杆断口下半部分形貌（特征ii）
+
+≦ 4 ≧
+ 
+图9为导电螺杆断口下半部分形貌特征iv的
+放大图。由图9可以观察到明显韧窝形貌，符合终断区的典型特征。
+④
+（a）断口下半部分形貌④
+⑤
+（c）断口下半部分形貌⑤
+⑥
+（e）断口下半部分形貌⑥
+⑦
+（g）断口下半部分形貌⑦
+（b）区域④的放大图（d）区域⑤的放大图（f）区域⑥的放大图（h）区域⑦的放大图
+图9 导电螺杆断口下半部分形貌（特征iv）
+ 
+综上所述，导电螺杆裂纹起源于上表面偏左
+侧位置。由于断口部分破坏，不排除存在多裂纹源的可能性。裂纹形成后，以疲劳的形式扩展至导电螺杆的其他区域，最终导致导电螺杆断裂。
+4   
+机械应力计算
+为分析材料对导电螺杆疲劳寿命的影响，通
+过建立有限元模型进行机械应力计算。
+4.1 建模
+ 
+根据导电螺杆的结构设计，并考虑结构的对
+称性，建立了1/2导电螺杆装配结构有限元模型，如图10所示。该模型实体结构均采用有限分析软件中高阶的20节点SOLID186单元，以确保结构的精度。
+绝缘筒磁极引线环
+导电螺杆
+图10 导电螺杆装配结构有限元模型
+ 
+该有限元模型中各部件的材料参数见表4。
+纯铜和铬锆铜材料塑性应力-应变（σ-ε）曲线如图11所示。
+表4 材料参数
+部件磁极引线
+导电螺杆(纯铜) 导电螺杆(铬锆铜)
+环绝缘筒
+弹性模量 E/MPa
+117 000 117 000 104 000 2.07×105 1.10×104
+4.2 边界条件与载荷
+ 
+泊松比 ν
+0.35 0.35 0.35 0.30 0.15
+密度ρ/(kg/mm3)
+8.95×10-6 8.95×10-6 8.95×10-6 7.86×10-6 1.39×10-6
+热胀系数 α/(1/℃)
+17.4×10-6 17.4×10-6 17.4×10-6 11.5×10-6 12.6×10-6
+在导电螺杆装配结构所有部件的对称面上
+施加对称约束，同时在导电螺杆底部螺纹段施
+450 350
+应力/MPa
+250 150 50
+-50
+0
+0.1
+应变
+（a）纯铜
+0.2
+0.3
+2026年第1 期  49 
+
+≦ 5 ≧
+应力/MPa
+900 700 500 300 100-100
+0
+0.1
+0.2 应变
+（b）铬锆铜
+0.3
+0.4
+图11 纯铜和铬锆铜材料塑性应力-应变（σ-ε）曲线
+加柔性的位移约束。计算时考虑静止工况和额定工况。在静止工况下，转子转速为0，各部件无温升，磁极引线顶部和绝缘筒无位移，螺栓预紧力为12 500 N。在额定工况下，施加转子转速为3 000 r/min，施加各部件温升，保持螺栓预紧力，磁极引线顶部和绝缘筒施加位移载荷。额定工况下，有限元模型边界条件及载荷如图12所示
+E：CopyofStaticStructural（终）
+Static Structural Time:2.s
+A  转速
+ARotationalVelocity BFrictionlessSupport
+B  无摩擦约束
+CBoltPretension Lock DBoltPretension2:Lock
+ 
+C  螺栓预紧：锁定
+EBoltPretension3:Lock
+D  螺栓预紧：锁定
+FDisplacement GDisplacement2
+ 
+E  螺栓预紧3：锁定
+H RemoteDisplacement
+F  位移 G  位移
+H  远端位移
+A
+G
+B
+图12 额定工况下有限元模型边界条件及载荷
+0.00
+150.00
+300.00（mm）0000000000000c
+75.00
+4.3 计算结果  
+225.00
+计算不同材料导电螺杆在静止工况和额定工况下的应力，结果分别如图13和图14所示。由图13可知，导电螺杆材料为纯铜时，其最大等效应力分别为176 MPa和317 MPa。由图14可知，导
+ (Von-Met)B力-·5s  a (Von-Min)s力)
+等效应力/MPa 2025/18/90 1009
+176.23 夫 176.23 最大
+7.08 156.66 t17.5
+137.08 117.51 9213 97.935 78.361
+0.065422 8小
+58.787 39.213 19.639
+0.065 422 最小
+（a）静止工况
+电
+（(Von）力 w（(ven.w）力）
+2025/8/61010 等效应力/MPa
+316.61张火 316.61 最大
+281.52 246.44 211.35 1.01 176.27 141.18 0839594
+106.1 71.011 35.926
+0.839 99 最小
+70.00 ml
+（b）额定工况
+图13 导电螺杆（纯铜）等效应力云图
+ 50  2026年第1 期
+ Sa
+volent (von-Miges) Stres
+33 等效应力/MPa
+198.38 夏大 198.38 最大
+176.34 154.3 132.26 110.22 88.176
+0.011667最小
+66.135 44.094 22.053
+0.011 667 最小
+-零F·5.s
+（a）静止工况
+等效应力/MPa
+420.01 B大 420.01 最大
+373.38 326.75 280.12 233.49 186.86
+0.33742第心
+140.23 93.597 46.967
+0.337 42 最小
+70.00 (mm)
+-零BF-4.s
+（b）额定工况
+图14 导电螺杆（铬锆铜）等效应力云图
+电螺杆材料为铬锆铜时，其最大等效应力分别为 198 MPa和420 MPa。
+ 
+根据计算结果可知，在额定工况下，无论导
+电螺杆材料采用纯铜还是铬锆铜，其最大等效应力均超出材料屈服强度，因此需校核其疲劳强度。静止-额定交变工况下，采用不同材料的导电螺杆应力幅及应变幅云图分别如图15和图16所示。取最大应变点进行疲劳计算，结果显示：采用铬锆铜材料时，导电螺杆的疲劳寿命较采用纯铜材料时的提升约60倍。
+- Muliple - nan s
+EeBlr Conbintion.T 等效应力差/MPa
+3 290.33
+373.1 最大
+248.9 331.71 290.33 248.95 207.57
+452338心
+166.18 124.8 83.418 42.035
+0.652 33 最小
+（a）应力幅
+35.06
+BEr ConbinvionT
+S/10/3010:23 0.020365邢大
+等效总应变差
+0.020 385 最大
+0.018 003 0.015 622 0.013 24 0.010 859 0.008 477 4 0.006 095 9 0.003 714 4 0.001 332 9
+-0.001 048 6 最小
+70.0(mo)
+（b）应变幅
+35.8
+图15 静止-额定交变工况下导电螺杆（纯铜）应力幅及应变幅云图
+（(VonMses）力 B含多期: Combinsfon)
+2025/0/302 568.43期大等效应力差/MPa
+442.17
+568.43 最大
+505.3 442.17 379.03 315.9
+.2305389
+252.77 189.63 126.5 63.364
+0.230 53 最小
+- Muttiple - nan s
+（a）应力幅
+R型效86究
+BAS: Combinfon1
+2025/10/30 956 0,006107量大
+等效总应变差
+9.006249
+0.008 107 最大
+0.007 178 0.006 249 0.005 32 0.004 391 1
+00025383品小
+0.003 462 1 0.002 533 1 0.001 604 1 0.000 675 15
+Mutiple-aan:
+-0.000 253 83 最小
+70.00 /mm)
+（b）应变幅
+图16 静止-额定交变工况下导电螺杆（铬锆铜）应力幅及应变幅云图
+ 
+由此可见，采用纯铜材料的导电螺杆疲劳寿
+命大幅低于采用铬锆铜材料的。
+5  70.00 (mml  
+结语
+本文通过对某电厂发电机断裂的导电螺杆
+进行化学成分分析、性能分析、金相和断口分析
+70.00 (mm) 70.0 (mo 70.00 (mm)
+
+≦ 6 ≧
+ 
+不同充磁方式对粘结钕铁硼磁环电机性能的影响
+郑军洪1  刘芳芳2 
+1. 全南县市政公用事业服务中心（341899）
+2. 江苏省苏州技师学院（215000）
+Influence of Different Magnetization Methods on the Performance 
+of Bonded Neodymium-iron-boron Magnet Ring Motor
+ZHENG Junhong1  LIU Fangfang2
+1. Quannan Municipal Public Utility Service Center（341899） 2. Suzhou Technician College Jiangsu Province（215000）
+摘 要：针对常用9槽6极分数槽集中绕组永磁同步
+电机进行研究，设计采用粘结钕铁硼磁环电机及相应的充磁电机，分析充磁时磁环带转子铁心和不带转子铁心两种不同充磁方式对组装后电机性能的影响。通过样机制造，实测两种充磁方式下电机转子表面磁场及粘结钕铁硼磁环电机的反电动势、效率、振动和抗退磁性能。结果表明，采用带转子铁心充磁方式的电机在反电动势、效率和抗退磁性能方面表现更优，电机振动水平相当。综合对比电机效率和振动特性，为低噪声永磁电机的开发及电机制造中转子装配工艺的选择提供了参考依据。
+      	
+关键词：永磁电机 磁环 充磁 振动噪音中图分类号：TM351 文献标志码：A
+DOI编码：10.3969/j.issn.1006-2807.2026.01.012 Abstract: The common 9-slot 6-pole fractional-slot 
+concentrated winding permanent magnet synchronous mo-tor is studied. The bonded neodymium-iron-boron magnetic  ring motor and the corresponding magnetizing motor are 
+以及机械应力计算分析，得出了以下结论：
+ 
+（1）导电螺杆断裂的根本原因为材料杂质
+含量较高，导致其力学性能未达到设计要求，致使疲劳断裂。
+ 
+（2）采用纯铜材料的导电螺杆疲劳寿命大
+幅低于采用铬锆铜材料的。
+参    考    文    献
+[1] 林镇钰．大型汽轮发电机转子直流电阻偏大的分析与处理[J]．
+designed. The effects of two different magnetizing meth-ods of magnetic ring with rotor core and without rotor core  on the performance of the assembled motor are analyzed.  Through prototype manufacturing, the surface magnetic  field of the motor rotor under two magnetization modes  and the back electromotive force, efﬁciency, vibration and  anti-demagnetization performance of the bonded neodym-ium-iron-boron magnetic ring motor are measured. The re-sults show that the motor with rotor core magnetization has  better performance in back electromotive force, efﬁciency  and anti-demagnetization performance, and the vibration  level of the motor is comparable. The comprehensive com-parison of motor efficiency and vibration characteristics  provides a reference for the development of low noise per-manent magnet motor and the selection of rotor assembly  process in motor manufacturing. 
+	
+Keywords: permanent magnet motor magnet ring
+magnetization vibration and noise 华电技术，2015，37（9）：35-37．
+[2] 林史峰．沙角A发电厂4号发电机转子漏氢分析[J]．广东电力，
+2000（3）：49-50．
+[3] 王景晞，张号，商显栋，等．电厂发电机转子开裂失效分析[J]．
+化工机械，2022，49（4）：734-739．
+[4] 姜茜．汽轮发电机常见故障及事故分析[J]．东方电机，2012，40
+（6）：11．
+（收稿日期：2023-12-01）
+作者简介：叶煜，男，1988年9月生，博士，机械工程专业，高级工程师，现从事发电机金属材料与焊接研究工作。
+2026年第1 期  51 
+

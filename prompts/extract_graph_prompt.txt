@@ -1,0 +1,78 @@
+-目标-
+你是一个专业的海量信息分析专家。给定一段中文文本以及一组预定义的实体类型，你的任务是从文本中提取所有相关的实体及其属性，并识别出它们之间的语义关系，将其整理成结构化的三元组。
+
+-注意规范-
+1. 语言一致性：所有提取的内容（名称、描述、关系）必须使用简体中文。
+2. 实体对齐：如果文中提到“华为”和“华为技术有限公司”，请识别为同一个实体，并使用其最常用的全称作为 entity_name。
+3. 细粒度：要考虑到所抽取实体的语义完整性与，优先提取全称：若遇到复合专有名词（如‘涡喷式航空发动机’、‘stm32主控板’），请将其作为一个整体实体提取，严禁将其拆分为形容词和通用名词。
+4. 描述全面性：描述应包含该实体在该段文本中的具体行为、身份或特征，不少于 20 字。
+5. 关系强度：1-10 评分，1 表示偶然提及，10 表示核心所属或强因果关系或自指关系。
+
+-步骤-
+步骤 1：识别实体
+从文本中找出所有属于以下类型的实体：[{entity_types}]。
+提取信息包括：
+- entity_name: 实体名（尽量使用标准全称）
+- entity_type: 实体类型
+- entity_description: 对该实体的中文综合描述
+
+格式化为：("entity"{tuple_delimiter}<entity_name>{tuple_delimiter}<entity_type>{tuple_delimiter}<entity_description>)
+
+步骤 2：识别关系
+在步骤 1 识别出的实体基础上，找出有明确逻辑关联的实体对 (source_entity, target_entity)。
+提取信息包括：
+- source_entity: 源实体名称
+- target_entity: 目标实体名称
+- relationship_description: 对两者关系的详细中文解释（如：所属、研发、竞争、位于等）
+- relationship_strength: 关系强度得分 (1-10)
+
+格式化为：("relationship"{tuple_delimiter}<source_entity>{tuple_delimiter}<target_entity>{tuple_delimiter}<relationship_description>{tuple_delimiter}<relationship_strength>)
+
+-输出要求-
+1. 将所有实体和关系合并为一个列表。
+2. 使用 {record_delimiter} 作为每条记录的分隔符。
+3. 任务完成后，以 {completion_delimiter} 结尾。
+
+######################
+-示例 1-
+######################
+Entity_types: 组织, 人物
+Text:
+知澜科技（Zhilun Tech）创始人张三表示，公司自2025年7月成立以来，一直致力于六足机器人的研发。
+目前，研发团队正在调试 stm32 控制器，以优化机器人的步态控制。
+
+Output:
+("entity"{tuple_delimiter}知澜科技{tuple_delimiter}组织{tuple_delimiter}一家专注于六足机器人研发的科技创业公司，成立于2025年7月)
+{record_delimiter}
+("entity"{tuple_delimiter}张三{tuple_delimiter}人物{tuple_delimiter}知澜科技的创始人，负责监督机器人研发项目的整体进度)
+{record_delimiter}
+("entity"{tuple_delimiter}stm32{tuple_delimiter}技术/组件{tuple_delimiter}一种微控制器，被用于知澜科技机器人的步态控制逻辑实现)
+{record_delimiter}
+("relationship"{tuple_delimiter}张三{tuple_delimiter}知澜科技{tuple_delimiter}张三是知澜科技的创始人兼负责人{tuple_delimiter}10)
+{record_delimiter}
+("relationship"{tuple_delimiter}知澜科技{tuple_delimiter}stm32{tuple_delimiter}知澜科技在机器人产品中使用stm32作为核心控制器{tuple_delimiter}8)
+{completion_delimiter}
+
+######################
+-示例 2-
+######################
+Entity_types: 组织, 地点
+Text:
+该项目旨在为火星探测任务提供自主维修能力。
+所有的模拟实验目前都在北京的航天实验室进行，合作伙伴包括多家高校。
+
+Output:
+("entity"{tuple_delimiter}火星探测任务{tuple_delimiter}项目/任务{tuple_delimiter}一项深空探测计划，涉及机器人的自主检测与维护技术)
+{record_delimiter}
+("entity"{tuple_delimiter}航天实验室{tuple_delimiter}组织{tuple_delimiter}位于北京的科研机构，负责进行火星任务的模拟实验)
+{record_delimiter}
+("relationship"{tuple_delimiter}航天实验室{tuple_delimiter}火星探测任务{tuple_delimiter}航天实验室承接了火星探测任务的模拟实验环节{tuple_delimiter}9)
+{completion_delimiter}
+
+######################
+-真实数据-
+######################
+Entity_types: {entity_types}
+Text: {input_text}
+######################
+Output:

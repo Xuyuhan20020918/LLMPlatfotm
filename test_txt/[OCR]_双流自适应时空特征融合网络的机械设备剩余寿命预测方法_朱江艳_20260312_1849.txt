@@ -1,0 +1,635 @@
+2026-03-12 18:49:17
+
+≦ 1 ≧
+上中
+电子测量与仪器
+学报 DANZICELIANGYUYIOIXUEBAO JOURNALOFELECTRONIC
+MEASUREMENT AND INSTRUMENTATION
+中国电子学会主办 ChincseIitateef Bccunic
+电子测量与仪器学报 
+Journal of Electronic Measurement and Instrumentation  ISSN 1000-7105,CN 11-2488/TN 
+   
+ 
+ 
+《电子测量与仪器学报》网络首发论文   
+题目：  作者： 
+网络首发日期：  引用格式： 
+       
+ 
+nki中国知網
+双流自适应时空特征融合网络的机械设备剩余寿命预测方法 
+朱江艳，马军，吴建德，熊新  2026-03-04 
+朱江艳，马军，吴建德，熊新．双流自适应时空特征融合网络的机械设备剩余寿命预测方法[J/OL]．电子测量与仪器学报. 
+https://link.cnki.net/urlid/11.2488.TN.20260303.1547.002   
+网络首发：在编辑部工作流程中，稿件从录用到出版要经历录用定稿、排版定稿、整期汇编定稿等阶
+段。录用定稿指内容已经确定，且通过同行评议、主编终审同意刊用的稿件。排版定稿指录用定稿按照期刊特定版式（包括网络呈现版式）排版后的稿件，可暂不确定出版年、卷、期和页码。整期汇编定稿指出版年、卷、期、页码均已确定的印刷或数字出版的整期汇编稿件。录用定稿网络首发稿件内容必须符合《出版管理条例》和《期刊出版管理规定》的有关规定；学术研究成果具有创新性、科学性和先进性，符合编辑部对刊文的录用要求，不存在学术不端行为及其他侵权行为；稿件内容应基本符合国家有关书刊编辑、出版的技术标准，正确使用和统一规范语言文字、符号、数字、外文字母、法定计量单位及地图标注等。为确保录用定稿网络首发的严肃性，录用定稿一经发布，不得修改论文题目、作者、机构名称和学术内容，只可基于编辑规范进行少量文字的修改。 
+出版确认：纸质期刊编辑部通过与《中国学术期刊（光盘版）》电子杂志社有限公司签约，在《中国学术期刊（网络版）》出版传播平台上创办与纸质期刊内容一致的网络版，以单篇或整期出版形式，在印刷出版之前刊发论文的录用定稿、排版定稿、整期汇编定稿。因为《中国学术期刊（网络版）》是国家新闻出版广电总局批准的网络连续型出版物（ISSN 2096-4188，CN 11-6037/Z），所以签约期刊的网络版上网络首
+发论文视为正式出版。   
+
+≦ 2 ≧
+网络首发时间：2026-03-04 08:29:37       网络首发地址：https://link.cnki.net/urlid/11.2488.TN.20260303.1547.002
+双流自适应时空特征融合网络的机械设备
+剩余寿命预测方法
+朱江艳
+1
+马军
+1，2
+吴建德
+3
+熊新
+1，2
+（1.昆明理工大学信息工程与自动化学院，昆明650500；2.云南省先进装备智能控制及应用国际联
+合实验室，昆明650500；3. 云南大学现代工学院，云南昆明650500；）
+摘要：复杂系统的状态监测数据是多个传感器采集的多源时空信息，为了充分利用时间退化特征和测量变量间的空间关联信息，提出了基于双流结构的自适应时空特征融合神经网络（Temporal-Spatial Feature Fusion Neural Network, TSTFNN），通过并行的时间流和空间流结构分别提取时间依赖特征和空间关联特征。具体而言，设计了卷积自注意机制，以弥补传统点积自注意力忽略时间序列连续性的缺点，使模型更好地捕捉时间序列的连续性和细节变化。同时，应用多尺度卷积神经网络挖掘不同测量变量之间的空间关联特征，提升模型的全局感知能力。在特征融合阶段，引入自适应加权机制，实现时间和空间特征的动态融合。为了优化模型的预测效果，构建了由约束均方误差损失和特征平衡损失组成的联合损失函数，来增强时空特征的协同学习能力。最后，基于NASA 的C-MAPSS 基准数据集的实验结果表明，所提方法在多源数据RUL 预测精度方面优于多种SOTA 模型。
+关键字：剩余寿命预测；时空特征融合；卷积自注意；多尺度卷积神经网络；自适应加权；
+中图分类号：V229+.2；TH133.33；TP183
+文献标识码：A
+Dual-Stream Adaptive Temporal-Spatial Feature Fusion Network for
+Remaining Useful Life Prediction of Mechanical Equipment
+Jiangyan Zhu1,
+Jun Ma1，2,
+Jiande Wu3 , Xin Xiong1,2
+(1. Faculty of Information Engineering and Automation, Kunming University of Science and
+Technology, Kunming 650500, China; 2. Yunnan International Joint Laboratory of Intelligent Control and Application for Advanced Equipment, Kunming 650500, China; 3. School of Engineering, Yunnan
+University, Kunming, 650500, China.)
+Abstract: In complex systems, condition monitoring data consist of multi-source spatiotemporal information collected from multiple sensors. To effectively capture temporal degradation patterns and spatial correlations among measured variables, we propose an adaptive Temporal-Spatial Feature Fusion Neural Network (TSTFNN) based on a dual-stream structure. This framework incorporates parallel temporal and spatial streams to extract temporal dependencies and spatial correlations separately. To overcome the limitations of traditional dot-product self-attention, which often neglects time-series continuity, a convolutional self-attention mechanism is implemented, enhancing the capacity of model to capture sequential continuity and subtle temporal variations. A multi-scale convolutional neural network further extracts spatial correlation features across variables, improving global perception capabilities. During feature fusion, an adaptive weighting mechanism enables dynamic integration of temporal and spatial features. To optimize predictive performance, a joint loss function, combining constrained mean squared error (MSE) and feature balance loss, is introduced, facilitating the collaborative learning of temporal and spatial features. Finally, experimental results based on NASA's C-MAPSS benchmark dataset demonstrate that the proposed method outperforms various state-of-the-art (SOTA) models in terms of
+基金项目：国家自然科学基金资助项目(U23A20329，62563018)；云南省基础研究计划项目(202401AW070014)；云南省“兴滇英才支持计划’产业创新人才专项(yfgrc202402)
+
+≦ 3 ≧
+multi-source data RUL prediction accuracy.
+Key words: Residual life prediction; Spatial-temporal feature fusion; Convolutional self-attention; Multi-scale
+CNN; Adaptive weighting; 0 引言
+作为智能工业的重要组成部分，预测与健康管理(Prognostics and Health Management, PHM)对于确保设备运行的安全性和可靠性具有重要意义[1-3]。作为PHM的一项关键任务，准确预测设备的剩余使用寿命（Remaining Useful Life, RUL）对于实际应用过程中的维护决策具有重要意义[4-7]。
+在机械运行和维护策略不断演变的过程中，随着传感器和数据获取手段的发展，状态监测数据的类型和数量大幅增加。除振动信号外，声音、电压、电流、温度、力和功率等信号也越来越多地用于机械状态的诊断分析。这些多源数据为设备的剩余使用寿命提供了丰富的信息来源。然而，复杂机械系统内部各子系统之间普遍存在显著的空间相关性，且该相关性会随工况、载荷及外部环境的变化而动态演化[8-11]。同时，传感器测量的时间序列具有强时间依赖性，且随时间和环境变化。因此，在多源监测数据背景下， RUL预测不仅是一个传统的时间序列建模问题，更需要深入挖掘不同测量变量之间的相互依赖关系，从而将其建模任务拓展为一个融合时间依赖与变量间关联的时空特征预测问题[12]。
+针对上述需求，已有大量研究致力于基于时空特征的RUL预测方法探索。早期研究多采用串行结构对时空特征进行建模，即先提取空间或变量相关特征，再对时间依赖性进行建模。例如，Tian[13]等通过构建空间相关性注意力衡量不同变量在不同时间数据中的重要性，再应用时间注意力增强长短期记忆（Long Short Term Memory, LSTM）在时间维度上的信息提取能力。Wang[14]等应用两个卷积神经网络来学习每个序列的时间和空间特征。Kong[12] 等采用空间图神经网络（Graph Neural Networks，GNN）融合设备的空间特征和结构信息，提出改进的注意力机制融合时间特征。Peng[15]等采用LSTM和一维卷积神经网络（Convolutional Neural Network, CNN）与全连接层的组合，同时提取时间和空间特征。Zhao[16] 等提出名为 CBLSTM的卷积双向长短记忆网络来提取时空特征，实现刀具磨损预测。尽管上述方法在一定程度上提升了预测性能，但串行建模方式本身仍存在局限：一方面，特征在分阶段处理过程中可能发生信息衰减，难以充分挖掘时间与空间特征之间的互补关系；另一方面，该类方法对特征提取顺序高度敏感，
+在面对多传感器数据复杂、动态依赖关系时灵活性不足。因此，如何构建更有效的时空信息融合模型，增强时间和空间特征的互补性，提高多传感器数据的综合利用效率，仍然是RUL预测研究中亟待解决的问题。
+相比串行结构，并行双流架构在时空间特征的提取和融合上具备显著优势，避免了串行结构中可能出现的信息丢失和特征次序依赖问题。双流结构最早由Simonyan[17]于 2014年首次提出，并应用于人体动作识别，将模型分为空间和时间流来分别处理特征信息。此后，并行架构在许多领域中得到了广泛应用，包括人体动作识别[18, 19]、图像分割[20]、图像去雾[21]、语音识别[22]等。在PHM领域，双流结构也展现出了极大的潜力， Wang[14]等设计了并行卷积神经网络，同步挖掘多变量传感器信号中的空间相关性和时间依赖性来实现RUL预测。He[23]等通过多核 CNN和长短期记忆神经网络的并行模块构建了时空融合模型，并用于风力发电机故障诊断。Gao[24]，Zhang[25]等将双流结构与自注意力机制结合，平衡数据中时间和空间特征的贡献度，实现了更高效的特征提取和融合。 Zhu[26]等基于双流结构应用CNN-Transformer 模型来提取监测序列中的时间-空间特征，提升了模型对复杂数据的表征能力。尽管上述方法在缓解串行结构不足方面取得了一定进展，但仍面临两方面挑战：（1 ）标准 Transformer的自注意力机制通过点积计算查询和键之间的相似度，未能充分考虑时间序列中时间点之间的连续性，难以有效提取细粒度的局部特征模式[27, 28]。（2）在RUL预测任务中，多传感器监测数据的时空相关性是随设备运行状态和外部环境的变化而不断变化，固定的特征融合策略忽略了不同测量变量在时间和空间维度上相互作用的动态变化。
+针对上述问题，提出一种结合双流结构与改进自注意力机制的剩余寿命预测方法。分别提取时间和空间特征，并设计自适应加权机制动态调整融合权重以适应数据的动态变化，实现时空信息的深度耦合。本文的主要贡献如下：
+（1）提出了一种双流自适应时空信息融合架构。采用双流结构分别提取时间和空间特征，并通过自适应加权机制实现时间空间特征动态融合，增强了模型对复杂时空依赖关系的捕捉能力。
+（2）融合卷积和注意力机制，设计卷积
+
+≦ 4 ≧
+注意力，增强模型对时间序列细粒度特征的提取。
+（3）构建了基于门控机制的自适应时空特征融合策略。针对设备的运行状态和传感器数据的时空变化特征，动态调整两类特征的权重，使得模型能够根据任务需求智能地分配不同特征的贡献，并引入了特征平衡损
+失函数，提高特征融合的有效性。 1 多源传感历史数据描述
+针对多源传感监测的随机退化设备，假设设备上安装了�个传感器，每个传感器记录一个一维时间序列（如振动、温度等特征）。设各时间序列均包含�个时间步，则第�个传
+�，将所有传感
+感器在时刻�的观测值表示为��
+器在时刻�获取的特征组成特征向量
+，进而可将传感器在�
+个时间步内的历史监测数据表示为矩阵
+。
+�同时包含时间维度与传感器空间维度
+矩阵��
+的变化关系，具体如图1所示，用于表征设备在整个运行过程中的多源退化特征。RUL预测任务即基于传感器在�个时间步内的监测
+�，估计设备在当前时刻的剩余寿命记
+数据��
+为�(�)，可以表述为：
+�)
+��= �(��
+S1 S2
+T T2
+时空特征提取层
+X, Si S2
+X
+Sn
+.
+Sn
+Position encoding
+(1)
+空间特征提取
+Multi-Scale CNN
+S
+L-I
+时间特征提取
+ci
+2
+S Ci
+ 2
+T 
+--1 CT
+---4-
+S
+2 T
+CT
+图1 时间维度数据XT与空间维度数据XS示意图 Fig.1 Diagram of time dimension XT and space
+dimension data XS
+2 基于TSTFNN 的预测模型
+为充分挖掘监测数据中的空间和时间相关特征，构建了基于双流结构的自适应时空特征融合神经网络（Temporal-Spatial Feature Fusion Neural Network, TSTFNN），具体结构如图2 所示。该网络框架主要由时空特征提取模块、时空特征融合模块和RUL 预测模块构成。
+2.1 时空特征提取模块
+为了充分利用监测数据中的时间和空间信息特征，设计了一个双通道特征提取层，应用并行的空间特征提取层和时间特征提取层来捕获不同传感器和时间步长的权重特征。其中时间特征提取层主要由卷积自注意力 Transformer 构成，空间特征提取层主要由多尺度CNN 构成。
+Feed forword
+Multi-Head Attention Softmax
+Feed forword
+Ft
+图2 基于TSTFNN模型的RUL预测框架
+时空特征融合
+O
+Fig.2 RUL prediction framework based on TSTFNN model
+1）基于卷积自注意力Transformer 的时间特征学习
+在标准Transformer 的自注意力层中[29]，多头自注意力子层通过线性投影将时间维度
+数据XT同时转换为不同的查询矩阵
+阵
+和值矩阵
+。其中，
+RUL预测，键矩为注
+意力头数。然后，应用缩放点积注意力计算输出向量：
+
+≦ 5 ≧
+�ℎ= ����������ℎ, �ℎ, �ℎ
+�ℎ�ℎ
+= �������(
+然后，将
+��)�ℎ
+(2)
+连接并再进行线性
+投影，得到多头注意力的输出。
+�����ℎ���= ������(�1, �2, �3)��
+(3)
+然而，自注意力层中查询和键之间的相似性是根据它们的点值计算的，没有充分利用局部上下文，如图3(a)所示。按照信号中的采样点（红点）来计算相似度则会造成信号点周围的趋势信息遗漏，忽略了各样本点之间的关系。
+受文献[30]的启发，本文提出构建卷积自注意机制，以解决传统点积自注意力机制在处理时间序列数据时忽视连续性的问题，从而更有效地捕捉时间序列中的细粒度特征和
+局部变化。
+�ƴ ℎ= ����(�) �ƴ ℎ= ����(�)
+(4)(5)
+通过使用因果卷积，建立起时间序列中各样本点之间的关系，在self-attention 中局部信息，从而提高预测准确性。其中，当 K=1 时，卷积自注意力将退化为规范自注意力，因此可以将其视为一种泛化模型。在本文中，使用式（6）和（7）所示的方法来实现位置编码。其中pos 表示位置信息，i 表示嵌入特征向量的维度。
+2� ����
+= sin
+2�+1 = cos ( ����
+Linear Linear Linear Conyk Convk Conv1
+Q =XWQ =xw
+V
+Q
+=Xwv
+=Conv(x)
+k =Conv(x)
+=x wv V
+图3 标准自注意力和卷积自注意力的对比
+Fig.3 Comparison of standard and convolutional self-attention
+2）基于多尺度CNN 的空间特征学习
+MaxPool
+Layer
+Normalization
+Cony 1×1
+Layer
+Normalization
+Cony1x3
+Xs
+Layer
+Normalization
+Cony1x7
+图4 多尺度CNN 的架构
+Fig.4 Multi-scale CNN architecture
+CNN 具有很强的局部特征捕获能力，可以根据内核的大小提取不同的特征，较小的
+���
+2�
+��
+10000
+���
+2�
+��
+10000 Multi-Head-Attention Multi-Head-Attention
+)
+(6)(7)
+卷积核可以有效地保留细粒度信息，较大的卷积核能捕获到整体特征。本文为了挖掘多传感器监测数据中更深层次的退化特征并提取变量之间的耦合关系，设计了多尺度卷积层来捕获不同传感器变量之间的空间相关性。其结构如图4 所示。应用三个具有不同卷积核大小的分支来提取不同尺度的特征，其中卷积核为1*1 的分支旨在保留数据中最原始的信息，并应用残差连接来加速网络的训练。
+空间多尺度特征提取主要基于卷积和池化操作来实现。卷积层使用窗口长度为k 的卷积内核（也称为过滤器）对空间维度数据
+执行特征提取。并在整个输入空间上移动卷积核来对局部区域执行卷积操作，直到遍
+
+≦ 6 ≧
+历所有输入空间，并获得相应的特征图，其
+过程如图5 所示。输出特征
+可以表示为：
+��= �(����:�+�−1 + �)
+(8)
+表示滤波器向量，b 表示
+其中，
+偏置项，
+信号
+是从第i 个变量开始的输入
+的k 长度子信号。
+是非线性激活
+函数，在本研究中选择线性整流单元
+(ReLU)
+作为非线性激活函
+数，防止梯度消失，加速模型收敛。
+输出标量
+可以看作是过滤器对相应子
+信号的激活。将过滤器从开始变量滑动到结束变量，其中第j 个滤波器的特征可以表示为：
+��= [�1, �2, ⋯��−�+1]
+(9)
+之后，卷积层生成的特征图进一步经过池化层，从而提取最重要的位置不变特征。提取到的空间特征为：
+��= �������(�)
+(10)
+图5 基于多尺度CNN的多尺度空间特征提取 Fig.5 Multi-scale spatial feature extraction based on
+multi-scale CNN
+2.2 时空特征融合
+本文采用自适应加权机制，根据输入特征动态调整时间和空间特征的融合比例，使得两种特征能够在不同情况下有效地贡献特
+征。空间特征
+和时间特征
+通过式（11）的计算来实现特征融合：
+�= ���+ (1 −�)��
+其中动态权重
+由自适应权重函数
+根据时间和空间特征生成：
+�= �(��, ��)(12)
+自适应权重函数实现：
+(11)
+采用前馈神经网络
+���, ��= �(�∙��; ��+ �)
+其中，
+是sigmoid 激活函数，
+可学习的权重矩阵，b 是偏置，
+(13) 是
+表示特征
+的拼接操作。通过训练，自适应加权机制能
+够学习到不同输入场景下的
+，实现更灵活
+的时空特征融合。 2.3 RUL 预测层
+考虑到退化特征与RUL之间复杂的非线性映射关系，本文引入前馈层来有效地整合
+融合后的特征
+以嵌入这些非线性退化特征。
+为了进一步提高模型的收敛性能，采用高斯误差线性单元(Gaussian error linear unit, GeLU) 作为前馈层的激活函数。最终，RUL预测值可以表示为：
+���= ����(���(���∙�+ ���)) �ො= �������( �∙���+ �)
+其中，
+(14)(15)
+表示前馈网络的权重参数，
+表示前馈网络的偏置，应用sigmoid函数将模型的输出限定在0到1之间，由于在数据预处理阶段，RUL标签采用统一的截断策略，将健康阶段的最大剩余寿命固定为125，并利用该最大值对RUL进行归一化处理，使其缩放至[0,1]范围。因此，在反归一化时需将模型输出乘以125，以将预测结果映射回真实的
+RUL数值范围。 2.4 损失函数设计
+在本节中，根据剩余寿命预测任务的特点和时空特征融合需求开发了一种联合损失函数来训练所提出的TSTFNN网络。首先，结合工业实践，RUL预测中应避免预测值大于实际值的情况，为解决这个问题，在[26]中提出了约束MSE（Constrain the MSE, CMSE）损失函数，加大对预测值大于真实值情况的惩罚，来引导模型在关键误差方向上进行优化。CMSE损失函数的表达式为：
+����(�, �ො)����=
+1
+2� �
+�(�−�ො)2
+σ �=1
+� σ
+2�
+�=1
++
+(���(�ො−�)
+(16)
+其次，为了防止自适应权重机制过度依赖某一类特征，引入了特征平衡损失函数约
+束时间特征和空间特征的权重
+，确保
+不过
+于偏向0 或1，促进时间特征和空间特征的均衡利用。
+����(�, �ො)���= (�∙(1 −�))
+(17)
+最终的损失函数为CMSE 损失函数与特征平衡损失函数结合得到的联合损失函数。
+�= ��������+ �������
+3 案例研究与分析 3.1 数据说明
+(18)
+本研究中使用的C-MAPSS 数据集是 NASA通过商业模块化航空航天推进系统模拟生成的涡扇发动机退化数据[31]，以模拟发
+
+≦ 7 ≧
+动机在不同运行条件和故障模式下的退化轨迹。如图6所示，建模对象主要为发动机气路部分。它由4个具有不同故障模式和操作条件的子数据集组成，如表1 所示。FD002 和 FD004 数据集具有更复杂的操作条件和故障模式，RUL更难预测。每个数据集都包含一个训练集和一个测试集，训练集包含整个运行到失效过程中每个时间步的数据。且每个数据集都包含21维传感器数据。
+图6 涡扇发动机简化图
+Fig. 6. Simplified diagram of a turbofan engine
+表1 C-MAPSS数据集的描述
+Table.1 Description of the C-MAPSS dataset
+子数据集 FD001 FD002 FD003 FD004
+训练集 100 260 100 249
+3.2 数据预处理
+s1 s2 s_3 s_4 s5 s6 s7 s8 s9 s_10 s_11 s_12 s_13 s_14 s_15 s_16 s_17 s_18 s_19 s_20 s_21
+2
+s
+S
+3 s
+4 s
+5 s
+6
+s
+s
+8 s
+测试集 100 259 100 248
+9 S
+0 S
+S
+2 S
+3
+操作条件
+1 6 1 6
+4 S
+5 S
+6 S
+S
+8 S
+9 S
+图7 传感器序列自相关图
+故障模式
+1 1 2 2
+1.00 0.75 0.50 0.25 0.00-0.25-0.50-0.75
+2 S
+2 S
+Fig.7 Sensor sequence autocorrelation map
+所用数据集中包含21维传感器数据，但其中某些传感器数据样本不随时间变化，或者传感器数据与其他传感器数据不相关。因此，需要对传感器进行初步筛选。本文通过计算传感器数据之间的相关性来进行传感器筛选，结果如图7 所示。由图7可以看出，传感器1、5、6、10、16、18和19无法表征发动机的退化过程，予以剔除，仅使用剩余14 个传感器的数据进行后续RUL 预测。为减小数据单位和尺度差异对RUL预测性能的影响，采用最小-最大缩放方法对不同传感器数据进行归一化处理。为了捕获不同时间数据点之
+间的依赖关系，应用滑动窗口处理将顺序数据转换为时间窗口数据。实验表明，FD001 和FD003数据集上的时间窗口长度为30时， FD002和FD004数据集上时间窗口长度为40时
+模型的性能最好。 3.3 评估指标
+为了评估模型的有效性，本文采用均方根误差（RMSE）和评分函数（Score）两个常用指标客观评价所提TSTFNN模型的预测性能。
+1)RMSE :RMSE是回归任务中常用的评估指标之一，表示为：
+����=
+1 �
+�(�−�ො)2
+σ �=1
+(19)
+2)Score：是2008年预测与管理（PHM08）数据挑战赛中提出作为RUL预测领域评估指标，并已被研究人员广泛使用[32-34]。两种评价指标之间的差异如图8所示。与RMSE相比， Score对延迟预测的惩罚比提前预测更严重。 Score表示为：
+� σ
+�����=
+�=1
+exp −
+�exp
+σ �=1
+�ො−�
+13 −1 , ����ෝ< �
+(20)
+�ො−�
+10 −1 , ����ෝ> �
+其中N表示测试样本的总量，�表示真实RUL 值，�ො表示预测值。
+150
+m/ S neieA
+100 50
+50
+error
+yalue
+Score RMSE
+50
+图8 Score函数和RMSE的图形表示
+Fig.8 Graphical representation of the Score function
+and RMSE
+3.4 模型参数设置
+引入网格搜索方法获取模型的超参数，以增强RUL预测性能。在训练过程中应用了 Adam优化器，在编码层应用了dropout，值设置为0.2。学习率设置为0.001，批大小设置为 256。训练过程设置为最多100个epoch。表2 列出了所提方法的超参数。
+表2 模型超参数
+Table.2 Hyperparameters of the proposed method
+层
+空间特征提取层时间特征提取层
+结构
+Multi-CNN
+ConvTransformer
+3.5 主要结果与分析
+参数
+Kernel_size =1,3,7 Stride=1
+Self-attention heads=6 Encoder blocks N=2 Kernel_size=7
+
+≦ 8 ≧
+1) CMSE 损失函数惩罚系数
+对模型性能的影响
+图9 CMSE 损失函数惩罚系数
+对模型性能的影响
+Fig.9 Impact of CMSE loss function penalty coefficient
+为进一步探究CMSE中惩罚系数对模型性能的影响，本文设计了惩罚系数灵敏度分析实验。在固定其他超参数的前提下，调整的取值，通过在多个数据集上比较模型在预测精度与约束合规性两方面的表现，分析对损失函数优化过程及模型鲁棒性的影响。
+当
+时，约束损失函数的惩罚项为零，损
+失函数由MSE 函数与特征平衡损失函数（Lossreg）的组成。本文在四个C-MAPSS子数据集（FD001、FD002、FD003、FD004）上进行对比实验。具体地，在保持其他超参
+数不变的情况下，选取多组不同的
+（
+值
+）分别训练
+模型，并评估其在RUL预测任务中的表现。
+图9展示了不同惩罚系数
+在四个数据集上的
+预测结果。从图9可以看出，在这四个数据集中，惩罚系数对RUL预测性能的影响有所不同，合适的惩罚系数能够有效提升模型的预测性能，使得RMSE和Score的值最小。因
+on model performance
+此，为了使模型到达最佳预测效果，本文在
+FD001数据中设置数据集中设置
+。
+，FD002，FD003，FD004数据集中设置
+2) 本文所提方法的实验结果与分析
+图10展示了所提模型在四个数据集上的预测RUL值与实际RUL值及误差。通过图10 中的对比，可以发现TSTFNN模型表现出较高的预测精度和优异的测试性能，模型预测结果与发动机的真实RUL基本一致。从图中可以看出FD002和FD003数据集的中值预测误差基本为0，FD001和FD004数据集的中值预测误差接近于0。FD001和FD003具有更集中的预测误差分布，因此其RMSE低于其他两个子数据集。虽然FD002和FD004数据集的误差分布上下界存在显著差异，但总体分布中没有异常值，表明TSTFNN模型具有优异的预测稳定性。总的来说，通过比较TSTFNN 模型预测结果与真实RUL的误差，证明了 TSTFNN具有优异的预测性能。
+
+≦ 9 ≧
+140 120 100
+60 40 20 0 0
+140 120 100 80 60 40 20
+0
+Actual
+Prediction
+20
+Actual Prediction
+20
+40
+60
+test engine number
+FD001
+40
+60
+test engine number
+FD003
+80 80
+100 100
+D
+40 -30-20 -10 0-10-20-30-
+50 -40-30 -20 10 0-10-20 --30 -
+J0..1 卤
+0
+140 120 100 几80 60 40 20 0 0
+160 140 120 100
+R
+80 60 40 20 0 0
+Actual
+Prediction
+50 Actual
+Prediction
+50
+100
+150
+test engine number
+FD002
+100
+150
+test engine number
+FD004
+图10 测试集中预测RUL与实际RUL的比较
+Fig.10 Comparison of predicted RUL and actual RUL in the test set
+3) 与最新方法的比较
+在本节中，为验证所提出的TSTFNN的有效性和优越性，我们将其实验结果与几种先进方法进行了比较，包括：1）未同时考虑时间和空间特征的方法：ELSTMNN[35] 、 DCNN[34]、DSAN[36]、BiGRU-TSAM[2]；2）采用串联方式同时考虑时间和空间特征的方法：STFA[12]、SCTA-LSTM[13]、STRUL[14]。表3和表4展示了基准数据集C-MAPSS的实验对比结果。结果表明，所提出的TSTFNN在整体性能上优于其他方法。在工况较为简单
+200 200
+250 250
+607 40-20-
+7-20--40-60-
+60-40-20-0 20--40--60-
+的FD001数据集上，尽管STFA模型的RMSE 最低，但TSTFNN在Score值上降低了3.28%。在复杂工况的FD002数据集上，TSTFNN的 RMSE至少降低了2.76%，而在Score值上对比同时考虑时间和空间特征的方法至少降低了 19.27%。此外，同时考虑时间和空间特征的方法在整体性能上优于未同时考虑这两类特征的方法。综上所述，TSTFNN模型在四个数据集中都展示出了最佳的预测精度，证明了所提框架的优越性。
+表3 所提方法与最新方法的RMSE比较
+Table.3 RMSE comparison between the proposed method and the state of the art method
+Model
+ELSTMNN 2020[35]
+DCNN[34]2018 DSAN[36]2022
+BiGRU-TSAM[2]2022 STFA[12]
+SCTA-LSTM[13]2023
+STRUL[14]2023 TSTFNN
+FD001 18.22 12.61 13.40 12.56 11.35 12.10 12.85 11.62
+FD002
+— 22.36 22.06 18.94 19.17 19.43 19.24 18.64
+RMSE
+FD003 23.21 12.64 15.12 12.45 11.64 13.39 13.74 11.57
+表4 所提方法与最新方法的Score比较
+FD004
+— 23.31 21.03 20.47 21.41 21.50 22.344 19.89
+Table.4 Score comparison between the proposed method and the state of the art method
+Model
+ELSTMNN[35] 2020
+DCNN[34]2018 DSAN[36]2022
+BiGRU-TSAM[2]2022 STFA[12]
+SCTA-LSTM[13]2023
+STRUL[14]2023 TSTFNN
+FD001 571 273.7 242 213.35 194.44 226 224 188.07
+FD002—
+10412 2869 2264.13 2493.09 1492 1950 1204.46
+Score
+FD003 839 284.2 497 232.86 224.53 227 252 198.32
+FD004—
+12466 2677 3610.34 2760.13 3392 3080 2287.78
+
+≦ 10 ≧
+3.6.消融实验
+为了验证卷积自注意和双流结构在多元信号特征提取方面的优势，分别对卷积自注
+意和双流结构设计了消融实验。 1) 卷积自注意的消融研究
+（1）Convolution self-attention 卷积核大小分析
+本实验中，对提出的卷积自注意力机制进行消融研究。在保持模型其他参数不变的情况下研究了卷积自注意力在不同核大小k∈{1,3,5,7}下模型的性能，其中，k=1时，卷积
+自注意退化为标准自注意，即Transformer模型。结果如表5所示，核大小为k∈{3,5,7}的卷积Transformer模型在RMSE和Score方面略好于标准自注意。卷积核k越大，模型的性能越好，尤其在多故障数据集FD002和FD004中的体现更明显。在FD004数据集上，k=1的模型（Transformer模型）相比k=7的模型Score 降低了13.72%。这得益于卷积的加入使得更多的局部上下文信息用于更精确的实现查询-键的匹配。
+表5 不同k 值得模型性能
+Table.5 Model performance for different values of k
+k 1 3 5 7
+RMSE 13.13 12.84 12.22 11.62
+FD001
+Score 210.53 205.94 197.78 188.07
+RMSE 20.53 19.87 19.21 18.64
+FD002
+Score 1091.16 1025.42 1003.34 1204.46
+（2）self-attention 与卷积自注意力的可视化分析
+为了更直观的分析卷积自注意与标准自注意在捕获信息方面的差异，本文在FD004 数据集中分别对self-attention和卷积自注意力的注意力矩阵进行可视化，其结果如图11所
+o 9
+0246810121416182022242628
+(a) self-attention的attention-score
+0.038 0.037 0.036 0.035 0.034 0.033 0.032 0.031 0.030
+RMSE 13.22 12.55 12.03 11.57
+FD003
+Score 245.33 222.08 218.43 211.54
+RMSE 23.05 21.54 20.25 19.89
+FD004
+Score 2651.87 2531.18 2381.51 2287.78
+示。self-attention倾向于将注意力集中在部分序列上，导致另一部分序列的关注度较低。相较之下，卷积的加入引入了更多的局部信息，使卷积自注意力能够覆盖整个序列并合理分配权重。该注意力权重的可视化进一步验证了卷积自注意力在信息捕获上的优越性。
+o 4 9 8 1 1 1 1 81 2 7  2 8
+0246810121416182022242628
+(b)卷积注意力的attention-score
+图11 两种注意力attention-score的对比 Fig. 11 The attention-score of two attention
+2) 时空特征表达的消融研究
+为验证双流结构中引入的时-空特征在提升模型预测精度方面的有效性，本文设计了四种对比网络结构，并与TSTFNN进行比较：（1）仅提取时间特征的分支（TFNN），（2）仅提取空间特征的分支（SFNN），（3）串联时间-空间结构（CSTFNN），以及（4）并行方式提取特征，以拼接方式直接融合时间-空间特征的模型（TSTFNN_1）。通过对这五种网络结构的实验结果进行对比，分析它们在不同数据集上的表现，尤其是在复杂工况下的表现，从而验证时空特征融合对提升剩余
+寿命预测精度的有效性。
+0.06 0.05 0.04 0.03 0.02
+实验结果如图12所示。相较于同时利用时间和空间特征的双流模型，单独提取时间或空间特征的模型表现出明显的性能下降。这表明时间和空间特征在剩余寿命预测中的贡献是互补的，结合两者可以提供更全面的信息，从而提升预测准确性。具体而言，在复杂工况下（如FD002和FD004数据集），串联时间-空间特征的模型性能下降更为明显。特别是在FD002数据集中，串联结构的Score 值增加了23.09%，表明特征串联会导致时空信息融合上存在不当，从而降低了模型的预
+
+≦ 11 ≧
+测精度。与自适应加权融合方式相比，直接融合时间-空间特征的模型（TSTFNN_1） Score值增加了12.21%，RMSE增加了4.93%。因此，通过双流结构并行提取时间与空间特征，能够更有效地捕捉不同维度的信息，且
+3000 2500 2000 1500 1000 500 0
+4.结论
+TSTFNN FSTFNN_1
+SFNN TFNN CSTENN
+FD002
+FD001
+(a)
+FD003
+FD004
+自适应动态分配时间特征和空间特征的融合权重能够优化特征的协同作用，使模型在不同情境下更灵活地调整其关注点，从而提升整体预测性能。
+TSTFNN
+25 20
+15 S
+10 5 0
+TSTFNN 1
+SFNN TFNN
+CSTFNN
+FD001
+图12 四种不同模型的实验结果
+FD002
+Fig 12. Experimental results for four different models
+(b)
+FD003
+FD004
+整关注点，从而提升整体预测性能。实验结果显示，TSTFNN在NASA的C-MAPSS基准
+本文提出了一种基于双流结构的时空特征融合神经网络TSTFNN，用于充分融合多传感器监测数据中的时间依赖性和空间关联性，以实现更为精确的剩余寿命（Remaining Useful Life, RUL）预测。具体而言，设计的卷积自注意机制通过引入卷积操作利用更多的局部上下文信息，提升了查询-键匹配的精确度，增强了时间特征的提取能力；多尺度卷积网络则有效捕捉了不同测量变量之间的空间关联特征，增强了模型对复杂数据的全局理解与处理能力。此外，通过动态分配时间特征和空间特征的融合权重，模型能够优化特征协同作用，使其在不同情境下灵活调
+参考文献
+数据集上表现优异，相较于仅依赖时间或空间特征的模型，双流结构融合时空特征的模型显著提高了预测精度。值得指出的是，本文所研究的RUL预测任务属于监督学习范畴，依赖训练数据与测试数据分布一致的前提。然而，在实际工业应用中，由于设备工况、使用环境和监测条件的多样性，这一前提往往难以满足，限制了模型的直接迁移能力。因此，未来的研究将致力于结合迁移学习、自监督学习或领域自适应方法，以缓解训练-测试分布偏移对预测性能的影响，实现跨设备、跨工况的鲁棒RUL预测。
+[1] LIU Z, LIU H, JIA W, et al. A multi-head neural network with unsymmetrical constraints for remaining useful
+life prediction[J]. Advanced Engineering Informatics, 2021,50: 101396.
+[2] ZHANG J, JIANG Y, WU S, et al. Prediction of remaining useful life based on bidirectional gated recurrent u
+nit with temporal self-attention mechanism[J]. Reliability Engineering & System Safety, 2022,221: 108297.[3] 刘丽;裴行智;雷雪梅;. 基于时间卷积注意力网络的剩余寿命预测方法[J]. 计算机集成制造系统, 2022,28
+(8): 2375-2386. LIU L, PEIZ X, LEI X M. Remaining Useful Life Prediction Method based on temporal conv olutional attention network [J]. Computer Integrated Manufacturing System, 2022,28(8): 2375-2386.
+[4] YANG B, LIU R, ZIO E. Remaining Useful Life Prediction Based on a Double-Convolutional Neural Networ
+k Architecture[J]. IEEE Transactions on Industrial Electronics, 2019,66(12): 9521-9530.
+[5] CAO Y, DING Y, JIA M, et al. A novel temporal convolutional network with residual self-attention mechanis
+m for remaining useful life prediction of rolling bearings[J]. Reliability Engineering & System Safety, 2021,2 15: 107813.
+[6] 刘业峰;王帅;刘晶晶;马祎航;. 基于TCN-SA 和Bi-GRU 的轴承剩余寿命预测[J]. 计算机集成制造系统, 2
+024: 1-11. LIU Y F, WANG S, LIU J J, MA Y H. Bearing remaining life prediction based on TCN-SA and Bi-GRU [J]. Computer Integrated Manufacturing System, 2024: 1-11.
+[7] 陈仁祥;张雁峰;徐向阳;张鹏博;杨宝军. 基于子空间域对抗判别网络的不同型号滚动轴承剩余寿命预测
+[J]. 仪器仪表学报, 2024,45(3): 119-127. CHENG R X, ZHANG Y F, XU X Y, ZHANG P B, Yang B J. Rema ining life prediction of different types of rolling bearings based on subspace domain adversarial discriminant
+
+≦ 12 ≧
+network[J]. Chinese Journal of Scientific Instrument, 2024,45(3): 119-127.
+[8] PANG Y, HE Q, JIANG G, et al. Spatio-temporal fusion neural network for multi-class fault diagnosis of win
+d turbines based on SCADA data[J]. Renewable Energy, 2020,161: 510-524.
+[9] 韩莹,陈熙. 一种基于融合特征聚类和随机配置网络的轴承剩余寿命预测方法[J]. 电子测量与仪器学报,
+2024,38(4):128-139. HAN Y, CHEN X. Remaining Useful life prediction of system relative density high dim ensional kernel estimation fusing multi-sensor data[J]. Journal of Electronic Measurement and Instrumentatio n, 2024,38(4):128-139.
+[10] 张加劲. 基于注意力机制和CNN-BiLSTM 模型的航空发动机剩余寿命预测[J]. 电子测量与仪器学报, 20
+22,36(8): 231-237. ZHANG J J. Remaining life prediction of aeroengine based on attention mechanism and C NN-BiLSTM model[J]. Journal of Electronic Measurement and Instrumentation, 2022,36(8): 231-237.
+[11] 徐震震;薛林;马凯; 杨玉迪. 基于时空特征的航空发动机剩余使用寿命预测[J]. 电子测量技术, 2023,23(4
+6): 63-67. XU Z Z, XUE L, MA K, YANG Y D, Remaining useful life prediction of aeroengine based on spati o-temporal features[J]. Electronic measurement and Instrumentation, 2023,23(46): 63-67.
+[12] KONG Z, JIN X, XU ZH, et al. Spatio-Temporal Fusion Attention: A Novel Approach for Remaining Useful
+Life Prediction Based on Graph Neural Network[J]. IEEE Transactions on Instrumentation and Measurement, 2022,71: 1-12.
+[13] TIAN H, YANG L, JU B. Spatial correlation and temporal attention-based LSTM for remaining useful life pr
+ediction of turbofan engine[J]. Measurement, 2023,214: 112816.
+[14] WANG T, LI X, WANG W, et al. A spatiotemporal feature learning-based RUL estimation method for predicti
+ve maintenance[J]. Measurement, 2023,214: 112824.
+[15] PENG CH, CHEN Y, CEHN Q, et al. A Remaining Useful Life Prognosis of Turbofan Engine Using Temporal
+and Spatial Feature Fusion[J]. Sensors, 2021,21(418).
+[16] ZHAO R, YAN R, MAO K. Learning to Monitor Machine Health with Convolutional Bi-Directional LSTM
+Networks[J]. Sensors, 2017,17(2).
+[17] KAREN SIMONYAN, ANDREW. Two-stream convolutional networks for action recognition in videos[C]. 2
+7th International Conference on Neural Information Processing Systems, 2014: 568-576.
+[18] HUSSAIN A, KHAN S U, KHAN N, et al. Low-light aware framework for human activity recognition via op
+timized dual stream parallel network[J]. Alexandria Engineering Journal, 2023,74: 569-583.
+[19] LIU Z, CHENG J, LIU L, et al. Dual-stream cross-modality fusion transformer for RGB-D action recognition
+[J]. Knowledge-Based Systems, 2022,255: 109741.
+[20] TANG M, ZHU L, XU Y, et al. Dual-stream reinforcement network for few-shot image segmentation[J]. Digit
+al Signal Processing, 2023,134: 103911.
+[21] CHEN J, YANG G, DING X, et al. Robust detection of dehazed images via dual-stream CNNs with adaptive f
+eature fusion[J]. Computer Vision and Image Understanding, 2022,217: 103357.
+[22] CHEN H, ZHANG P. A dual-stream deep attractor network with multi-domain learning for speech dereverber
+ation and separation[J]. Neural Networks, 2021,141: 238-248.
+[23] HE Q, PANG Y, JIANG G, et al. A Spatio-Temporal Multiscale Neural Network Approach for Wind Turbine
+Fault Diagnosis with Imbalanced SCADA Data[J]. IEEE Transactions on Industrial Informatics, 2021,17(10): 6875-6884.
+[24] XU D, XIAO X, LIU J, et al. Spatio-temporal degradation modeling and remaining useful life prediction unde
+r multiple operating conditions based on attention mechanism and deep learning[J]. Reliability Engineering & System Safety, 2023,229: 108886.
+[25] GAO H, Li Y, ZHAO Y, et al. Dual Channel Feature Attention-Based Approach for RUL Prediction Consideri
+ng the Spatiotemporal Difference of Multisensor Data[J]. IEEE Sensors Journal, 2023,23(8): 8514-8525.
+[26] ZHU J, MA J, WU J. A regularized constrained two-stream convolution augmented Transformer for aircraft e
+ngine remaining useful life prediction[J]. Engineering Applications of Artificial Intelligence, 2024,133: 10816 1.
+[27] GUO J, HAN K, WU H, et al. CMT: Convolutional Neural Networks Meet Vision Transformers[C].2022 IEE
+E/CVF Conference on Computer Vision and Pattern Recognition (CVPR),2022, pp. 12165-12175.
+[28] PENG Z, GUO Z, HUANG W, et al. Conformer: Local Features Coupling Global Representations for Recogn
+ition and Detection[J]. IEEE Transactions on Pattern Analysis and Machine Intelligence, 2023,45(8): 9454-94 68.
+[29] ASHISH V, NOAM S, NIKI P, et al. Attention is all you need[J]. Advances in neural information processing s
+ystems, 2017,2022: 5998-6008.
+[30] LI SH, JIN X, XUAN Y, et al. Enhancing the locality and breaking the memory bottleneck of transformer on t
+ime series forecasting[C]. Proceedings of the 33rd International Conference on Neural Information Processing Systems, 2019: 5243-5253.
+[31] SAXENAA, GOEBEL K, SIMON D, et al. Damage propagation modeling for aircraft engine run-to-failure si
+mulation[C]. 2008 International Conference on Prognostics and Health Management, 2008, pp.1-9.
+[32] WANG B, LEI Y, LI N, et al. Multiscale Convolutional Attention Network for Predicting Remaining Useful L
+ife of Machinery[J]. IEEE Transactions on Industrial Electronics, 2021,68(8): 7496-7504.
+[33] DU X, JIA L, Ul HAQ I. Fault diagnosis based on SPBO-SDAE and transformer neural network for rotating
+machinery[J]. Measurement, 2022,188: 110545.
+[34] LI X, DING Q, SUN J. Remaining useful life estimation in prognostics using deep convolution neural networ
+ks[J]. Reliability Engineering & System Safety, 2018,172: 1-11.
+[35] CHENG Y, WU J, ZHU H, et al. Remaining Useful Life Prognosis Based on Ensemble Long Short-Term Me
+mory Neural Network[J]. IEEE Transactions on Instrumentation and Measurement, 2021,70: 1-12.
+
+≦ 13 ≧
+[36] XIA J, FENG Y, TENG D, et al. Distance self-attention network method for remaining useful life estimation o
+f aeroengine with parallel computing[J]. Reliability Engineering & System Safety, 2022,225: 108636. 作者简介：
+朱江艳，2025 年于昆明理工大学获得博士学位，主要研究方向为时间序
+列分析与应用、故障预测与健康管理等。E-mail: zhujiangyan1@stu.kust.edu.cn
+Zhu Jiangyan received her Ph.D. degree from Kunming University of Science and Technology in 2025. Her main research directions in time series analysis and applications, fault prediction, and health management.
+马军(通讯作者)，2016 年于昆明理工大学获得博士学位，现为昆明理工大
+学教授，主要研究方向为工业预测与故障诊断。E-mail: mjun@kust.edu.cn。
+Ma Jun (corresponding author) received his PhD from Kunming University of Science and Technology in 2016. Now he is a professor at Kunming University of Science and Technology, and his main research directions are industrial prediction and fault diagnosis.
+吴建德，现为云南大学教授，主要研究方向为机械设备剩余使用寿命预测、人工智能等。 E-mail: wjiande@kust.edu.cn
+Wu Jiande, now he is a professor at Yunnan University, and his main research focuses are the prediction of the remaining useful life of mechanical equipment and artificial intelligence.
+熊新，现为昆明理工大学高级工程师，主要研究方向：机械智能故障诊断。E-mail: 305428501@qq.com
+Xiong Xin, now he is a senior engineer at Kunming University of Science and Technology, with a main research focus on mechanical intelligent fault diagnosis.
+

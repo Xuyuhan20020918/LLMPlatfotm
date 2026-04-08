@@ -1,0 +1,567 @@
+2026-03-12 18:49:12
+
+≦ 1 ≧
+JOURNAL
+OEMECHANICAL
+STRENGTH 机械暖店 JIXIEQIANGDL
+机械强度 
+Journal of Mechanical Strength  ISSN 1001-9669,CN 41-1134/TH 
+   
+《机械强度》网络首发论文   
+题目：  作者： 
+收稿日期： 
+网络首发日期：  引用格式： 
+       
+ 
+nki中国知網
+ 
+ 
+动车组牵引传动系统动态可靠性分析  吴赛，李刚，齐金平，于强业 
+2025-04-01  2026-03-06 
+吴赛，李刚，齐金平，于强业．动车组牵引传动系统动态可靠性分析[J/OL]．机
+械强度. https://link.cnki.net/urlid/41.1134.TH.20260306.1032.002   
+网络首发：在编辑部工作流程中，稿件从录用到出版要经历录用定稿、排版定稿、整期汇编定稿等阶
+段。录用定稿指内容已经确定，且通过同行评议、主编终审同意刊用的稿件。排版定稿指录用定稿按照期刊特定版式（包括网络呈现版式）排版后的稿件，可暂不确定出版年、卷、期和页码。整期汇编定稿指出版年、卷、期、页码均已确定的印刷或数字出版的整期汇编稿件。录用定稿网络首发稿件内容必须符合《出版管理条例》和《期刊出版管理规定》的有关规定；学术研究成果具有创新性、科学性和先进性，符合编辑部对刊文的录用要求，不存在学术不端行为及其他侵权行为；稿件内容应基本符合国家有关书刊编辑、出版的技术标准，正确使用和统一规范语言文字、符号、数字、外文字母、法定计量单位及地图标注等。为确保录用定稿网络首发的严肃性，录用定稿一经发布，不得修改论文题目、作者、机构名称和学术内容，只可基于编辑规范进行少量文字的修改。 
+出版确认：纸质期刊编辑部通过与《中国学术期刊（光盘版）》电子杂志社有限公司签约，在《中国学术期刊（网络版）》出版传播平台上创办与纸质期刊内容一致的网络版，以单篇或整期出版形式，在印刷出版之前刊发论文的录用定稿、排版定稿、整期汇编定稿。因为《中国学术期刊（网络版）》是国家新闻出版广电总局批准的网络连续型出版物（ISSN 2096-4188，CN 11-6037/Z），所以签约期刊的网络版上网络首
+发论文视为正式出版。   
+
+≦ 2 ≧
+网络首发时间：2026-03-06 15:22:33       网络首发地址：https://link.cnki.net/urlid/41.1134.TH.20260306.1032.002
+Journal of Mechanical Strength
+机械度
+动车组牵引传动系统动态可靠性分析
+吴
+赛 李
+刚 齐金平 于强业
+（兰州交通大学机电工程学院，兰州 730070）
+XXXX， XX（XX）：1‑8
+摘要：【目的】针对传统方法在动车组牵引传动系统动态特性可靠性研究中的不足，解决传统动态贝叶斯网络无法通过条件概率表直观表征节点间事件关联的问题，提出适配牵引传动系统的动态可靠性分析方法。【方法】首先，构建改进连续时间动态贝叶斯网络规则，提出基于节点时序条件概率表规则执行度与冲激函数的子节点可靠度、父节点后验概率及重要度计算方法，明确节点间事件逻辑关联；其次，基于CRH3型动车组牵引传动系统失效机制，搭建系统动态贝叶斯网络模型，厘清层级失效逻辑；然后，结合模糊集方法与扩展原理处理历史故障数据，获取部件故障率模糊区间；最后，开展多维度可靠性分析，完成系统薄弱环节识别。【结果】与传统动态贝叶斯网络方法相比，所提方法在可靠度与准确度层面最大提升0.031 104；系统可靠度随运行时间增加持续下降，2 000 h左右趋近于0；识别出4 类核心薄弱部件，为牵引传动系统结构优化与故障诊断提供参考。
+关键词：动车组；牵引传动系统；可靠性分析；改进连续时间动态贝叶斯网络；重要度中图分类号：U266  
+0　引言
+随着高速铁路的迅速发展，动车组的可靠性和安全性也随之引起了广泛关注。牵引传动系统作为动车组的动力之源，结构复杂，一旦某个部件发生故障，会导致列车运行中断或性能下降。因此，深入分析动车组牵引传动系统的可靠性，掌握其可靠性随服役时间的变化规律，使系统处于优良的运营状态，对保证动车组安全可靠运行具有重要意义。
+目前，国内外众多学者对关于动车组牵引传动系统开展了大量研究。高志强［1］以动车组牵引变流器为研究对象，明确了牵引变流器冬季工作状态的演化规律。赵志春等［2］针对动车组牵引电机速度传感器故障引发的异常报警问题，制定了传感器性能优化方案。田贵双等［3］以牵引电机与绝缘栅双极晶体管（Insulated Gate Bipolar Transistor, IGBT）为研究对象，构建了牵引电机退磁故障与IGBT 键合线失效的性能退化模型，明确了两类核心元件的性能退化过程。 YAO 等［4］提出多时间尺度电容器可靠性评估方法，完成了牵引传动系统直流侧电容的可靠性分析。上述研究多聚焦牵引传动系统单一部件的性能演化与故障防控，较少开展系统级可靠性建模，易忽略高压引
+收稿日期：2025-04-01  修回日期：2025-04-23
+流单元冗余设计引发的动态失效问题对系统可靠度的影响。
+针对系统级可靠性评估问题，朱湘［5］基于可靠性框图模型完成了牵引传动系统及各部件的可靠性指标评估，但可靠性框图无法实现系统失效过程的动态表征。赵志龙等［6］借助动态贝叶斯网络的动态表征能力与双向推理能力，开展了牵引传动系统可靠性分析，通过重要度计算识别了系统薄弱环节。相比于动态故障树虽可以进行动态描述，但无法进行双向推理、Markov易发生状态组合爆炸难以求解以及Petri网对复杂系统分析能力不足等问题，动态贝叶斯网络因其动态分析能力强且可进行双向推理的优点被广泛应用于可靠性分析领域［7-11］。但传统动态贝叶斯网络无法通过条件概率表直观表征节点间的事件逻辑关系，限制了其在复杂层级系统中的应用。针对上述问题，YU等［12-13］基于节点时序条件概率表规则执行度与冲激函数抽样特性，对传统连续时间动态贝叶斯网络进行改进，解决了节点间事件关系无法通过条件概率表直观表征的难题。
+基于上述研究基础，采用改进连续时间动态贝叶斯网络开展牵引传动系统可靠性建模与分析。通过节点时序条件概率表刻画节点间事件逻辑关系，提出
+基金项目：国家自然科学基金项目（72361019）；甘肃省重点研发计划项目（23YFGA0050）；
+作者简介：吴赛，男，1998年生，河南商丘人，在读硕士研究生；主要研究方向为动车组关键部件可靠性分析；E-mail：2116296472@qq.com。
+李刚（通信作者），男，1966年生，天津人，正高级工程师，硕士研究生导师；主要研究方向为智能交通装备及控制、车辆装备状态检测及故障诊断等； E-mail：Ligang88@mail.lzjtu.cn。
+引用格式：吴赛，李刚，齐金平，等. 动车组牵引传动系统动态可靠性分析［J］. 机械强度，XXXX，XX（XX）：1-8.
+WU Sai LI Gang，QI Jinping，YU Qiangye. Dynamic reliability analysis of traction transmission system for high-speed trains［J］. Journal of Mechanical  Strength，XXXX，XX（XX）：1-8.
+
+≦ 3 ≧
+2
+机
+械
+基于节点时序条件概率表规则执行度与冲激函数抽样特性的子节点可靠度、父节点后验概率及重要度计算方法；结合 CRH3 型动车组牵引传动系统失效机制构建系统可靠性模型，借助模糊集方法与扩展原理处理部件历史故障数据，获取部件故障率模糊区间；通过可靠度分析、后验概率分析与重要度分析，完成系统薄弱环节识别，为牵引传动系统寿命预测与故障诊断提供支撑。
+1　牵引传动系统结构简介
+CRH3 型动车组牵引传动系统配置2 套受电弓与
+BC04（酒吧车）牵引变流器
+审 M
+M
+草中 M
+2　可靠性建模
+车顶跨接电缆车顶高压电缆
+ICO3（变流器车）
+四象限整流器四象限整流器
+牵引电动机
+强
+度
+XXXX 年
+2 组对称牵引单元，列车运行时仅根据运行方向升起后弓工作，形成“双弓配置、单弓运行”的冗余设计。半列车（01-04车）牵引传动系统结构如图1所示，核心组成包括5 类模块：①高压电器模块，含受电弓、断路器、接地开关、避雷器、电压/电流互感器等部件；②车顶连接模块，含隔离开关、车顶高压电缆、车顶跨接电缆等部件；③牵引变压模块，含牵引变压器及其冷却设备等部件；④牵引变流模块，含牵引变流器、接线端子及其冷却系统等部件；⑤牵引传动模块，含牵引电动机、机械传动装置等部件［14］。
+TC02（变压器车）
+断路器和接地开关
+隔离开关
+受电弓避雷器
+EC01（端车）
+接触网电压互感器电流互感器
+避雷器电流互感器
+四象限整流器四象限整流器
+牵引变压器
+牵引电动机
+图1　CRH3 型动车组牵引单元结构示意图
+Fig. 1　Structural schematic of the traction unit for the CRH3 EMU
+审草中
+(M
+(M6
+节点与父节点的故障时间关联关系，如式（1）所示。
+∞,t = ti
+2. 1　改进连续时间动态贝叶斯网络规则
+改进连续时间动态贝叶斯网络通过有向无环图与节点时序条件概率表，刻画任意静态（与、或、非等）和动态（备件、优先等）事件的逻辑关系，其核心结构如图2 所示，其中xi (i = 1，2，…，n) 为父节点，y 为子节点。
+设父节点xi (i = 1，2，…，n) 与子节点y的故障发生时间分别为ti (i = 1，2，…，n) 与t，采用冲激函数约束子
+x
+X2
+δ(t - ti ) = ìíî
+0,t ≠ti
+有向无环图
++
+Xn
+（1）
+节点时序条件概率表
+规则1：规则2：：
+规则1：：
+规则n：
+图2　改进连续时间动态贝叶斯网络结构
+Fig. 2　Structure of the improved continuous-time dynamic Bayesian 
+network
+
+≦ 4 ≧
+3
+赛，等： 动车组牵引传动系统动态可靠性分析吴
+第 XX 卷第 XX 期
+表1　节点时序条件概率
+Tab. 1　Timing conditional probability of nodes
+P(2) (y(tn ) ) P(3) (y(tn ) )
+P(r) (y(tn ) )
+P(1) (y(tn ) )
+P(l) (y(tn ) )
+δ(t - tn )
+⋮
+⋮
+⋯
+⋯
+⋯
+⋯
+⋯
+⋯
+⋯ ⋱
+y
+P(2) (y(t1 ) ) P(3) (y(t1 ) )
+P(r) (y(t1 ) )
+P(1) (y(t1 ) )
+P(l) (y(t1 ) )
+δ(t - t1 )
+⋮
+⋮
+o(tn ) ⋮
+⋮
+xn
+1
+2
+1
+1
+xn - 1
+1
+1
+2
+2
+⋯
+⋯
+⋯
+⋯
+⋯
+⋯
+⋱
+n - 1
+o(t2 ) ⋮
+⋮
+x2
+1
+1
+1
+o(t1 ) ⋮
+⋮
+x1
+1
+1
+1
+n
+规则
+式中，t 为系统运行时间，ti 为冲激点的时刻，若δ(t -ti ) = ∞，即t = ti时，表征父节点xi发生故障后，子节点y
+立即发生故障。
+1 改进连续时间动态贝叶斯网络的描述规则，基于
+2
+父节点间的逻辑关系与故障时序关系构建。单条描
+3
+⋮
+l
+组合，规则总数r 可由式（2）得到。单条规则l 的逻辑述规则l(l = 1，2，⋯，r) 对应父节点xi 的一种故障时序
+⋮
+r
+表2　与节点时序条件概率
+Tab.  2　Timing conditional probability of AND nodes
+δ(t - t2 ) 1
+y
+δ(t - t1 ) 1
+x2
+1
+x1
+1 规则
+1
+1 0 2 1
+2
+0 1 1 2
+3
+表3　或节点时序条件概率
+（2）
+t1，t2，⋯，tn 在对应时刻发生故障的概率分别为  用自然数o(ti )(i = 1，2，⋯，n - 1，n) 表示父节点xi 节点的故障时序，若父节点x1在时间t1故障，x2在时间的故障时序，数值小的先于数值大的发生。例如，当故定义为：首先规则l 限定t1，t2，⋯，tn 的大小关系，即父 t2 故障，⋯，xn 在时间tn 故障，则子节点y 在时间[(i + 1)!]
+(tn ) )。
+Cn - i n
+r = n! + 1 + ∑ n - 2
+i = 1 P(l) (y(t1 ) )，P(l) (y(t2 ) )，⋯，P(l) (y
+Tab. 3　Timing conditional probability of OR nodes
+δ(t - t2 ) 1
+y
+δ(t - t1 ) 1
+x2
+1
+x1
+1 规则
+1
+0 1 2 1
+2
+1 0 1 2
+3
+为t1 = t2 = t3⋯= tn - 1 < tn 时，则用o(t1 ) = o(t2 ) = ⋯= 障发生时间t1 = t2 = ⋯= tn - 1 = tn 时，则用o(t1 ) = 基于上述定义，节点时序条件概率表的核心描述 o(t2 ) = ⋯= o(tn - 1 ) = o(tn ) = 1表示；当故障的发生时间 o(tn - 1 ) = 1、o(tn ) = 2；其余时序组合以此类推。
+2. 2　改进的连续时间贝叶斯网络评价指标
+规则如表1 所示。以规则1、规则2 和规则r 为例进行
+[ ti ])，
+故障概率密度函数，如式（5）所示，则规则l 的执行度[ ti ]) 表示父节点xi 在规则l 下的
+父节点xi (i = 1，2，…，n) 在时间ti 的瞬时故障率
+2. 2. 1　故障概率、可靠度及后验概率
+[ ti ])表示，其独立故障概率密度函数为f(l) (xi 如式（4）所示；用f(l) (xi 用λ(xi
+（3）
+（4）
+式中，τ为积分变量；若故障率为λi，则（4）可表示为
+（5）
+若父节点间无故障相关性，即任一父节点故障不
+[ τ ])dτ ]
+- λidτ )
+- λ(xi[ ti ])
+f( )l (xi ti
+[ ti ])exp [ ∫0[ ti ]) = λi exp (∫0 ti
+(l) = ∏ i = 1
+n
+[ ti ]) = λ(xi P∗
+f (xi
+(l) 表达式为 f (xi
+P∗
+可能性分别为P(1) (y(t1 ) )，P(1) (y(t2 ) )，⋯，P(1) (y(tn ) )；规则②：说明，规则①：父节点x1~xn 在同一时间故障，即t1 = P(2) (y(t1 ) )，P(2) (y(t2 ) )，⋯，P(2) (y(tn ) )；规则r：父节点x1~xn 点xn，即t1 = t2 = ⋯= tn - 1 < tn，则子节点y 在时间按tn，⋯，t2，t1的时序故障，即t1 > t2 > ⋯> tn - 1 > tn，则发生故障的可能性分别为子节点y 在时间t1，t2，⋯，tn 发生故障的可能性分别为 t2 = ⋯= tn，则子节点y 在时间t1，t2，⋯，tn 发生故障的父节点x1~xn - 1在同一时间故障，且故障时间先于父节 P(r) (y(t1 ) )，P(r) (y(t2 ) )，⋯，P(r) (y(tn ) )。
+1）与节点 t1，t2，⋯，tn
+子节点y 仅在所有父节点全部发生故障时才会失
+会改变其余节点的故障概率，则父节点xi在规则l下的
+（6）
+[ τ ])dτ ) （7）若父节点xi之间会因故障时序而导致故障率变化[ ti ])为
+[ ti ])[ ti ]) = f (xi[ ti ])为
+故障概率密度函数f(l) (xi f(l) (xi
+效，其时序条件概率如表2所示。
+2）或节点
+子节点y 在任一父节点发生故障时即失效，其时
+序条件概率如表3所示。
+时，则xi在规则l下的故障概率密度函数f(l) (xi 子节点y的故障概率密度函数fy (t) 为- λ(l) (xi
+[ ti ])exp (∫0 ti
+[ ti ]) = λ(l) (xi f(l) (xi
+3）温备件节点
+子节点y 仅在主件与备件全部发生故障时才会失
+效，失效逻辑与与节点完全一致，因此其时序条件概
+率与与节点相同。
+
+≦ 5 ≧
+4
+∫0 ⋯∫0 fy (t) =∑ +∞
++∞
+r
+( )l δ( )l (ty )dt1⋯dtn P*
+
+  
+   
+l = 1
+n
+子节点y的可靠度函数R(t) 为
+R(t) = 1 - Fy (t) = 1 - ∫0
+t
+fy (τ)dτ
+式中，Fy (t) 为子节点y的故障概率分布函数。
+机
+械（8）
+（9）
+对父节点xi 做后验概率分析，可为系统的故障定位提供依据，其计算式为
+P(xi = 1| y = 1) = P(y = 1| xi = 1)
+Fxi (t) （10） Fy (t)
+式中，P(y = 1| xi = 1) 表示在父节点xi故障条件下子节点y 的故障概率分布函数，Fxi (t) 为父节点xi 的故障概率分布函数。
+2. 2. 2 父节点重要度
+列车运行过程中，系统各部件故障率受环境、工况、维修状态等多因素影响，通过重要度分析可识别对系统故障影响显著的核心部件，为维修策略制定提供支撑［15］。选取4类典型重要度指标，其定义如下：
+① 概率重要度
+概率重要度IPr (xi )表征父节点故障概率变化对系统故障概率的影响程度［16］，其表达式为
+∂[ ∫0
+t
+IPr (xi ) = ② 关键重要度
+fy (t)dt ]
+∂Fxi (t)
+（11）
+关键重要度ICr (xi )表征父节点故障概率变化率引发的系统故障概率变化率，其表达式为
+ICr (xi ) = ③ 风险业绩值
+Fxi (t) ∫0 t
+fy (t)dt
+IPr (xi )
+（12）
+风险业绩值IRAW (xi )表征考虑风险因素后，父节点对系统故障概率的影响程度，其表达式为
+IRAW (xi ) = P(y = 1| xi = 1)
+∫0 t
+fy (t)dt
+④ 微分重要度
+（13）
+微分重要度IDIM (xi ) 表征父节点故障率与系统故障概率的关联程度，其表达式为
+n ∂[ ∫0
+t
+IDIM (xi ) = [ IPrFxi (t) ] / {∑
+i = 1
+3　案例分析
+fy (t)dt ]
+∂Fxi (t)
+Fxi (t) }（14）
+考虑环境扰动、模块性能退化、长期连续运行等
+强
+度
+XXXX 年
+因素的影响，备用高压电器模块在储备期内仍存在一定故障概率，因此建模过程中采用温备件门表征高压电器系统的动态失效过程，同时不考虑牵引传动系统的降级运行工况。基于牵引传动系统可靠性逻辑框图，构建系统动态贝叶斯网络模型如图3所示，各节点对应的模块名称如表4所示。考虑牵引传动系统各部件故障率存在模糊不确定性，结合模糊集方法、扩展原理［17］并结合专家调查问卷法［18］对京津城际高速铁路某 CRH3型动车组的历史运行故障数据进行处理，得到各底事件对应的故障率模糊区间如表5所示，每组模糊数从左至右依次为下限值、最可能值与上限值。
+y OR
+y2 OR
+OR
+y3 WSP
+xi
+x2 x6
+X3 y. OR
+x
+y OR
+X8
+y4 OR
+y。 OR
+x4 Xg
+xs X10
+ys OR
+y, OR
+yo OR
+xil
+yu OR
+X12
+X13
+图3　CRH3型动车组牵引传动系统动态贝叶斯网络模型
+Fig. 3　Dynamic Bayesian network model of the traction drive system 
+for the CRH3 EMU
+表4　牵引传动系统编号与模块名称对应关系
+Tab. 4　Correspondence between number and module name of the 
+traction transmission system
+编号 y y1 y2 y3 y4 y5 y6 y7 y8 y9 y10 y11
+名称
+牵引传动系统高压电器系统牵引系统高压引流单元  第一牵引单元第二牵引单元第一牵引子单元第二牵引子单元
+EC01车牵引传动单元  IC03车牵引传动单元  IC06车牵引传动单元 EC08车牵引传动单元
+3. 1　可靠性及重要度分析
+编号 x1 x2 x3 x4 x5 x6 x7 x8 x9 x10 x11 x12 x13
+名称
+TC02 车高压电器模块 TC07 车高压电器模块
+车顶连接模块
+TC02车牵引变压模块 TC07车牵引变压模块 EC01车牵引变流模块 EC01车牵引传动模块 IC03车牵引变流模块 IC03车牵引传动模块 IC06车牵引变流模块 IC06车牵引传动模块 EC08车牵引变流模块 EC08车牵引传动模块
+基于图3 的系统模型，将表5 中模糊故障率的上、限值代入式（3）~式（9），得到各节点可靠度的计算表达
+
+≦ 6 ≧
+第 XX 卷第 XX 期
+吴
+赛，等： 动车组牵引传动系统动态可靠性分析
+表5　牵引传动系统模块可靠性参数
+Tab.  5　Reliability parameters of traction transmission system 
+modules
+编号 x1 x2 x3 x4 x5 x6 x7
+模糊数(10-4次/h)[6.962，7.406，7.850][6.896，7.336，7.776][1.177，1.252，1.327][0.455，0.484，0.513][0.975，1.037，1.099][2.678，2.849，3.020][3.150，3.351，3.552]
+编号 x8 x9 x10 x11 x12 x13—
+模糊数(10-4次/h)[2.565，2.729，2.893][2.624，2.791，2.959][2.152，2.289，2.426][1.950，2.075，2.200][0.150，0.159，0.169][1.838，1.955，2.072]
+—
+式，系统及核心节点的模糊可靠度随运行时间的变化曲线如图4所示。
+1.0 0.8 0.6 0.4 0.2
+0
+500
+1000
+1500
+运行时间 /h
+2 000
+—
+R, Ry R RR Rys
+2 500
+Ry R
+R Ry
+3000
+图4　牵引传动系统节点模糊可靠度随运行时间变化曲线
+Fig. 4　Curves of the fuzzy reliability of traction drive system nodes 
+with running time
+由图4 可知，牵引传动系统整体可靠度随运行时间增加持续下降，且下降速率显著高于其余中间节点，运行至2 000 h 左右时可靠度趋近于0。所有中间节点的可靠度均高于系统整体可靠度。运行时间为 0~500 h 左右，高压引流单元的可靠度最高、下降速率最慢；运行时间超过500 h左右之后，EC08车牵引传动单元可靠度最高，且远高于其它节点可靠度；牵引系统的可靠度最低，与系统整体可靠度变化趋势高度吻合，表明牵引系统的可靠性对系统整体正常运行起决定性作用。牵引系统中，第一牵引单元的可靠度低于第二牵引单元，需在运维过程中加强对第一牵引单元的检修维护。
+将故障率取最可能值时的系统可靠度计算结果，与传统动态贝叶斯网络方法的计算结果进行对比，对比曲线如图5所示。
+由图5可知，在0~800 h左右时本文所用方法的计算结果略高于动态贝叶斯，在t = 240 h时，两种方法的差值最大，为0. 031 104；在800 h 之后，两条曲线基本重合。结果表明，所提改进连续时间动态贝叶斯网络
+方法具有更高的计算准确度。
+1.0
+本文方法
+0.8
+』可
+0.6 0.4 0.2
+0
+500
+动态贝叶斯，
+1000
+1500
+2.000
+运行时间 /h
+2 500 3 000
+图5　改进方法与传统动态贝叶斯网络法可靠度曲线对比
+5
+Fig. 5　Comparison of reliability curves between improved method 
+and traditional dynamic Bayesian network method
+根据式（10）可以得到所有底事件的模糊后验概率表达式P，其随运行时间的曲线变化如图6 所示。其中，图（a）取表6 中模糊值的下限值所得，图（b）取表 6中模糊值的上限值所得。
+0.8 0.6 0.4 0.2
+1.0 0.8 0.6 0.4 0.2
+O
+P x
+p P xs P x-p y9
+x11 P x13
+500
+p 5 P
+p x6
+p xg
+p X10 P x12
+1000
+1500
+2 000
+运行时间 t/h
+（a）取模糊值的下限值
+P P x p xs p x-P xo
+p X11
+D
+C13
+500
+p x
+P x
+p t p xg
+p x10 p x12
+1000
+1500
+2000
+运行时间 t/h
+（b）取模糊值的上限值
+2500 2500
+3000 3 000
+图6　底事件模糊后验概率随运行时间变化曲线
+Fig. 6　Curves of the fuzzy posterior probability of bottom events 
+with running time
+由图6可知，随着运行时间的增大，各底事件故障的概率也随之增大。对于图（a）［图（b）在0~700 h］在0~ 900 h左右时，EC01车牵引传动模块的后验概率最大，之
+
+≦ 7 ≧
+6
+机
+械
+后继续增大。TC02车高压电器模块和TC07 车高压电器模块的后验概率曲线几乎重合，且增长速度最快，在运行900 h（下限值，上限值为700 h）之后远大于其它底事件的后验概率。EC08 车牵引变流模块的后验概率最低，在整个运行期间，其值几乎呈一条直线，是最安全可靠部件。因此，在列车运行过程中，应加强对 TC02 车高压电器模块、TC07 车高压电器模块及EC01 车牵引传动模块的维护，以确保列车的安全可靠运行。
+当任务时间为500 h 时，根据式（11）~式（14）计算各父节点的4 类模糊重要度，计算结果如图7 所示。图7中，X1~X13表示x1~x13。
+0.4 0.3
+重率蚤重关
+区
+0.2 0.1
+0.15 0.12 0.09 0.06 0.03
+O
+0.18 0.15 0.12 0.09 0.06 0.03
+故障率取值
+下限值
+最可能的值
+上限值
+X1 X2 X3 X4 X5 X6 Xz X8 X9 X10 X11 X12 X13
+父节点
+（a） 父节点模糊概率重要度
+故障率取值
+下限值
+最可能的值上限值
+X1 X2 X3 X4 X5 X6 Xz X8 X9 X10 X11 X12 X13
+父节点
+（b） 父节点模糊关键重要度
+下限值
+故障率取值
+最可能的值上限值
+Xi X2 X3 X4 X5 X6 Xz X8 X Xio Xi1 X12 X13
+父节点
+（c） 父节点模糊风险业绩值
+强
+度重
+0.15 0.12 0.09 0.06 0.03
+故障率取值
+下限值
+XXXX 年
+最可能的值上限值
+X1 X2 X3 X4 X5 X6 Xz X8 X9 X10 X11 X12 X1?
+父节点
+（d） 父节点模糊微分重要度
+图7　500 h任务时间下父节点模糊重要度分布
+Fig. 7　Fuzzy importance distribution of parent nodes under 500 h 
+mission time
+由图7 可知，当系统运行时间为500 h 时，EC01 车牵引传动模块x7 的概率重要度最大，表明其故障概率变化对系统故障概率的影响最为显著；车顶连接模块x3 的关键重要度最大，表明其发生故障后对系统正常运行的影响程度最高；TC02 车高压电器模块x1 和TC07 车高压电器模块x2 的的风险业绩值最小、微分重要度最大，表明对两类模块采取可靠性提升措施后，系统潜在风险的降低幅度最小，同时两类模块对系统运行状态的影响最为显著，是决定系统可靠性的核心因素。
+综上所述，TC02车高压电器模块、TC07车高压电器模块、车顶连接模块、EC01 车牵引传动模块为牵引传动系统的核心薄弱环节，需在运维过程中进行重点
+管控。 4　结论
+以CRH3 型动车组牵引传动系统为研究对象，基于改进连续时间动态贝叶斯网络方法开展系统级动态可靠性分析，得到如下结论：
+1）针对现有研究多聚焦部件级分析、忽略系统冗余设计动态失效影响的不足，以牵引传动系统整体为对象开展可靠性建模，充分考虑“双弓设置，单弓运行”的冗余设计引发的动态失效问题，建模过程更贴合工程实际。
+2）针对传统动态贝叶斯网络无法通过条件概率表直观表征节点间事件关系的缺陷，采用改进连续时间动态贝叶斯网络方法开展分析；结合模糊集方法与扩展原理处理部件故障数据的模糊不确定性，搭建系统可靠性模型，明确了系统各节点可靠度随运行时间的演化规律，为牵引传动系统故障诊断分析提供支撑。
+3）案例分析结果表明，系统所有中间节点的可靠度均高于系统整体可靠度；通过后验概率分析与多维
+
+≦ 8 ≧
+第 XX 卷第 XX 期
+吴
+赛，等： 动车组牵引传动系统动态可靠性分析
+度重要度分析，识别出TC02车高压电器模块、TC07车高压电器模块、车顶连接模块、EC01 车牵引传动模块为系统核心薄弱环节，为牵引传动系统运维策略制定
+与结构优化提供参考。参考文献（References）
+［1］［2］
+［3］［4］［5］［6］［7］
+［8］
+高志强. 基于PHM 系统的CR400BF-G 型动车组牵引变流器滤网视情清洁研究［J］. 铁道机车车辆，2024，44（5）：140-146.
+GAO Zhiqiang. Research on cleaning of traction converter filter of  CR400BF-G EMU based on PHM system［J］. Railway Locomotive & Car，2024，44（5）：140-146.（In Chinese）
+赵志春，刘亚云. 高速动车组牵引电机速度传感器问题的系统化整治与优化构建［J］. 轨道交通装备与技术，2024，32（6）：58-60.
+ZHAO Zhichun，LIU Yayun.
+Systematic rectification and 
+optimization of the speed sensor problem of high-speed EMU  traction motor［J］. Rail Transportation Equipment and Technology， 2024，32（6）：58-60.（In Chinese）
+田贵双，王少萍，石健. 考虑多元件退化相关的列车牵引系统可靠性评估与寿命预测［J/OL］. 北京航空航天大学学报，2024：1-15. （2024-01-10）. https：//doi. org/10. 13700/j. bh. 1001-5965. 2023. 0797.
+TIAN Guishuang，WANG Shaoping，SHI Jian.
+Reliability 
+evaluation and life prediction of train traction system considering  multi-component degradation correlation［J/OL］. China Industrial  Economics，2024：1-15.（2024-01-10）.（In Chinese） https：//doi. org/10. 13700/j. bh. 1001-5965. 2023. 0797.
+YAO B，GE X L，WANG H M，et al. Multitimescale reliability  evaluation of DC-link capacitor banks in metro traction drive  system［J］. IEEE Transactions on Transportation Electrification， 2020，6（1）：213-227.
+朱湘. CR400BF 平台动车组牵引系统可靠性评估［J］. 铁道机车车辆，2024，44（3）：139-145.
+ZHU Xiang. Reliability evaluation of traction system of CR400BF  platform EMU［J］. Railway Locomotive & Car，2024，44（3）：139-145.（In Chinese）
+赵志龙，齐金平. 基于动态贝叶斯网络的动车组牵引传动系统可靠性分析［J］. 铁路计算机应用，2023，32（6）：1-6.
+ZHAO Zhilong，QI Jinping. Reliability analysis of EMUs traction  drive system based on Dynamic Bayesian Network［J］. Railway  Computer Application，2023，32（6）：1-6.（In Chinese）
+陈嘉慧，米洁，张胜伦，等. 基于故障树和贝叶斯网络的履带车辆行星变速机构可靠性分析［J］. 机械强度，2024，46（1）：129-135. CHEN Jiahui，MI Jie，ZHANG Shenglun，et al. Reliability analysis  of tracked vehicle planetary transmission mechanism based on fault  tree and Bayesian network［J］. Journal of Mechanical Strength， 2024，46（1）：129-135.（In Chinese）
+LI Z Y，JIANG G J，CHEN H X，et al. Reliability analysis of 
+［9］
+7
+special vehicle critical system using discrete-time Bayesian network［J］. Mathematical Problems in Engineering，2021，2021（1）：，1-9. GUO Y J，ZHONG M J，GAO C，et al. A discrete-time Bayesian  network approach for reliability analysis of dynamic systems with  common cause failures［J］. Reliability Engineering & System  Safety，2021，216：108028.
+［10］LIU Z，HE Z F，TU L，et al. A fatigue reliability assessment 
+approach for wind turbine blades based on continuous time  Bayesian network and FEA［J］. Quality and Reliability Engineering  International，2023，39（5）：1603-1621.
+［11］杨咏，王晓，兑红炎，等. 船舶压载水系统可靠性分析［J］. 舰船科
+学技术，2023，45（12）：35-39.
+YANG Yong，WANG Xiao，DUI HONGYAN，et al. Reliability  analysis of ship ballast water system［J］. Ship Science and  Technology，2023，45（12）：35-39.（In Chinese）
+［12］YU Y C，SHUAI B，HUANG W C. Resilience evaluation of train 
+control on-board system based on multi-dimensional continuous-time Bayesian network［J］. Reliability Engineering & System  Safety，2024，246：110099.
+［13］YU Y C，SHUAI B，HUANG W C. Resilience evaluation of train 
+control on-board system considering common cause failure：based  on a beta-factor and continuous-time Bayesian network model［J］. Reliability Engineering & System Safety，2024，246：110088.
+［14］曹茜. 基于MCS-CA 法的CRH3 型动车组电气系统可靠性研究
+［D］. 兰州：兰州交通大学，2017.
+CAO Qian. Research on reliability of electrical system of CRH3  EMU based on MCS-CA method［D］. Lanzhou：Lanzhou Jiaotong  University，2017.（In Chinese）
+［15］毛永文，李勇. 基于可靠性分析的DSA200 型受电弓检修参数优
+化研究［J］. 机械强度，2025，47（2）：103-110.
+MAO Yongwen，LI Yong. Research on maintenance parameter  optimization of DSA200 type pantograph based on reliability  analysis［J］. Journal of Mechanical Strength，2025，47（2）：103-110.（In Chinese）
+［16］陈东宁，侯安农，姚成玉，等. 一种新型动态贝叶斯网络分析方法
+［J］. 中国机械工程，2020，31（12）：1394-1406.
+CHEN Dongning，HOU Annong，YAO Chengyu，et al. A novel  dynamic Bayesian network analysis method［J］. China Mechanical  Engineering，2020，31（12）：1394-1406.（In Chinese）
+［17］WANG D Q，LIANG P，LUO T T，et al. A fuzzy reliability 
+assessment methodology for city gas stations based on an extended  T-S fault tree［J］. Heliyon，2024，10（14）：e34641.
+［18］陈登凯，张献，朱梦雅，等. 载人密闭舱室FTA-FBN 舒适度评估
+方法［J］. 哈尔滨工业大学学报，2023，55（4）：100-106.
+CHEN Dengkai，ZHANG Xian，ZHU Mengya，et al. Comfort  evaluation method of FTA-FBN for manned closed cabin［J］. Journal of Harbin Institute of Technology，2023，55（4）：100-106.（In Chinese）
+
+≦ 9 ≧
+8
+机
+械
+强
+度
+XXXX 年
+Dynamic reliability analysis of traction drive system for high-speed trains
+WU Sai LI Gang QI Jinping YU Qiangye
+(School of Mechanical Engineering, Lanzhou Jiaotong University, Lanzhou 730070, China)
+Abstract: [Objective] Aiming at the shortcomings of traditional methods in reliability research on dynamic characteristics  of EMU traction drive system, and to solve the problem that traditional dynamic Bayesian network cannot intuitively  characterize event correlation between nodes via conditional probability table, a dynamic reliability analysis method adapted to  traction drive system was proposed. [Methods] Firstly, the improved continuous-time dynamic Bayesian network rules were  constructed, and the calculation methods of sub-node reliability, parent node posterior probability and importance based on rule  execution degree of node timing conditional probability table and impulse function were proposed, to clarify the logical  correlation of events between nodes; Secondly, based on the failure mechanism of CRH3 EMU traction drive system, the  dynamic Bayesian network model of the system was established to clarify the hierarchical failure logic; Then, the fuzzy set  method and extension principle were adopted to process historical fault data, and the fuzzy interval of component failure rate  was obtained; Lastly, multi-dimensional reliability analysis was carried out to identify the weak links of the system. [Results]  Compared with the traditional dynamic Bayesian network method, the maximum improvement of the proposed method in  reliability and accuracy reaches 0.031 104; the system reliability decreases continuously with the increase of running time, and  approaches 0 at about 2 000 h; four types of core weak components are identified, which provides reference for structural  optimization and fault diagnosis of traction drive system.
+Key words: High-speed trains; Traction drive system; Reliability analysis; Improving continuous time dynamic Bayesian  network; Importance
+Corresponding author: LI Gang, E-mail: Ligang88@mail.lzjtu.cn
+Fund: National Natural Science Foundation of China (72361019); Key Research and Development Plan of Gansu Province(23YFGA0050);
+Received: 2025-04-01  Revised: 2025-04-23
+

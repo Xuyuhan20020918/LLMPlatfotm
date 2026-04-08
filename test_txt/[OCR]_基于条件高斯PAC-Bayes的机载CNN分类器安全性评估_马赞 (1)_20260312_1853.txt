@@ -1,0 +1,710 @@
+2026-03-12 18:53:37
+
+≦ 1 ≧
+航
+空
+学
+报
+Acta Aeronautica et Astronautica Sinica
+http:
+//
+hkxb. buaa. edu. cn  hkxb@buaa. edu. cn
+Feb. 25 2025 Vol. 46 No. 4 ISSN 1000-6893 CN 11-1929/V
+引用格式：马赞， 白杰， 陈勇， 等． 基于条件高斯PAC-Bayes 的机载CNN 分类器安全性评估［J］． 航空学报， 2025， 46（4）： 
+330824． MA Z， BAI J， CHEN Y， et al.  Safety assessment for airborne CNN classifier based on conditional  Gaussian PAC-Bayes［J］.  Acta Aeronautica et Astronautica Sinica， 2025， 46（4）： 330824 （in Chinese）. doi：10. 7527/ S1000-6893. 2024. 30824
+基于条件高斯PAC-Bayes 的机载CNN 分类器安全性评估
+马赞1，白杰1，*，陈勇2，刘瑞华1，张艳婷1
+1．中国民航大学 民用航空器适航审定技术重点实验室，天津 
+2．中国商飞上海飞机设计研究院，上海 
+摘 
+200216
+300300
+要：针对机器学习技术的固有不确定输出特性给航空器适航安全性定量评估造成的挑战，在SAE ARP4761 标准
+框架下，基于条件高斯PAC-Bayes 泛化理论提出一种面向卷积神经网络（CNN）分类功能的系统安全性评估方法。首先，基于PAC-Bayes 理论，通过条件高斯分布改进训练方法，优化泛化界，获取CNN 模型不确定性量化表示。其次，提出一种基于泛化界置信度的软件不确定性与硬件可靠性融合方法，获取CNN 部件的综合失效基础数据，支持整机/系统的定量安全性评估。最后，以基于CNN 的全球导航卫星系统干扰信号识别模块装机为案例，表明该方法对适航安全性评估的有效支撑作用，为CNN 技术的装机应用提供了必要的适航符合性保证。同时也实验验证基于条件高斯的方法比标准PAC-Bayes 及Vapnik-Chervonenkis 维都具有更紧的计算边界。
+关键词：机载CNN 分类器；PAC-Bayes；SAE ARP4761；条件高斯；适航安全性
+中图分类号：V244. 12 
+ 
+ 
+文献标识码：A 
+ 
+ 
+文章编号：1000-6893（2025）04-330824-14
+人工智能（Artificial Intelligence，AI）作为新一代技术变革的关键，在大数据收集与存贮能力提升、算力改进以及算法和架构优化的助力下，正在被各行各业广泛而迅速地采用，并产生深远的影响和改变，尤其在计算机视觉、语音识别、自主控制等领域已经取得举世瞩目的成绩。
+航空领域作为前沿技术的集聚地，也开启了
+［1］。欧盟航空安全局
+对人工智能技术的探索应用
+（European Union Aviation Safety Agency， EASA）于2020 年2 月发布人工智能路线图1. 0
+［2］，
+2023 年4 月推出人工智能路线图2. 0
+［3］作为对
+1. 0 版本的补充。其中根据安全影响不同将机器
+学习（Machine Learning，ML）在机载系统中的应用划分为人类辅助（LEVEL 1）、人类协同（LEVEL 2）和完全自主（LEVEL 3）3 个阶段，并规划在2025 年完成对飞行员辅助功能应用的适航审定。与此同时，启动多个相关项目进行适航要求及符合性标准的探索，包括联合空客、Dae‐ dalean 等公司，以基于视觉的跑道识别与检测、无人机感知避让等功能及设备试制为依托，对 LEVEL 1 机器学习应用的适航审定挑战及要求制定开展研究，并基于A350 飞机完成可视摄像头加改装及自动驾驶交联，演示验证了基于视觉识别技术的自动起降和滑行能力。美国联邦航
+收稿日期：2024-06-14；退修日期：2024-07-03；录用日期：2024-09-05；网络出版时间：2024-09-12 14：58 网络出版地址：https：//hkxb. buaa. edu. cn/CN/Y2025/V46/I4/330824
+基金项目：国家重点研发计划（2022YFB3904300）  * 通信作者．E-mail： jbai@cauc. edu. cn
+330824-1
+
+≦ 2 ≧
+航
+空
+空管理局（Federal Aviation Administration， FAA）也于2020 年开始联合波音、空客、柯林斯、霍尼韦尔等公司开展AFE87 项目，对机器学习的安全和适航性进行研究，并以通航为对象，完成了基于视觉的跑道着陆引导功能实现和飞行验［4］，相关产品已经基本研制完成。面对国内外证
+“呼之欲出”的基于ML 的机载系统/设备应用，亟待明确相关产品的安全性保证方法，推动人工智能技术应用发展。
+然而，机器学习作为人工智能中最具智能特征、最前沿的研究领域之一，与传统的机载系统/ 设备研制不同，它将系统/设备看作一个“ 黑［5］，通过海量的数据进行训练、验证和测试，拟盒”
+合输入输出关系，认知和建立系统预期行为模型，具有典型的“数据驱动”
+“机理隐藏”
+“模型复
+杂”等特征。一方面，支持自主决策等传统系统无法实现的功能，如基于卷积神经网络（Convolu‐ tional Neural Network，CNN）的机器视觉和识别，给航空领域带来巨大发展机会。另一方面，机器学习数据及模型的可信性评估也给航空安全及适航审定造成了前所未有的挑战。当前国际适航当局普遍认可的由SAE ARP4754A
+［6］、
+SAE ARP4761
+［7］、RTCA DO-178C
+［8］、RTCA 
+DO-254
+［9］等标准构成的机载设备研制安全保障
+体系已经无法完全适用，急需研究机器学习在机载系统中应用的适航审定技术，制定相关标准，确保飞行安全。
+尤其是在系统安全性定量评估方面，以SAE  ARP4761 为标准的评估方法仅考虑由硬件随机失效引起的可靠性问题。而ML 模型虽然从数学角度来看是确定的（如神经网络中的固定权重），但是测量系统的固有误差、模型架构误差、训练程序误差、真实世界场景变化等各方面均会不可避免的导致模型输出的不确定性，给传统安全性评
+［10］。包含ML 机载系统的适航安全性
+估带来挑战
+分析方法差异见表1。对于高安全机载系统而言，需要对模型不确定性进行量化评估。
+传统的不确定性包括认知不确定性（如模型架构误差、训练程序误差等）和随机不确定性（如测量系统的固有误差等）。ML 模型除了同样具有以上2 种不确定性外，还包括由ML 技术所特
+学
+报
+表1　机载系统安全性评估方法对比分析
+     Table 1　Comparative analysis of safety assessment 
+methods for airborne systems
+属性设计特征
+安全性致因适航符合性方法
+传统机载系统
+结构驱动、白盒、确定性输出
+① 硬件随机失效 ② 需求/设计错误
+SAE ARP4754A SAE ARP4761 RTCA DO-178C RTCA DO-254
+包含ML 的机载系统
+数据驱动、黑盒、机理隐藏模型复杂、不确定性输入/输出 ① 硬件随机失效+ 软件不确定性
+② 需求/知识学习/设计错误
+有的泛化能力导致的不确定性问题：即对于推理运行期间的任何新输入，输出都将取决于该输入与用于设计过程的数据集之间的相关性。这一点以及AI 模型固有的复杂性可能导致难以解释和不可预测的输出，并产生泛化误差。本文主要针对不确定性中的泛化误差进行研究，为ML 模型提供适当的泛化边界保证，并参与安全性定量评估。
+泛化边界理论最早在1971 年，Vapnik 和 Chervonenkis
+［11］提出VC 维的概念，但是仅适用
+于二分类模型。1989 年，Natarajan
+［12］将VC 维
+的应用范围扩展到了多元分类函数。但是根据 VC 理论推导出的神经网络VC 维通常很大，即神经网络对数据量要求非常大，容易过拟合，且得到的泛化边界较为宽松，缺乏实际指导意义。随后在1992 年Ben-David 等
+［13］学者研究了多元
+分类函数的概率近似正确（Probably Approxi‐ mately Correct，PAC）可学习性，并将Natarajan 的研究结果再泛化。PAC 学习理论不依赖先验分布，但是对于元素无穷多的集合无法给出泛化误差边界。1999 年，McAllester
+［14］建立了
+PAC-Bayes 理论，它不仅能够充分考虑PAC 性能度量，还能够充分利用先验信息，估计学习算法的边界问题，为分类器提供一个较紧的泛化误差边界，优化分类器的性能。2014 年，Bégin［15］根据PAC-Bayes 理论使用5 种不同的D 函等
+数计算在未知数据上运行时的泛化误差，训练数据占总数据集的10%，且D 函数为Kullback-Leibler divergence（KL）散度时误差值达到最理想状态，同时获得ML 算法的软件不确定性。但
+330824-2
+
+≦ 3 ≧
+航
+空
+是这些理论保证边界仍然较为松散，阻碍了在工
+［4］。
+程实践中的应用
+因此本文以基于CNN 的分类应用为典型对象，在ARP4761 标准框架下，基于条件高斯 PAC-Bayes 泛化理论提出一种面向CNN 分类功能的系统安全性评估方法。首先，基于PAC-Bayes 理论，通过条件高斯分布改进训练方法，优化泛化界，获取CNN 模型不确定性量化表示；其次，提出一种基于泛化界置信度的软件不确定性与硬件可靠性融合方法，获取CNN 部件的综合失效基础数据，支持整机/系统的定量安全性评估；最后，以基于CNN 的全球导航卫星系统
+学
+报
+（Global Navigation Satellite System，GNSS）干扰信号识别模块装机为案例，表明该方法对安全性评估的有效支撑作用，同时通过实验验证基于条件高斯的方法比标准PAC-Bayes 及VC 维都
+具有更紧的计算边界。 1　问题描述
+为实现当前ARP4761 标准对基于ML 组件的适用性，需要综合考虑ML 模型误差u、工程故障（包括软硬件设计错误和硬件随机失效所引起）和全局系统风险r，确定模型不确定性对系统风险水平的作用程度，具体描述见表2。
+表2　机器学习不确定性的安全危害影响及措施 Table 2　Hazards and measures of uncertainty of ML
+实例
+u 远高于r
+u 与r 具有相同量级 u 远低于r
+危害影响
+① 不确定性导致系统无法处于可接受风险水平 ② 仅通过标准来减少工程故障是无效的
+① 必须考虑所有故障源，综合模型不确定性导致的      故障/误差与工程故障，并达到系统可接受风险水平 ② 应用现有标准，确保工程故障处于良好的控制水平 ① 可仅考虑工程故障的作用，而忽略不确定性
+② 应用现有标准，确保工程故障处于良好的控制水平
+对于u 与r 的比较分析，以及“u 与r 具有相同量级”的情况，需要进一步深入剖析以下问题。
+1） 如何将模型不确定性和硬件失效综合考虑
+对于机载安全关键系统，采用定量安全性分析方法来评估诸如“飞机发生灾难性事件的概率
+应低于10
+−9/飞行小时”等安全性需求。然而，对
+于确定性的传统机载系统而言，其概率评估仅针对硬件发生的随机失效，不涉及软件的可靠性量化。但是，CNN 等机器学习技术基于统计概率而实现，具有固有不确定性，需要在安全性评估时综合考虑。尽管硬件失效与模型不确定性有相似之处，但这2 个领域对关键概念的定义和解释不同，给建立面向ML 系统的安全性评估方法造成挑战。
+2） 如何将模型在数据集（已知数据）上评估形成的性能转换为运行（未知数据）性能
+统计学习理论为ML 模型的泛化能力提供了保证，通过计算获取“泛化边界”或“泛化区间”。
+缓解措施
+必须在系统层面引入独立于ML 模型的缓解措施，确保不确定性得到正确处理
+ML 模型与非预期事件直接关联，应考虑采用双重或三重故障保护机制
+泛化边界是一个数值，它表示模型在未知数据上的最大误差范围。如果模型的误差边界值较小，说明该模型具有较好的泛化性能，可以在未知数据上获得较高的预测精度；如果模型的误差边界值较大，说明该模型具有较差的泛化性能，可能在未知数据上表现不佳。
+Vapnik 和Chervonenkis
+［11］开创性建立了学
+习算法的泛化能力与其假设空间复杂度之间的关系。从那时起，推导出了各种形式的边界。
+良好的泛化保证意味着“样本内误差”
+（即模
+型的训练误差）应该是“样本外误差”
+（即系统运
+行期间计算的误差）的良好近似。模型fŽ 的泛化区间可定义为
+G ( fŽ，D train )=| E out ( fŽ，L )- E in ( fŽ，D train，L )|
+（1）
+式中：E in 是样本内误差；E out 是样本外误差；χ 表示输入空间，D train 是χ 中采样的训练数据集；fŽ 是使用D train 训练出来的模型；L 是用于计算误差的误差度量。
+330824-3
+
+≦ 4 ≧
+航
+空
+泛化边界本质上是一个概率陈述，其概率取自输入空间χ 的固定大小的可能数据集。因此，对于某些给定的泛化区间容差ε，这些边界通常
+输出一个置信概率容差δ pD train ⊂χ[G ( fŽ，D train )< ε]> 1 - δ
+（2）
+该界限与数据的属性或学习算法相关，数据量通常会收紧泛化区间，而模型的复杂性会放松它。例如，基于VC 维的边界给出
+d vc ⋅ln(
+) + ln( )
+2
+G ( fŽ，D train )<
+| D train d vc
+|
+| D train
+式中：d VC 是模型族的VC 维。
+|
+3） 如何阐明概率的解释性问题
+1
+δ
+（3）
+当前主流的概率解释包括古典、频数论、和
+［16］。当应用于过去很少或未知事件的
+主观解释
+领域时，古典或频数论是存在较大争议的。该情况下，概率的主观解释更符合人类的认知：它表
+飞机级需求识别
+FHA:
+自上而下开展需求研制与确认
+-
+1） FHA
+系统级需求识别
+系统分解
+！
+部件级需求识别
+部件分解
+学
+报
+达了智能体对可能事件的信任程度。虽然这种解释有其自身的问题，但在安全性分析中包含不确定性量化和传播的情况下，目前它是最合适的
+［17-18］和模糊理
+解释。因此，可以结合贝叶斯理论
+［19］修正复杂系统安全性评估的不确定性。论
+2　基于泛化理论的安全性评估方法 2. 1　SAE ARP4761 标准方法
+SAE ARP4761 标准是当前国际适航领域普遍认可的机载系统安全性评估适航符合性方法。其结合系统研制V&V 模型过程，并将定量安全性分析与验证分为3 个连续迭代的部分，即功能危害分析（Functional Hazard Analysis， FHA），初步安全性分析（Preliminary System  Safety Analysis，PSSA）和系统安全分析（Sys‐ tem Safety Analysis，SSA），如图1 所示。
+部件设计飞机验证系统验证部件验证软件设计硬件设计
+部件验证部件集成
+图1　安全性评估V 模型
+系统验证系统集成 SSA
+自下而上开展需求验证
+-
+Fig. 1　V-shaped model of safety assessment
+一
+飞机验证
+一-
+件，如设备或项目失效，并将顶层系统安全性需
+在FHA 中，可以识别各个系统功能的失效状态（Failure Condition，FC），并分析其对系统任务和运行安全性的影响，定量地确定顶层系统安全性需求。
+2） PSSA
+在PSSA 中，根据系统架构，将各FC 为顶事件，建立相应的系统故障树分析（Fault Tree  Analysis，FTA），以识别导致失效状态的底事
+求向项目分配。
+3） SSA
+在SSA 中，可以通过故障模式及影响分析（Failure Mode and Effect Analysis，FMEA）识别底事件失效模式发生概率，并验证系统设计是否满足安全性需求，即FHA/PSSA 中识别的所有底事件和FC 风险都得到有效控制和消除。
+SAE ARP4761 详细给出了由于硬件失效而
+330824-4
+
+≦ 5 ≧
+航
+空
+导致安全性问题的定量评估方法，但没有涉及软件不确定性。这对于传统确定型机载系统是适用的，但却无法分析由于ML 模型固有不确定而导致的安全性问题。
+2. 2　基于泛化界置信度的不确定性与可靠性
+融合
+部件失效主要有以下4 种情况：① 硬件失效；② 软件失效；③ 硬件失效，同时造成软件失效；④ 软件失效，同时造成硬件失效等。
+但对于ML 模型来说，其固有不确定性是一种正常的输出响应特性，无法避免。虽然可能会导致安全性问题，但其并非属于软件失效范畴。在适航审查过程中，应通过研制保证等方法确保模型不确定性不会导致硬件失效。因此，综合①~③的情况，同时考虑硬件失效概率和软件模型不确定性，定义综合失效概率如式（4），并将其作为基于ML 组件失效概率，参
+学
+报
+与到机载系统的安全性评估中。
+然而，虽然模型不确定性与硬件失效都通过统计概率来表示，但定义及解释不同，无法直接进行融合。因此，在假设训练数据覆盖单次飞行的运行概念及所需处理的数据量下，可以根据式（3），将计算所得的泛化区间容差ε 作为性能指标，而将置信概率容差δ 作为相应的安全性指标，即每次飞行过程中模型性能超出安全
+边界的概率，并参与到综合概率计算 P i = P h +(1 - P h ) P m
+（4）
+式中：P i 为综合失效概率；P h 为硬件失效概率；
+P m 为ML 模型不确定性量化表示，P m=δ。 2. 3　基于泛化理论的安全性评估流程
+泛化边界理论是一种定量衡量ML模型不确定性的方法，添补了传统安全性评估标准的空白部分，为ML的广泛应用提供了便利。基于SAE ARP4761 框架，搭建ML部件的评估流程如表3所示。
+表3　面向ML 应用的安全性评估流程
+Table 3　Safety assessment process for ML application
+步骤
+步骤1：FHA 步骤2：PSSA
+步骤3：SSA
+活动
+在运行概念（ConOps）下进行FHA，关注训练数据对ConOps 的准确性和代表性 ① 定义安全性目标
+② 定义初步系统架构以满足安全性目标
+③ 衍生包括独立需求的安全性需求，满足目标和支持架构 ④ 定义和确认假设
+⑤ 分配研制保证水平（DAL）
+⑥ 基于泛化理论，在一定泛化边界ε的性能需求或假设下，获取概率容差δ，定义为模型不确定性量化表示。 ⑦ 定义部件可靠性，与不确定性融合。
+⑧ 分析并减缓运行设计域之外输入数据对ML 单元的影响
+⑨ 执行AI/ML 单元失效模式影响分析执行最终的安全性评估
+与传统流程相比，主要针对ML 不确定性特征，增加了步骤2 中⑥和⑦活动。此外，为避免运行数据与训练数据分布不一致的情况导致安全风险，还需要定义步骤2 中⑧活动，通过分布外检
+测等方式来缓解模型对安全的影响。 2. 4　PAC-Bayes 理论及改进
+计算泛化误差边界的理论有VC 维理论、PAC 学习边界理论和贝叶斯学习等理论。VC 维理论得到的泛化边界比较宽松，PAC 学习理论不依赖先验分布，但是对于元素无穷多的集合无法给出泛
+化误差边界，传统的贝叶斯学习太过于依赖先验分布，当先验分布不确定时，模型的泛化误差难以确定。经过研究表明，对于基于ML 的分类器而言，当前在实践应用中最紧凑的有效边界是PAC 学习理论和贝叶斯学习相结合的PAC-Bayes边界
+［20-21］。
+2. 4. 1　标准PAC-Bayes 理论
+PAC-Bayes 理论是一种与算法和数据都相关的统计学习理论，刻画了学习算法的经验风险与期望风险之间偏差，由后验分布下的经验误差和复杂度项2 部分组成。
+330824-5
+
+≦ 6 ≧
+航
+空
+该定理提供了1 个界限，即泛化误差的上界与经验误差及KL 散度之间的关系。该上界是对于所有可能假设的平均性能进行评估。较小的KL 散度表示先验分布与后验分布之间的相似性更高，因此可以获得更紧凑的上界。这使得PAC-Bayes 方法可以在学习过程中进行先验知识的融入，从而提供更好的泛化性能。
+经验误差是模型在训练集上的误差，经验误
+差C
+C
+S 可表示为
+S = Pr( x，y ) ~S ( c( x )≠y )= 1
+n n ∑ i = 1
+I ( c( xi )≠yi )（5）
+式中：S 是训练样本集，c 是分类器，n 是训练集的样本大小，I 是度量预测分布与真实分布接近
+程度的函数，这里代表交叉熵损失函数。 I =-∑i = 1
+n
+yi ln yŽ i
+（6）
+式中：y 是真实标签值，yŽ 是预测值。总的交叉熵为多标签分类任务中每一类的交叉熵之和，交叉熵损失函数值越小，表示预测分布越接近真实分布，网络模型越优越。
+复杂项数学表达式如下 Q ( c )||P ( c ) + ln(
+KL[ ϵ =
+n
+]
+2
+δ
+n
+)
+（7）
+式中：δ ∈( 0，1 ] 是置信容差，KL 代表散度，用来衡量先验分布P ( c ) 和后验分布Q ( c ) 之间的差异，先验分布和后验分布都是有关网络参数θ（例如，权重w）的高斯分布。先验分布是网络训练之前人为设置的参数分布，经过迭代训练对参数进行不断调优之后得到网络参数的后验分布，并根据此时的参数值计算泛化边界值，即分类模型在未知数据上的真实误差Q D。
+PAC-Bayes 边界对于所有分类器c 上的先验分布P（c），以及任何δ ∈( 0，1 ]，在1 - δ 置信度下
+如式（8）所示 Pr(
+∀Q ( c )：KL( Q
+S||Q D )≤)
+KL( Q ( c )||P ( c ) )+ ln ( 2
+n
+式中：Q
+δ
+n
+S 表示平均训练误差，Q
+)
+≥1 - δ （8）
+S = E c~QC
+S；Q 表
+学
+报
+示分类器的分布情况；分类器c 从Q 中采样得到。
+在概率至少为1 - δ 情况下，对于任何后验分布Q，真实误差Q D 的上限数学表达式如式（9）所示
+Bound = Q D ≤
+KL( Q ( c )||P ( c ) )+ ln(
+| | | | |||
+Q
+S
+| |
+|
+n
+2
+δ
+n
+)（9）
+PAC-Bayes 的训练过程如下：
+1） 固定PAC 参数δ∈（0，1）和网络随机参数的先验概率分布P。
+2） 选取n 个独立同分布的数据点，并正确标注，构成训练集S。
+3） 计算可得到最小泛化界的最优后验Q。 4） 实现1 个随机网络，其参数分布为Q。
+2. 4. 2　基于条件高斯的PAC-Bayes
+标准PAC-Bayes 理论在一般概率分布下均可提供泛化边界，但是通常需要采用交叉熵等代理损失函数来避免误分类损失的零梯度问题，从而产生了代理误差。而可证明对于单隐
+［22］。
+含层随机网络，其输出必然收敛于高斯分布并且根据文献［23］，多层随机分类器的输出分布则由最后1 个隐含层输出确定。因此，可以通过调节最后1 个隐含层的参数为独立高斯随机变量，使得最后网络输出服从高斯分布。这样就能够充分利用高斯分布的特性，如均值和标准差，对梯度进行无偏估计来避免零梯度问题，从而支持不采用任何代理损失函数，而直接通过误分类损失来进行优化，消除代理误差，提供更准确的泛化误差界限，弥补了标准PAC-Bayes 无法针对输出服从特定分布的缺陷，并且简化PAC-Bayes 边界计算，在工程实际应用问题中更具有价值，具体过程如下。
+假设输入为x，H ( x ) 表示最后1 个隐含层的输出，φ 表示为激活函数，W 和B 表示线性输出层的权重和偏置，网络输出为
+F ( x )= Wϕ( H ( x ) )+ B
+（10）
+网络输出服从高斯分布是使用条件高斯 PAC-Bayes 理论计算泛化界的先决条件，为保证
+330824-6
+
+≦ 7 ≧
+航
+空
+输出服从高斯分布，对隐含层进行适当调节。网络输出是
+F ( x )= Wϕ( H ( x ) )+ B~N ( M ( H )，V ( H ) )
+（11）
+式中：M ( H ) 和V ( H ) 表示网络输出的均值和方差，通过网络参数的均值m 及方差s 来表达示如下
+■ ■ ■ ■ ■ ■ ■■■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■■ ■ ■ ■ ■ ■
+M i ( H )=∑
+j
+        ∑ j
+m
+E Q(
+)
+W ij ϕ( H j )+ E Q(
+ji ϕ( H j )+ m W
+V i ( H )=∑
+j
+        ∑ j [
+s
+V Q(
+ji ϕ( H j ) W
+B i
+)
+W ij ϕ( H j )
+]
+2
++ ( s
+i ) B
+2
+2 +V Q(
+) B i =
+) B i =
+（12）
+并且通过调整超参数（m，s）来使得PAC-
+Bayes 边界值最小。具体训练流程算法如表4 所示。
+表4　条件高斯PAC-Bayes 训练流程
+    Table 4　Conditional Gaussian PAC-Bayes training 
+process
+步骤 1：
+2： 3： 4： 5：
+6： 7： 8： 9： 10： 11： 12：
+流程
+初始化参数先验分布P；训练样本集S；学习率η；迭代
+次数T；网络参数后验和先验的均值及方差( m，s ) For t in T：
+       隐含层的输出函数θ ←Q~P
+       最后一个隐含层的输出函数h = h( S，θ )        网络输出的均值
+M = M ( h，m )= m Wφ( h )2 + m B        网络输出的方差
+V = V ( h，s )= sWφ( h )2 + sB2
+       经验误差Q
+S = l ( M，V )
+       真实误差Bound = kl-1 ( Q
+S，ε )
+       更新网络参数θ ←θ - η∇Bound
+      Return θ     End
+得到CNN 分类模型识别准确率、置信度δ，以及真实误差Q D 的上限
+3　案例分析
+以下将以基于CNN 的GNSS 干扰信号识
+学
+报
+别模块装机应用为案例，说明CNN 分类识别模型建立，通过VC 维、标准PAC-Bayes 和条件高斯改进方法计算泛化误差，并比较相关性能。最后将模型不确定性量化表示与SAE  ARP4761 安全性评估过程进行融合，表明改装案例的符合性。
+3. 1　基于CNN 的GNSS 干扰信号识别模型
+设GNSS 接收机的基带信号为y ( n )，包含有用信号s( n )，干扰信号j( n )和噪声v ( n )共3 部分，可表示为
+y ( n )= s( n )+ j( n )+ v ( n )
+（13）
+对于干扰信号j( n )，主要关注的是压制式干扰，包括单音干扰（Continuous Wave Interfer‐ ence，CWI）、多音干扰（Surplus Continuous  Wave Interference，SCWI）、线性扫频干扰（Lin‐ ear Frequency Interference，LFI）及混合干扰模式。不同的模式具有不同的数学模型特征，因此需要在进行抑制之前进行类型识别，支持后续更有针对性的干扰抑制实现。
+GNSS 信号与干扰信号的干信比在给定范围内变化，干扰信号频率在给定范围内取值。根据以上2 种参数创建包含5×10
+4个混合信号时频图
+的数据库，其中3×10
+4个图像（每种干扰类型6×
+10
+3个图像）用于训练，2×10
+4个图像（每种干扰类
+型4×10
+3个图像）用于测试，创建时频图数据库的
+参数如表5。P 为北斗信号的功率，fJ 和fcswp 为干扰信号的频率，U 表示参数值在给定范围内均匀变化，JSR 表示干扰信号功率与北斗信号功率的比值，SNR 表示北斗信号功率与高斯白噪声功率的比值。
+表5　信号参数设置
+Table 5　Signal parameter settings
+信号参数 P/dBw
+fJ（CWI）/MHz fJ（SCWI） /MHz fcswp（LFI）/MHz
+JSR/dB SNR/dB
+330824-7
+数值 −160
+U ( 3. 8，4. 2 )  U ( 3. 8，4. 5 )  U ( 4. 1，4. 5 ) （−5，50） 45
+
+≦ 8 ≧
+航
+空
+CNN 通过卷积层和池化层自动提取特征的能力更强，更易于通过时频图学习来解决复杂
+［24］。因此，案例中基于该方法
+的干扰分类问题
+搭建识别CNN 网络结构如图2 所示，包含4 个卷积层、4 个池化层、1 个全连接层、2 个线性层，激活函数选取ReLU 函数，迭代算法使用Adam 算法，参数设置为alpha=0. 001、beta1=0. 9、
+beta2=0. 999 和epsilon=1×10
+−8。在实验过程
+中尝试多种不同尺寸的时频图、卷积核和池化
+Input Convl(13, 13)
+ReLU Pooling(4, 4)
+Conv2(9, 9) ReLU
+学
+报
+窗口进行网络训练，从识别准确率和识别时间两个角度考虑，最终选取像素为228×228 的信号时频图进行4 次迭代训练。CNN 的网络各层的输入、输出参数分别如表6。在标准PAC-Bayes 方法中，采用交叉熵损失作为优化目［24］。在条件高斯PAC-Bayes 方法中，则没有标
+采用任何代理函数，而是直接通过基于高斯分布的误分类损失作为优化目标，减少代理误差。
+Conv3(3, 3)
+Pooling(4, 4)
+表6　网络结构参数
+ReLU
+Conv4(2, 2)
+Pooling(2, 2)
+ReLU Pooling(2, 2)
+图 2　网络框架图
+Fig. 2　Network structure
+Full_con Linearl Linear2 Softmax Output
+3. 2　泛化误差计算及有效性评估
+Table 6　Network structure parameter
+网络层 Conv1 Conv2 Conv3 Conv4 Full_con Linear1 Linear2
+卷积核（13，13）（9，9）（3，3）（2，2）
+激活函数 ReLU ReLU ReLU ReLU ReLU ReLU Softmax
+输出维度
+（216，216，10）（208，208，15）（50，50，20）（49，49，30）
+17 280 100 5
+3. 2. 1　模型训练结果
+为使模型具有更好的泛化能力，CNN 网络需要满足以下条件。
+适当的模型复杂度：神经网络模型复杂度应该适中。过于简单的网络可能无法捕捉到数据中的复杂模式，而过于复杂的网络可能会导致过拟合。
+330824-8
+
+≦ 9 ≧
+航
+空
+充足的训练样本：神经网络需要充足的训练样本来学习数据的分布。
+合理的优化算法：本文使用的是动量随机梯度下降算法，动量为0. 9。
+通过训练集和测试集在分类函数上的损失函数值及准确度来判断模型是否达到良好分类情况。如果训练集的误差随迭代次数迅速下降且趋向平稳、准确度逐渐升高且趋向平稳，说明模型不存在欠拟合。而基于测试集的测试误差与训练误差结果相近，说明模型泛化能力较好。
+2
+oena
+2
+Step
+-0.015
+-0.004
+se
+-0.008-0.012-0.016
+0
+-0.011 1
+-0.007 Bias
+2 Step
+3
+-0.003
+学
+报
+此时应用泛化理论得到的边界值最紧，对应的置信度可用于机载导航系统安全性评估。可测得案例中模型训练误差为0. 022 5，准确度为 97. 75%，测试误差为0. 028，准确度为97. 2%。通过对比分析，表明模型在未知数据上的表现与理论预测一致，具有较高的泛化性能。
+此外，也可以通过可视化训练过程中参数值的变化以及训练过程中的参数θ（偏置b、权重 w）的更新来分析条件高斯方法中对最后1 个隐含层的参数调整情况，如图3 和图4 所示。
+oan
+630 420 210
+Step
+-0.08
+(a)偏置和权重的直方图
+0.08 0.04
+0-0.04-0.08
+4
+(b)偏置和权重的数值分布图
+0
+-0.04
+0.001 97 Weight
+1
+图 3　经过第1 个卷积层后的参数分布情况
+2
+0.04
+Step
+Fig. 3　Parameter distribution after the first convolutional layer
+图3（a）和图4（a）的从左到右依次代表偏置和权重的直方图，横坐标代表权重的分布范围，右侧坐标表示训练次数，每个切片表示1 次数据采集过程中的情况。同样，图3（b）和图4（b）图从左到右依次表示偏置和权重的数值分布图，与直方图显示的数据源是相同的。横坐标为训练的次数，纵坐标为取值范围。不同的颜色表示取某个区域值的频次，颜色越深表示出现的频次越多。
+以权重为例进行分析，经过第1 个卷积层之后，通过直方图可知某次迭代中，权重值在分布范围内每个数值出现的频次，如图3（a），黑色曲线代表在第3 次迭代结束后，权重值等于0. 001 97 出现了626 次。4 次参数更新迭代完成，经过最后1
+3
+0.08
+4
+个线性层之后权重收敛到±0. 01 附近，偏置收敛到−0. 008 附近，并且服从高斯分布。
+3. 2. 2　不同方法下泛化边界计算及对比
+分别通过VC 维、标准PAC-Bayes 和条件高斯PAC-Bayes 方法获取基于CNN 的GNSS 干扰信号识别模型在不同置信度下的泛化边界，如图5 所示。VC 维方法仅与模型复杂度和数据集大小相关，与数据和算法无关，因此其边界值相对平稳，也最为保守，受置信度影响小。测得其边界值为0. 32，对应最低准确度为68%。而标准或条件高斯PAC-Bayes 方法均与数据和算法相关，在数据集确定的情况下，受初始先验
+330824-9
+
+≦ 10 ≧
+oena
+sea
+28 21 14 7
+Step
+-0.008
+0.02 0.01
+0-0.01
+0
+0.40 0.35 0.30
+直界边
+0.25 0.20 0.15 0.10 0.05
+0
+1
+2
+3
+0 1
+4
+0.008 Bias
+2 Step
+0.016
+1 3
+航
+空
+0.024
+学
+报
+Koenb 5 × 105
+3 × 105 1 × 105
+Step
+-0.10
+(a)偏置和权重的直方图
+0.10 0.06 0.02-0.02-0.06-0.10
+4
+0
+(b)偏置和权重的数值分布图
+-0.06
+1 1
+图 4　经过最后1 个线性层后的参数分布情况
+4.99 ×105
+0.001 31 Weight
+Y 2 Step
+Fig. 4　Parameter distribution after the last linear layer
+VC
+Cond-PACbayes Std-PACbayes
+5
+6
+7
+置信度/10-5
+图5　不同方法下的泛化边界值
+8
+9
+ Fig. 5　Generalization boundary values for the Different 
+Methods
+参数设置和训练过程等影响，随置信度的改变呈现一定波动下降的趋势。但由于条件高斯方法充分利用了高斯分布特性，比标准方法的泛化界会更紧，更能反映实际情况下的真实边界值。针对案例模型测得PAC-Bayes 最佳边界值为0. 178，对应最低准确度为82. 2%。条件高斯 PAC-Bayes 最佳边界值为0. 097，对应最低准确度为90. 3%。假设离线训练结束后加载到机载系统上的推理模型参数固化，不再需要训练过程，此时模型的泛化边界也随之固化。如果在该误差边界能够满足设备性能需求，则对应置
+0.06 1 3
+0.10 4
+信度为δ = 4 × 10
+-5，可作为模型不确定性度量
+值，进行数据融合和故障树计算。 3. 3　安全性评估
+对GNSS 定位接收机加改装，以ML 替代传统干扰识别技术对压制式干扰类型分类，并将基于ML 的定位接收机应用于机载定位导航系统中。加改装的接收机如图6 所示，紫色框中的红色模块是本文用来替代传统算法的ML 识别算法，有效改善了识别效率，但其不确定性是否会使典型机型失效状态“在偏远地区飞行时丧失导航定位功能”
+（重大类）的失效概率超出定量安全
+性目标（1×10
+−5/飞行小时）是本文关注的重点。
+以下详细介绍借助故障树（Fault Tree Analysis，  FTA）分析方法进行定性和定量的安全性评估过
+程，假设每次飞行1. 275 h。 3. 3. 1　故障树建立
+在SAE ARP4761 中，通过故障树分析确定导致顶事件发生的失效组合和其发生概率，对系统的安全性和可靠性进行定量分析。
+此处在该机型传统安全性评估及FTA 基础上，结合CNN 干扰识别功能的改装，明确涉及的故障树事件为“左侧接收机失效”，如图7 所示，并在
+330824-10
+
+≦ 11 ≧
+ 
+混叠信号
+天线
+前置放大器
+下变频器
+A/D 转换器
+射频前端处理
+航
+空
+学
+CNN干扰识别
+报
+数字信号处理器
+信号跟踪环路
+基带数字信号处理
+图 6　基于ML 干扰识别的定位接收机内部结构图
+导航/接收机处理器
+定位导航运算控制显示单元
+Fig. 6　Internal structure of positioning receiver based on ML interference recognition
+左侧接收机失效
+干扰处理功能失效
+硬件完好, ML 识别模型不确定性超出限制
+信号处理模块硬件失效
+捕获跟踪模块失效
+故障检测模块失效
+基带数字信号处理模块失效
+导航定位功能失效
+定位解算模块失效
+伪距测量解算模块失效
+图 7　包含ML 模块的FTA 分析
+Fig. 7　FTA considering the ML module
+其下层级中增加“干扰处理模块失效”，有以下任何 1 个事件发生时，可导致该失效：① 硬件完好，但 ML 模型不确定性超出限制；② 信号处理模块硬件失效。其中，通过借助条件高斯PAC-Bayes 边界理论获取ML 模型的失效概率为δ = 4 × 10
+-5/每
+电文缓冲解析模块失效
+位置解算模块失效
+串口数据模块失效
+速度解算模块失效
+次飞行，参与故障树定量计算。其他失效概率数据及故障树结构均来自国内某型号的安全性数据，如表7 所示。该失效状态相关的故障树较大，限于篇幅限制及型号要求无法完全展开，仅对底层GNSS 接收机作为干扰识别功能改装扩展部分进行说明。
+330824-11
+
+≦ 12 ≧
+编号 1 2 3 4 5 6 7 8 9 10
+表7　故障树底事件失效数据
+Table 7　Failure data of basic events in FTA
+故障树底事件
+信号处理模块硬件失效捕获跟踪模块失效
+基带数字信号处理模块失效电文缓冲解析模块失效
+串口数据模块失效故障检测模块失效
+伪距测量解算模块失效
+位置解算模块失效速度解算模块失效
+硬件完好，ML 不确定性导致性能超出限制
+3. 3. 2　故障树分析
+航
+失效概率/每次飞行−1
+3. 5×10−6 4. 6×10−6 6. 1×10−6 2. 7×10−6 3. 5×10−6 4. 3×10−6 5. 5×10−6 5. 7×10−6 4. 9×10−6 4. 0×10−5
+空
+硬件完好情况下，由泛化边界理论获取ML 识别算法的失效概率为δ = 4 × 10
+-5/每次飞
+行，根据式（1）带入故障树自下而上计算得顶层功能失效概率为Q = 7. 9 × 10
+-8/每次飞行，在
+重大类安全性目标范围之内，不会给机型的飞行安全造成不可接受的风险。
+4　结 
+论
+CNN 模型已经在诸多领域广泛应用于图像的分类识别。然而，当其应用于机载系统时，必须满足相关的适航安全性要求。本文在SAE  ARP4761 适航标准框架下，通过条件高斯分布改进PAC-Bayes 训练方法，优化泛化界，获取CNN 模型不确定性量化表示；并利用泛化界置信度实现软件不确定性与硬件可靠性融合，获取CNN 部件的综合失效基础数据。最后，以飞机在偏远地区飞行时丧失导航功能为失效状态构建故障树，定量分析ML 软件不确定性对顶层功能失效的影响，完成安全性评估。表明该方法对适航安全性评估的有效支撑作用，为相关技术的装机实现提供了可行的符合性方法。同时通过实验验证基于条件高斯的方法比标准PAC-Bayes 及 VC 维都具有更紧的计算边界。
+后续在本文研究的基础上，还将对除泛化误差以外的其他不确定性部分（认知或随机）进行量化方法研究，并与泛化误差、硬件可靠性充分融
+学
+报
+合，更准确的获取CNN 部件综合失效数据，支持安全性评估。其次，本文方法也仅针对参数随机的机载CNN 分类器进行了研究，后续还会扩展研究针对其他形式的机器学习方法应用，如回归分析模型、强化学习模型等。此外，实际应用中，基于条件高斯PAC-Bayes 的泛化界在面对超大规模数据集时可能会造成计算成本过高，本文中方法对该类应用场景的适用性还有待进一步研究。
+参 
+考 
+文 
+献
+［1］刘嘉琛， 董磊， 陈曦， 等. 基于改进STPA-DEMATEL
+的智能航电系统致因要素分析［J］. 系统工程与电子技术， 2024， 46（6）： 2023-2033.
+LIU J C， DONG L， CHEN X， et al. Analysis of causal  factors of intelligent avionics system based on improved  STPA-DEMTEL［J］. Systems Engineering and Elec‐ tronics， 2024， 46（6）： 2023-2033 （in Chinese）.
+［2］PATRICK K Y. Artificial intelligence roadmap： A 
+human-centric approach to AI in aviation（version1.0）［R］. Cologne： EASA， 2020.
+［3］PATRICK K Y. Artificial intelligence roadmap： A 
+human-centric approach to AI in aviation（version2.0）［R］. Cologne： EASA， 2023.
+［4］JEAN C， XAVIER H， GEORGES R， et al. Concepts 
+of design assurance for neural networks ［R］. Cologne：  EASA， 2020.
+［5］TORENS C， DURAK U， DAUER J C. Guidelines and 
+regulatory framework for machine learning in aviation［C］∥Proceedings of the AIAA SCITECH 2022 Forum.  Reston： AIAA， 2022.
+［6］JOHN D， ERIC P，BOB M， et al. Guidelines for devel‐
+opment of civil aircraft and systems： ARP4754A［S］.  Warrendale： SAE International， 2011.
+［7］JOHN D， LARRY L， MICHAEL B， et al. Guidelines 
+and methods for conducting the safety assessment pro‐ cess on civil airborne systems and equipment： ARP4761［S］. Warrendale： SAE International， 1996.
+［8］ROGER S， DANIEL H， MICHAEL D， et al. Software 
+considerations in airborne systems and equipment certifi‐ cation： DO-178［S］. Washington D.C： RTCA， 2011.
+［9］ROBERT C， LEE J， AMAUD D， et al. Design assur‐
+ance guidance for airborne electronic hardware： DO-254［S］. Washington D.C： RTCA， 2000.
+［10］JAKOB G. A survey of uncertainty in deep neural net‐
+works［DB/OL］. arXiv preprint： 2107.0334， 2022.
+［11］VAPNIK V N， CHERVONENKIS A Y. On the uni‐
+330824-12
+
+≦ 13 ≧
+航
+空
+form convergence of relative frequencies of events to  their probabilities［J］. Theory of Probability & Its Appli‐ cations， 1971， 16（2）： 264-280.
+［12］NATARAJAN B K. On learning sets and functions［J］. 
+Machine Learning， 1989， 4（1）： 67-97.
+［13］BEN-DAVID S， CESA-BIANCHI N， HAUSSLER 
+D， et al. Characterizations of learnability for classes of｛0， ..， n｝-valued functions［J］. Journal of Computer and  System Sciences， 1995， 50： 74-86.
+［14］MCALLESTER D A. PAC-Bayesian model averaging
+［C］∥Proceedings of the twelfth annual conference on  Computational learning theory. New York： ACM， 1999.
+［15］BÉGIN L， GERMAIN P， LAVIOLETTE F， et al. 
+PAC-Bayesian theory for transductive learning［C］∥Pro‐ ceedings of the Seventeenth International Conference on  Artificial Intelligence and Statistics. Reykjavik： PMLR，  2014.
+［16］李旭燕， 任晓. 主观解释的新发展： 主体交互解释［J］. 心
+智与计算， 2007， 1（3）： 293-299.
+LI X Y， REN X. The new development of subjective in‐ terpretation： Subject interaction interpretation［J］. Mind  and Computing， 2007， 1（3）： 293-299 （in Chinese）.
+［17］WASHINGTON A， CLOTHIER R A， WILLIAMS B 
+P. A Bayesian approach to system safety assessment and  compliance assessment for unmanned aircraft systems［J］. Journal of Air Transport Management， 2017， 62：  18-33.
+学
+报
+［18］WASHINGTON A， CLOTHIER R， NEOGI N， et al. 
+Adoption of a Bayesian belief network for the system  safety assessment of remotely piloted aircraft systems［J］.  Safety Science， 2019， 118： 654-673.
+［19］王海朋， 段富海. 复杂不确定系统可靠性分析的贝叶斯网
+络方法［J］. 兵工学报， 2020， 41（1）： 171-182.
+WANG H P， DUAN F H. Bayesian network method  for reliability analysis of complex uncertainty systems［J］. Acta Armamentarii， 2020， 41（1）： 171-182 （in  Chinese）.
+［20］LANGFORD J . Tutorial on practical prediction theory 
+for classification［J］. Journal of Machine Learning Re‐ search， 2005， 6： 273-306.
+［21］MCALLESTER D A. PAC-Bayesian stochastic model 
+selection［J］. Machine Learning， 2003， 51（1）： 5-21.
+［22］BIGGS F， GUEDJ B. Differentiable PAC-bayes objec‐
+tives with partially aggregated neural networks［J］. En‐ tropy， 2021， 23（10）： 1280.
+［23］CLERICO E， DELIGIANNIDIS G， DOUCET A. 
+Wide stochastic networks： Gaussian limit and PAC-Bayesian training ［DB/OL］. arXiv preprint： 2016.  09798， 2021.
+［24］XU H， CHENG Y F， LIANG J D， et al. A jamming rec‐
+ognition algorithm based on deep neural network in satel‐ lite navigation system［M］∥Lecture Notes in Electrical  Engineering. Singapore： Springer Singapore， 2020：  701-711.
+（责任编辑：佟路）
+330824-13
+
+≦ 14 ≧
+航
+空
+学
+报
+Safety assessment for airborne CNN classifier based on  conditional Gaussian PAC-Bayes
+MA Zan1， BAI Jie1，*， CHEN Yong2， LIU Ruihua1， ZHANG Yanting1
+1.  Key Laboratory of Civil Aircraft Airworthiness Certification Technology， Civil Aviation University of China， 
+Tianjin 
+300300， China
+2.  COMAC Shanghai Aircraft Design & Research Institute， Shanghai 
+200216， China
+Abstract：To address the airworthiness safety challenges caused by inherent uncertainty outputs of machine learning  technology in airborne systems， a system safety assessment method based on the generalization theory is proposed  for CNN classification under the framework of SAE ARP4761standards.  First， based on the PAC-Bayes theory， the  training method is improved through conditional gaussian process to optimize the generalization bound and obtain a  quantified representation of the uncertainty of the CNN model.  Second， an integration method for software uncertainty  and hardware reliability based on generalization bound confidence is proposed to obtain comprehensive failure basic  data of CNN components， supporting quantitative safety assessment of the aircraft/system.  Finally， taking the air⁃ borne GNSS interference signal recognition module based on CNN as a case， the proposed method is shown to be ef⁃ fective in safety assessment， and is also experimentally verified that the generalization boundary based on conditional  gaussian process has a tighter computational boundary than that of ordinary PAC-Bayes and Vapnik-Chervonenkis  dimensions.
+Keywords：airborne CNN classifier；PAC-Bayes；SAE ARP4761；conditional Gaussian；airworthiness safety
+Received：2024-06-14；Revised：2024-07-03；Accepted：2024-09-05；Published online：2024-09-12 14：58 URL：https：//hkxb. buaa. edu. cn/CN/Y2025/V46/I4/330824
+Foundation item：National Key Research and Development Program of China （2022YFB3904300）  * Corresponding author.  E-mail： jbai@cauc. edu. cn
+330824-14
+

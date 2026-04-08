@@ -1,0 +1,558 @@
+2026-03-12 18:49:29
+
+≦ 1 ≧
+74
+桥梁建设 
+ 2026 年第 56 卷第 1 期（总第 301 期）
+Bridge Construction， Vol. 56， No. 1，  2026 （Totally No. 301）
+文章编号：1003-4722（2026）01-0074-08
+DOI：10.20051/j.issn.1003-4722.2026.01.010
+基于IWPA⁃AK⁃SS 的钢筋混凝土拱桥抗震动力
+可靠度分析
+张基进
+1，2，田仲初
+2，韩洪举
+3，彭文平
+4，张祖军
+4
+（1. 贵州路桥集团有限公司，贵州 贵阳550001； 2. 长沙理工大学 土木与环境工程学院，湖南 长沙 410114； 3. 贵州交通建设集团有限公司，贵州 贵阳 550000； 4. 湖南文理学院 土木建筑工程学院，湖南 常德 415000）
+要：针对钢筋混凝土拱桥在非平稳随机激励下的抗震动力可靠度问题，提出一种子集模拟法（SS）摘
+与主动学习Kriging 代理模型结合改进狼群算法（IWPA）的高效计算方法（IWPA-AK-SS）。该方法首先通过线形过滤器-脉冲响应法与调制函数对地震作用进行离散，得到非平稳随机地震激励模型；然后采用 IWPA 算法进行Kriging 代理模型参数寻优，并基于IWPA 算法与学习函数的并行加点策略优化Kriging 代理模型；最后采用SS 方法和优化后的IWPA-AK 代理模型计算桥梁的失效概率，并以木蓬特大桥（主跨165  m 的钢筋混凝土拱桥）为背景进行抗震动力可靠度分析。结果表明：与其它算法对比，IWPA-AK-SS 方法计算结果精度较高，且所需试验点数与抽样点数均较小；IWPA-AK 结构响应面模型的预测响应拟合直线与真实响应直线基本吻合，拟合精度满足要求；采用IWPA-AK-SS 方法计算得到该桥在地震随机激励作用下的失效概率为1.414×10
+−4，对应的可靠度指标为3.76，可靠度满足规范要求，结构处于安全状态。
+关键词：钢筋混凝土拱桥；随机地震作用激励；改进狼群算法；Kriging 代理模型；子集模拟法；并行加点策略；抗震动力可靠度
+中图分类号：U448. 22；U442. 55
+文献标志码：A
+Seismic Dynamic Reliability Analysis of Reinforced Concrete Arch 
+Bridge Based on IWPA-AK-SS
+ZHANG Jijin
+1， 2，TIAN Zhongchu
+2，HAN Hongju
+3，PENG Wenping
+4，ZHANG Zujun
+4
+（1. Guizhou Road & Bridge Group Co.， Ltd.， Guiyang 550001， China； 2. School of Civil and Environmental Engineering，  Changsha University of Science & Technology， Changsha 410114， China； 3. Guizhou Communications Construction  Group Co.， Ltd.， Guiyang 550000， China； 4. School of Civil Engineering and Architecture， Hunan University of 
+Arts and Science， Changde 415000， China）
+Abstract: This study investigates the seismic dynamic reliability of the reinforced concrete （RC） arch  bridge under non-stationary random excitation and presents an efficient calculation method—IWPS-AK-SS that  is developed based on the combination of subset simulation （SS）， Kriging surrogate model and improved wolf  pack algorithm （IWPA）. Firstly， the seismic action is discretized by a linear filter pulse response method and  modulation function to obtain the non-stationary random seismic excitation model. Secondly， the IWPA is used  to optimize the parameters of the Kriging surrogate model， and the latter is in turn updated based on the parallel  point adding strategy of IWPA and learning function. Finally， the SS method and the optimized Kriging  surrogate model are used to calculate the failure probability of the bridge. The Mupeng Bridge， which is a RC  收稿日期：2024-09-06
+基金项目：国家自然科学基金项目（52078058）；贵州省交通运输厅科技项目（2017-123-007）；湖南文理学院博士科研启动项目（24BSQD45）
+Project of National Natural Science Foundation of China （52078058）； Science and Technology Project of Department of  Transportation of Guizhou Province （2017-123-007）； Doctoral Research Start-up Project of Hunan University of Arts and Science （24BSQD45）
+作者简介：张基进，正高级工程师，E-mail：zhangjijin1987@126.com。研究方向：公路及桥梁工程施工。
+通信作者：张祖军，讲师，E-mail：zhangzujun2022@163.com。研究方向：桥梁与结构试验检测新技术与桥梁状态评价。
+
+≦ 2 ≧
+基于IWPA-AK-SS 的钢筋混凝土拱桥抗震动力可靠度分析 
+ 
+张基进，田仲初，韩洪举，彭文平，张祖军 
+75
+arch bridge with a main span of 165 m， is used as a case. It is concluded that compared with other algorithms，  the IWPA-AK-SS shows higher calculation accuracy and needs less testing and sampling points. The fitted line  of predicted responses from the IWPA-AK structural response surface model aligns well with the true response  line， and shows required fitting accuracy. The failure probability of the RC arch bridge structure calculated by  the IWPA-AK-SS method under the action of earthquake random excitation is 1.414×10
+−4， and the 
+corresponding reliability index β is 3.76， indicating that the reliability of the RC arch bridge meets the code  requirements， and the structure is in a safe state.
+Key words: RC arch bridge；random seismic excitation；improved wolf pack algorithm；Kriging surrogate  model；subset simulation；parallel point strategy；seismic dynamic reliability analysis
+0　引 
+言
+随着城市化进程的加快，桥梁作为连接不同区域的重要通道，在现代交通网络中扮演着不可或缺的角色。然而，由于地震灾害的频繁发生，确保桥梁结构的安全性和可靠性成为结构工程领域的一项重大挑战。钢筋混凝土拱桥因其独特的力学性能和美观性，在国内外得到广泛应用。同时，由于拱桥结构的复杂性和非线性行为，准确评估其抗震性能尤为重要。
+相关学者对桥梁结构的抗震可靠度开展研究。其中，抗震动力可靠度分析方法因其能够充分考虑地震输入的随机性和结构响应的不确定性而受到
+［1-2］。Asghshahr
+［3］针对腐蚀环境下钢筋混
+广泛关注
+凝土桥墩的地震可靠度评估问题，提出一种基于抽样技术的分析方法，通过高效抽样计算桥墩在不同服役期内的失效概率，量化腐蚀对结构抗震性能的影响，为腐蚀桥梁的地震安全评估与维护决策提供了依据。Zhang 等
+［4］针对连续梁桥的地震安全性，
+提出一种考虑容错能力的半主动控制系统可靠性分析方法，定量评估半主动控制对提升结构地震可靠度的效果，为基于智能控制的桥梁抗震设计提供了理论依据。Yuan 等
+［5］针对沿海氯盐侵蚀环境，分
+析非均匀腐蚀对钢筋混凝土桥墩抗震性能的时变影响，通过建立考虑非均匀锈蚀与材料退化的概率模型，评估桥墩地震可靠度随服役时间的下降规律，揭示非均匀腐蚀效应会显著加剧可靠性的衰减。
+尽管桥梁抗震动力可靠度研究已取得了一系列成果，但对于大跨径、受力复杂的钢筋混凝土拱桥，其分析方法尚需进一步完善和深化。鉴于此，本文针对钢筋混凝土拱桥的抗震动力可靠度问题，提出一种子集模拟法（SS）与主动学习Kriging代理模型结合改进狼群算法（IWPA）的高效计算方法（IWPA-AK-SS）。该方法利用并行加点策略与IWPA 算法对Kriging 代理模型进行优化，并通过SS 方法和优化后的Kriging 代理模型计算桥梁的失效概率。
+1　地震随机激励及动力可靠度方法 1. 1　平稳激励过程离散
+地震作用是一种随机激励的过程，具有不确定性特征，主要体现在地震波的频率、振幅、持续时间以及作用方向上。在进行结构可靠度分析时，通常会将地震作用随机激励过程进行时间离散，本文采用随机过程离散效率较高的线形过滤器-脉冲响应
+［6］，离散过程表达式为：法
+f ( t )= μ( t )+ α( t )
+n
+Tu = μ( t )+∑
+j = 1
+ujaj ( t ) （1）
+式中，μ( t )为高斯过程f（t）的均值；u =[ u1，⋯，un]
+为标准正态随机向量；α( t )=[ a1 ( t )，⋯，an ( t )]
+T
+T 为
+基函数向量，其值大小由相关函数决定；n 为随机变量个数；t 为时间。
+1. 2　非平稳过程转化
+地震作用并不是一个平稳的激励过程，因此在进行抗震可靠度分析时，为得到结构的随机地震响应，需要考虑地震作用的非平稳特征，本文通过将单位脉冲响应函数乘上一个调制函数gk（t）来模拟地震作用的非平稳特征，并根据采用的线形过滤器的数目进行累加求和，故式（1）可改写为：
+gk ( t ) ■ |
+|
+f ( t )=∑
+k
+■ |||
+g（t）=
+■ ||| ■
+|||| ■
+n μ( t )+∑
+j = 1
+( t/t1 ) 1
+2
+e
+-c( t - t2 )
+ujajk ( t )
+0 ≤t < t1 t1 ≤t ≤t2 t > t2
+■ |||
+■
+（2）（3）
+式中，k 为调制函数的数量；c 为激励衰减系数，取 0. 14；t1与t2分别为初始非平稳阶段的结束时间、衰
+减非平稳阶段的开始时间。 1. 3　动力可靠度分析方法
+得到地震作用的非平稳随机激励模型后，可对钢筋混凝土拱桥结构进行抗震动力可靠度分析。拱桥的响应结果是一个动态变化过程，可靠度评估
+
+≦ 3 ≧
+76
+桥梁建设 
+ Bridge Construction
+应该是地震作用下整个时程响应过程，采用静力可靠度分析时的最终状态或过程中的某个时刻是不科学的，故动力可靠度通常基于首次超越破坏准则
+［7-11］。
+进行分析
+假设钢筋混凝土拱桥结构的破坏以某个控制响应的响应值X（t）首次超越限值b 为标志，则其可靠概率P r ( b )可通过下式表示：
+P r ( b )= P{X ( t )≤b，0 ≤t ≤T }
+式中，T 为时程响应时间。
+响应的失效概率P f (T )可通过下式求得：
+P f (T )= 1 - P r ( t )
+2　基于IWPA-AK 的结构响应面模型 2. 1　Kriging 代理模型
+（4）（5）
+Kriging 代理模型在未知点x0 的预测值 yŽ ( x0 )为：
+yŽ ( x0 )= f
+T ( x0 ) η + r
+T ( x0 ) R
+-1 ( y - Jη ) （6）
+式中，f（x）为多项式基函数向量，用于构造输入与输出结果之间的全局近似；η 为回归系数；r（x）为预测点与样本点之间的相关向量，r ( x )=[ R( x，x1；θŽ )，R( x，x2；θŽ )，…，R( x，xN 0；θŽ ) ]；R 为相关函数矩阵；J 为回归矩阵；y 为真实响应值。
+为了提高Kriging 代理模型的构造精度，选用高斯函数作为相关函数，并引入具有良好全局收敛性的IWPA 算法进行相关函数参数θ 的寻优，Kriging 代理模型的构建可通过求解下列最小优化问题实现。
+θ > 0 φ( θ )=| R( θ )| min
+1 m σ 2
+（7）
+式中，φ（θ）为标准正态分布下的概率密度函数；R（θ）为 θ的核函数；m为设计变量总数；σ
+2为设计变量方差。
+2. 2　IWPA-AK 模型的建立
+在构造Kriging 代理模型过程中，通常采用不同的加点准则来定义下一个训练样本点。本文采用并行加点策略来定义下一个训练点，其基本思想是在Kriging 代理模型的迭代过程中引入IWPA 算法与学习函数来获取多个样本点，达到提高建模效率
+［12］。
+的目的
+在第k 次迭代开始时，当前的代理模型gŽ k - 1 是由样本点数据集Sk - 1 =( xS，k - 1，yS，k - 1 ) 拟合的，代理模型的学习功能对于选择新的样本点的位置至关重要，本文采用文献［12］提出的学习函数，学习函数在样本点x 处的函数值F（x）采用下式计算：
+F ( x )=| gŽ k - 1 ( x )|-‖
+x，xS，k - 1
+‖
+min
+（8）
+2026，56（1）
+式中，xS，k - 1 为第k 次迭代开始时已知的样本点；‖
+‖
+x，xS，k - 1 距离。
+min 为第k 次迭代时x 与xS，k - 1 之间的最小
+计算得到最新的输入样本点：
+x
+式中，x
+xi ∈xc\xS，k - 1[ k = arg min*
+F ( xi )
+]
+（9）
+k 为第k 次迭代更新的样本点；xc为候选样本*
+点；xc\xS，k - 1 为集合差操作，是指从所有候选集合xc 中，移除截至第k-1 次迭代时已知的所有样本点集合xS，k－1后所剩下的集合。
+加点准则的基本原理是把所考虑的“最优”点添加到样本训练集中。为提高代理模型迭代效率，采用IWPA 算法与上述学习函数同时求解代理模型上的最优点。IWPA 算法核心是狼群通过游荡、召唤和围攻3 种行为找到最优的目标函数值。这3
+种行为表达式为： id = xid +(
+■ | | |||| ■ | | |||| ■
+x x x
+p
+Z，id = x k + 1
+W，id = x k + 1
+式中，x
+1 -
+id + S k
+k kmax
+b ×( g d
+id + λS k
++ ξ × sin()
+d - x k
+c ×( g d
+id )/| g k
+d - x k
+id ) k
+)
+2π p
+h + θ × S
+d - x k
+id | k
+d a
+（10）
+id为探测第p方向时探测第d维的坐标；x p
+召唤行为后的狼群坐标；x
+k + 1 Z，id 为
+k+ 1
+W，id为围攻行为后的狼群坐
+标；kmax为迭代次数的最大值；ξ 为相位因子；λ为［−1，1］
+之间的随机数；θ ∈( 0，p/h )；S
+长、奔袭步长与围攻步长；g
+a、S d
+b、S d
+d
+c 分别为游荡步
+d 为第k代头狼在第d 维的 k
+坐标位置；h为狼群算法的步长参数。
+2. 3　基于IWPA-AK 的结构响应面模型构建步骤
+基于IWPA-Kriging 结构响应面模型的构建步骤如下：
+（1） 在Kriging 代理模型迭代过程中，使用2. 2 节的学习函数建立代理模型。
+（2） 通过IWPA 算法寻找[ xk，yŽ xk]的最优解，并在样本点xk处添加真实响应值，以重新建立代理模型的优化。
+（3） 在代理模型进行迭代优化时，因为实函数被替换，因此原始目标函数变成了子优化函数。通过加点进行代理模型更新，从而使优化过程逃离局部最优解并向全局最优解靠近。
+3　基于IWPA-AK-SS 的可靠度求解 3. 1　SS 方法
+SS 方法的基本思想是通过将原问题分解为一系列更容易处理的子问题来解决小概率事件的可
+
+≦ 4 ≧
+基于IWPA-AK-SS 的钢筋混凝土拱桥抗震动力可靠度分析 
+［13］。假设最终失效事件为Fm，中间事件为
+靠性问题
+F 1，F 2，⋯，F m - 1，最终失效事件与中间事件的关系为F 1 ⊃F 2 ⊃⋯⊃F m - 1 ⊃F m，则目标失效概率P F 如下式所示：
+P F = P ( F m )= P ( F m| F m - 1 ) P ( F m - 1 )
+= ⋯= P ( F 1 ) ∏
+m i = 2
+P F1 = P
+1 = 1
+M M ∑ k = 1
+P ( F i| F i - 1 )        （11）
+IF1 ( xk )
+i = 1
+M M ∑
+P ( F i|F i - 1 )= P
+k = 1
+IFi + 1 ( x
+k )( i )
+（12）（13）
+式中，最终失效事件F m ={g ( x )≤0}，g（x）为功能函数；P F1 为第一次故障的概率；P ( F i| F i - 1 ) 为Fi对应的条件概率；M 为每层的样本数；xk ( k = 1，⋯，M ) 为一个由概率密度函数q（x）生成的独立
+且均匀分布的样本；P
+i 为通过第i 层模拟得到的估
+计失效概率；IFi + 1 为一个指示性函数；xk为一个由概
+率密度函数q（x）生成的独立且均匀分布的样本；x 为第i 代样本。
+( i ) k
+在实际操作中，通常会将所有条件概率 P { F i| F i - 1 } 设为常数p0，取p0=0. 1~0. 3。确定响应临界值bi以获得第一个Mp0样本点。下一个中间事件被定义为F i ={x：g ( x )≤bi}，直到响应临界值满足bi<0。此时，可得到失效概率P F 为：
+M F ( i )
+P F ≈p
+式中，p
+( i - 1 ) 0
+( i - 1 ) 0
+M
+= P
+F
+（14）
+为第i 层的初始条件概率；MF（i）为失效
+域第i 层的样本数。
+使用SS 方法和优化后的Kriging 代理模型计算失效概率时的迭代终止条件需满足式（15）。
+P
+F - P( k )
+P
+( k - 1 ) F
+( k - 1 ) F
+≤ε = 0.001
+（15）
+3. 2　基于IWPA-AK-SS 的可靠度计算方法精度
+验证
+采用SS 算法和优化后的Kriging 代理模型计算桥梁的失效概率（简称IWPA-AK-SS）。为验证 IWPA-AK-SS 方法计算失效概率的精度与效率，通过算例进行计算说明。该算例的功能函数表达
+ 
+张基进，田仲初，韩洪举，彭文平，张祖军 
+式为：
+2 (
+G ( x )= 0.03 - x1 x
+2 2
+1.13 x3 x5
++ 3.81 x4 x6
+)
+式中，G（x）为功能函数；x1~x6为随机变量。
+77（16）
+该功能函数随机变量个数为6 个，且均服从正态分布，其统计参数见表1，失效概率计算结果见表2。
+表1　随机变量参数
+Tab. 1　Random Variable Parameters
+变量 x1 x2 x3 x4 x5 x6
+分布形式正态分布正态分布正态分布正态分布正态分布正态分布
+均值 2 000 12. 00 9. 82×10−4 0. 040 1. 2×1011 3. 0×1010
+标准差 1 600 0. 24 5. 89×10−5 0. 008 8. 4×109 2. 4×109
+由表2 可知：蒙特卡洛抽样（MCS）方法需要大量的试验点数，但其计算结果最精准，因此选用 MCS 计算结果作为基准。SS 方法计算的相对误差结果较小，但也需要大量的试验点数作为基础。一次二阶矩法（FOSM）虽然所需试验点数较少，但其计算精度较差，这是因为该功能函数的随机变量数较多，功能函数非线性程度较高。IWPA-AK-SS 方法计算的相对误差仅为3. 4%，相对其它方法精度较高，且所需试验点数与抽样点数均较小。因此，本文提出的IWPA-AK-SS 方法可以用于钢筋混凝土拱桥抗震可靠度分析。
+3. 3　基于IWPA-AK-SS 的可靠度求解流程
+通过上述分析，可得到基于IWPA-AK-SS 的钢筋混凝土拱桥抗震动力可靠度计算流程如图1所示。
+4　工程实例分析 4. 1　工程背景
+以贵州省木蓬特大桥为背景，基于IWPA-AK-SS 的可靠度计算方法进行抗震动力可靠度分析。该桥上部结构为2×30 m T 梁+165 m 钢筋混凝土箱形拱桥+4×30 m 先简支后结构连续T 梁，下部结构引桥桥墩采用双圆柱式墩。工程场地抗震设防烈度为6 度，设计基本地震加速度为0. 1g，场地类别为Ⅰ类。木蓬特大桥主桥立面布置见图2。
+根据实际资料与现场数据，得到钢筋混凝土拱
+［14-16］，见表3。
+桥结构的随机变量及统计特征
+表2　失效概率计算结果对比
+Tab. 2　Comparison of Calculated Failure Probability
+MCS
+方法
+SS FOSM
+IWPA-AK-SS
+试验点数Nc 1×108 8×103 28+46 28+125
+抽样点数Ns 3. 0×103
+失效概率PF/×10－4
+5. 04 5. 35 3. 39 5. 21
+相对误差/%
+6. 2 32. 7 3. 4
+
+≦ 5 ≧
+78
+确定地震随机激励获取随机激励参数
+开始
+拉丁超立方抽样生成 N.个初始试验点
+Kriging代理模型构建及优化
+i=1
+桥梁建设 
+响应值g(x)升序排列，取第N，个数的响应值作为中间事件F的临界值b
+计算落入F的样本点数，记为N
+P=N/N
+P=P(F|F-}=p。
+否
+b,>0 了是
+P{F|Ft}=p。
+i=i＋ 1
+生成（1-p。）N个条件样本点，并按升序排列，取第N,个数的响应值作为中间事件F={x：g(x)≤b}的临界值b
+是
+b,>0
+计算落入F的样本点数，记为N，
+并根据式（14)求得P
+式（15)判定条件
+「是结束
+否
+补充抽样点
+图1　基于IWPA-AK-SS 的可靠度计算流程
+Fig. 1　Flowchart of Reliability Calculation Based on 
+IWPA-AK-SS
+165
+ Bridge Construction
+图3　主桥有限元模型
+2026，56（1）
+Fig. 3　Finite Element Model of Main Bridge
+(a）第1阶（f=3.91 Hz)
+C
+第3阶（f-10.05 Hz）
+(b）第2阶（f=5.46 Hz）
+d)
+第4阶（f10.55 Hz）
+图4　模型自振特性
+Fig. 4　Model Natural Vibration Characteristics 在拱肋中段与部分立柱的局部协同变形。
+钢筋混凝土拱桥结构的抗震可靠度计算主要包含2 部分内容：计算结构在随机地震作用下的最大响应以及可靠度。本文进行该桥抗震动力可靠度分析时考虑地震水平与竖向作用，假定竖向作用
+单位：m²
+图2　木蓬特大桥主桥立面布置
+Fig. 2　Elevation View of Main Bridge of Mupeng Bridge
+表3　随机变量及统计特征
+Tab. 3　Random Variables and Statistical Characteristics
+随机变量拱圈弹性模量E1 主梁弹性模量E2 立柱弹性模量E3
+拱圈容重γ1 主梁容重γ2 立柱容重γ3
+均值 36. 0 GPa 34. 5 GPa 35. 5 GPa 27. 5 kN/m3 25. 5 kN/m3 26. 5 kN/m3
+4. 2　有限元模拟
+变异系数 0. 1 0. 1 0. 1 0. 1 0. 1 0. 1
+分布形式正态正态正态正态正态正态
+为准确计算大跨度钢筋混凝土拱桥的结构响应，通过有限元软件建立该桥数值计算模型，建模时主拱、交界墩、塔架立柱及横梁等均采用梁单元模拟，交界墩、拱脚、立柱底部均采用固结边界，立柱与主梁采用铰接边界，主桥有限元模型见图3。
+采用模态分析计算模型前4 阶模态频率（图4），由图4 可知：频率f 随阶数升高而增大；第1 阶模态以拱肋与立柱的横向协同弯曲变形为主，第2 阶模态拱肋与立柱的弯曲分布有变化，第3 阶模态为拱肋的竖向弯曲与立柱的竖向协同变形，第4 阶模态变形集中
+为水平作用的一半，选取与工程背景地质条件类似的地震波，采用1. 2 节方法得到非平稳随机地震作用离散样本数据（图5），并将其作为输入样本，在有限元模型中进行计算得到相应的响应值。
+3 2
+度速
+加
+-2 3 3
+0
+2
+4
+6
+8 时间/s
+10
+12
+图5　地震随机激励过程离散样本
+14
+16
+Fig. 5　Schematic Diagram of Discrete Samples of Seismic 
+Stochastic Excitation Process
+4. 3　结果分析
+采用IWPA 算法对Kriging 代理模型进行迭代优化，为验证IWPA 算法的优越性，同时引入标准粒子群算法（PSO）、标准狼群算法（WPA）作为对［17-18］，见图6。由图6 可知：IWPA 算法的参数寻比
+
+≦ 6 ≧
+基于IWPA-AK-SS 的钢筋混凝土拱桥抗震动力可靠度分析  优能力明显优于PSO 算法与WPA 算法，且在迭代过程中，IWPA 算法的收敛速度与收敛精度明显优于PSO 算法与WPA 算法。说明IWPA 算法具有良好的全局搜索特性，可以平稳地跳出局部优化，且全局搜索能力更强，能较好地适用于钢筋混凝土拱
+桥Kriging 代理模型的参数寻优问题。 18
+16 14
+渡
+12 10 8 6 4 2
+0
+CCO
+MY
+MYYN
+o
+...yyy
+20
+40
+迭代次数
+60
+— IWPA　—O— WPA　— PSO　
+yyyyyy
+80
+图6　Kriging 代理模型参数寻优收敛性对比
+Fig. 6　Comparison of Parameter Optimization 
+Convergence of Kriging Model
+100
+为验证IWPA-AK 代理模型的预测效果，给出
+代理模型在300 个随机采样点下的预测响应与真实响应的拟合曲线，见图7。由图7 可知：IWPA-AK 代理模型的预测响应拟合直线与真实响应直线基本吻合，且大部分样本点的预测响应基本与结构真实响应保持一致。
+80
+预测响应值=真实响应值
+70 60
+应
+50
+预
+40 30
+20
+区
+预测响应拟合预测响应点
+30
+40
+50
+真实响应
+60
+70
+图7　IWPA--AK 代理模型预测效果
+Fig. 7　Prediction Effect of IWPA-AK Model
+80
+钢筋混凝土箱形拱桥在地震作用中通常发生
+［19-21］，主要表
+的结构失效模式为主拱轴线偏离过多
+现为拱顶下沉，因此取拱顶竖向位移超限作为该桥结构失效标志，根据《公路桥梁技术状况评定标准》（JTG/T H21—2011）拱圈竖向变形限值取计算跨径的1/800。随机地震作用下结构顶点最大位移的概率分布服从对数正态分布，故可以得到结构在随机地震作用下的变形能力极限状态方程为：
+y ( x )=[ u]- ud
+式中，[ ]
+u 为允许位移限值；ud为实际位移。
+（17）
+ 
+张基进，田仲初，韩洪举，彭文平，张祖军 
+79
+采用IWPA-AK-SS 方法对该桥结构进行抗震动力可靠度分析，求解随机地震作用下结构的失效概率，见图8。由图8 可知：在迭代运行过程中总共迭代了45 次，得到该桥在随机地震作用下的失效概
+率为1. 414×10
+1.6 1.5 1.4
+X/率
+1.3
+效
+1.2 失
+1 1.0
+0
+5
+−4，对应的可靠度指标β=3. 76。
+10
+15
+20
+25
+迭代次数
+30
+图8　失效概率计算迭代过程
+35
+40
+45
+Fig. 8　Iterative Process of Failure Probability Calculation
+将本文方法与其它几种可靠度计算方法的计算结果（表4）进行对比可知：MCS 方法计算效率较低，但其精度有保证，因此可作为计算结果的验证对比；相较于SS、FOSM 方法，本文方法计算耗时较低，同时相对误差仅为4. 6%。可见，采用 IWPA-AK-SS 方法进行钢筋混凝土拱桥结构在随机地震荷载下的地震动力可靠度分析时能够有效减少计算成本，同时保持较高的计算精度。
+表4　不同方法计算结果与时间对比
+Tab. 4　Comparison of Calculation Results and Time 
+Consumption of Different Methods
+计算时间/s
+方法
+MCS SS FOSM
+IWPA-AK-SS
+5　结 
+论
+18 270 4 105 1 280 1 596
+失效概率 PF/×10－4 1. 352 1. 485 0. 917 1. 414
+相对误差/%
+9. 8 32. 2 4. 6
+本文针对非平稳随机地震作用激励下钢筋混凝土拱桥的抗震动力可靠度问题，提出了一种 IWPA-AK-SS 分析方法，并以木蓬特大桥为背景进行抗震动力可靠度分析，主要结论如下：
+（1） 提出基于并行加点策略改进Kriging 代理模型，采用IWPA 算法与主动学习函数在Kriging 代理模型迭代过程中进行优化，并使用SS 方法和优化后Kriging 代理模型计算桥梁的失效概率。通过算例验证了该方法相对其它方法精度较高，且所需试验点数较少。
+（2） 建立了钢筋混凝土拱桥IWPA-AK 结构响
+
+≦ 7 ≧
+80
+桥梁建设 
+ Bridge Construction
+应面模型，模型的预测响应拟合直线与真实响应直线基本吻合，且大部分样本点的预测响应基本与结构真实响应保持一致，验证了IWPA-AK 代理模型的拟合精度满足要求。
+（3） 采用IWPA-AK-SS 方法计算得到背景桥梁结构在地震随机激励作用下的失效概率为
+1. 414×10
+−4，对应的可靠度指标β=3. 76，可靠度
+满足规范要求，结构处于安全状态。参考文献（References）：
+［1］黄香健，陈双庆，王  华，等. 冲刷作用下钢管混凝土
+拱桥地震易损性分析［J］. 公路工程，2022，47（5）： 40-46，112.
+（HUANG Xiangjian， CHEN Shuangqing， WANG Hua，  et al. Seismic Vulnerability Analysis of CFST Arch  Bridge under Scour［J］. Highway Engineering， 2022，  47（5）： 40-46， 112. in Chinese）
+［2］邓开来，吴光源，远全闯，等. 高铁大跨双肢墩连续刚
+构桥减震系梁地震易损性分析［J］. 桥梁建设，2024， 54（3）：61-69.
+（DENG Kailai， WU Guangyuan， YUAN Quanchuang，  et al. Seismic Vulnerability Analysis of Dual-Column  Piers with Damped Brace Beams in Long-Span Rigid-Frame Bridge Accommodating High-Speed Railway［J］.  Bridge Construction， 2024， 54（3）： 61-69. in Chinese）
+［3］ASGHSHAHR M S. Sampling-Based Seismic Reliability 
+Analysis of the Corroded Reinforced Concrete Bridge Bent［J］. Structures， 2022， 43（8）： 944-958.
+［4］ZHANG C Y， LI W G， LIU D， et al. Seismic 
+Reliability Research of Continuous Girder Bridge  Considering Fault-Tolerant Semi-Active Control［J］.  Structural Safety， 2023， 102（14）： 102322.
+［5］YUAN W T， WU X T， WANG Y R， et al. Time-
+Dependent Seismic Reliability of Coastal Bridge Piers  Subjected to Nonuniform Corrosion［J］. Materials， 2023，  16（3）： 1029.
+［6］黄  欢，李文雄，李俞谕，等. 非平稳随机激励下线性
+结构动力响应的小波多尺度分析［J］. 地震工程与工程振动，2023，43（1）：177-188.
+（HUANG Huan， LI Wenxiong， LI Yuyu， et al.  Wavelet Multi-Scale Analysis of Dynamic Responses  of Linear Structures under Nonstationary Excitations［J］. Earthquake Engineering and Engineering Dynamics，  2023， 43（1）： 177-188. in Chinese）
+［7］DER KIUREGHIAN A. The Geometry of Random 
+Vibrations and Solutions by FORM and SORM［J］.  Probabilistic Engineering Mechanics， 2000， 15（1）：  81-90.
+［8］刘  扬，周志彬，张海萍，等. 基于支持向量回归的桥
+梁抗震动力可靠度计算［J］. 公路交通科技，2017，
+34（9）：86-92.
+2026，56（1）
+（LIU Yang， ZHOU Zhibin， ZHANG Haiping， et al.  Calculation of Seismic Dynamic Reliability of Bridges  Based on Support Vector Regression［J］. Journal of  Highway and Transportation Research and Development，  2017， 34（9）： 86-92. in Chinese）
+［9］欧智菁，柳子鸿，曹  磊，等. UHPC 预制管混凝土组
+合桥墩抗震性能与恢复力模型研究［J］. 桥梁建设， 2025，55（2）：50-57.
+（OU Zhijing， LIU Zihong， CAO Lei， et al. Numerical  Study of Seismic Performance and Restoring Force Model  of Precast UHPC Tube-Core Concrete Composite Bridge  Piers［J］. Bridge Construction， 2025， 55（2）： 50-57. in  Chinese）
+［10］李  悦，晏  勇，张常勇，等. 基于可解释机器学习的
+连续梁桥地震响应预测方法研究［J］. 世界桥梁，2025， 53（4）：69-77.
+（LI Yue， YAN Yong， ZHANG Changyong， et al.  Research on Prediction Method of Continuous Girder  Bridge Seismic Responses Based on Explainable  Machine Learning［J］. World Bridges， 2025， 53（4）：  69-77. in Chinese）
+［11］彭双喜，刘文劼. 衬砌劣化影响下的山区高速公路隧
+道抗震可靠度分析［J］. 公路工程，2025，50（3）： 165-172.
+（PENG Shuangxi， LIU Wenjie. Seismic Reliability  Analysis of Mountain Expressway Tunnel under the 
+Influence 
+of 
+Lining 
+Deterioration［J］. 
+Highway 
+Engineering， 2025， 50（3）： 165-172. in Chinese）
+［12］SHE A Q， WANG L J， PENG Y L， et al. Structural 
+Reliability Analysis Based on Improved Wolf Pack  Algorithm AK-SS［J］. Structures， 2023， 57（2）： 105289.
+［13］HUANG X X， CHEN J Q， ZHU H P. Assessing 
+Small Failure Probabilities by AK-SS： An Active  Learning Method Combining Kriging and Subset  Simulation［J］. Structural Safety， 2016， 59： 86-95.
+［14］张基进，韩洪举，郭吉平，等. 基于IGWO-Kriging 模型
+的钢筋混凝土拱桥主拱圈可靠度分析方法研究［J］. 桥梁建设，2025，55（4）：77-83.
+（ZHANG Jijin， HAN Hongju， GUO Jiping， et al. Arch  Ring Reliability Analysis Method for Reinforced Concrete  Arch Bridge Based on IGWO-Kriging Model［J］. Bridge  Construction， 2025， 55（4）： 77-83. in Chinese）
+［15］粟学平，夏争志，吕松刚，等. 基于悬拼钢拱架法的钢
+筋混凝土拱桥主拱圈现浇施工关键技术及数值模拟［J］. 中外公路，2024，44（2）：191-200，206.
+（SU Xueping， XIA Zhengzhi， LYU Songgang，et al. Key  Technology and Numerical Simulation of Cast-in-Place  Construction of Main Arch Ring of Reinforced Concrete  Arch Bridge Based on Suspension Steel Arch Method［J］.  Journal of China & Foreign Highway， 2024， 44（2）： 191-200，206. in Chinese）
+
+≦ 8 ≧
+基于IWPA-AK-SS 的钢筋混凝土拱桥抗震动力可靠度分析 ［16］张剑锋，徐向东，蓝先林，等. 山区大跨径钢桁梁悬索
+桥抗震性能与减震优化研究［J］. 世界桥梁，2025， 53（6）：75-83.
+（ZHANG Jianfeng， XU Xiangdong， LAN Xianlin， et al.  Research on Seismic Performance and Vibration  Mitigation Optimization for Long-Span Steel Truss  Suspension Bridge in Mountainous Area［J］. World  Bridges， 2025， 53（6）： 75-83. in Chinese）
+［17］周红利，周广东，刘凯凯，等. 基于PSO-GRNN 的大跨
+桥梁有限元模型修正方法［J］. 东南大学学报（自然科学版），2024，54（6）：1489-1495.
+（ZHOU Hongli， ZHOU Guangdong， LIU Kaikai，  et al. Finite Element Model Updating Method for Long  Span Bridges Based on PSO-GRNN［J］. Journal of  Southeast University （Natural Science Edition）， 2024，  54（6）： 1489-1495. in Chinese）
+［18］李月峰，贺国京. 基于HHO-ANN 混合算法的钢箱梁
+桥有限元模型修正［J］. 公路工程，2025，50（5）：88-96.（LI Yuefeng， HE Guojing. Finite Element Model  Updating of Steel Box Girder Bridges Based on HHO-ANN Hybrid Algorithm［J］. Highway Engineering，  2025， 50（5）： 88-96. in Chinese）
+［19］蔡　岳，田仲初，戴　业，等. 基于混凝土塑性损伤模
+型的裂缝缺陷拱损伤演化分析［J］. 沈阳建筑大学学报（自然科学版），2025，41（2）：191-200.
+（CAI Yue， TIAN Zhongchu， DAI Ye， et al. Analysis  of Cracked Defective Arch Damage Evolution Based on  Plastic Damage Model［J］. Journal of Shenyang Jianzhu  University Natural Science， 2025， 41（2）： 191-200. in  Chinese）
+［20］徐略勤，潘锐华，周水兴，等. 钢筋混凝土拱桥主拱圈
+加固方式及效果研究［J］. 沈阳建筑大学学报（自然科学版），2024，40（2）：250-258.
+（XU Lueqin， PAN Ruihua， ZHOU Shuixing， et al. Study  on Strengthening Method and Its Effects on Main Arch  Ring in Reinforced Concrete Arch Bridge［J］. Journal of  Shenyang Jianzhu University （Natural Science）， 2024，  40（2）： 250-258. in Chinese）
+［21］熊　文，石惠铎，刘海龙，等. 基于响应面法的桥梁抗洪
+裕度计算理论与应用［J］. 东南大学学报（自然科学版）， 2021，51（5）：803-812.
+（XIONG Wen， SHI Huiduo， LIU Hailong， et al. Safety  Margin Analysis of Hydraulic Bridge Design Based on  Response Surface Method and Its Application［J］. Journal  of Southeast University （Natural Science Edition）， 2021，  51（5）： 803-812. in Chinese）
+ 
+张基进，田仲初，韩洪举，彭文平，张祖军 
+张基进
+1987—，男，正高级工程师
+81
+2010 年毕业于贵州大学土木工程专业，工学学士。研究方向：公路及桥梁工程施工
+E-mail：zhangjijin1987@126. com
+ZHANG Jijin
+田仲初
+1963—，男，教授
+1986 年毕业于长沙交通学院公路与城市道路工程专业，工学学士， 1994 年毕业于湖南大学结构工程专业，工学硕士，2007 年毕业于中南大学桥梁与隧道工程专业，工学
+TIAN Zhongchu HAN Hongju PENG Wenping
+ZHANG Zujun
+博士。研究方向：桥梁与结构试验
+检测新技术与桥梁状态评价 E-mail：tianzhongchu@163. com 韩洪举
+1970—，男，正高级工程师
+1994 年毕业于重庆交通学院桥梁与隧道工程专业，工学学士。研究方向：山区大跨径桥梁建造技术和装备研发
+E-mail：396535702@qq. com 彭文平
+1983—，男，讲师
+2007 年毕业于长沙理工大学工程力学专业，工学学士，2010 年毕业于长沙理工大学桥梁与隧道工程专业，工学硕士，2020 年毕业于长沙理工大学桥梁与隧道工程专业，工学博士。研究方向：结构分析与工程控制
+E-mail：pwenping@163. com。张祖军
+1994—，男，讲师
+2016 年毕业于长沙理工大学桥梁与隧道工程专业，工学学士，2024 年毕业于长沙理工大学土木工程专业，工学博士。研究方向：桥梁与结构试验检测新技术与桥梁状态评价
+E-mail：zhangzujun2022@163. com
+（编辑：陈
+雷）
+

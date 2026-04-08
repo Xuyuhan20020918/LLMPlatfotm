@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>领域大模型平台</title>
+    <link rel="shortcut icon" href="{{ url_for('static', filename='robot.png') }}">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <style>
+        :root {
+            --bg-deep: #000000;
+            --accent-blue: #00d2ff;
+            --accent-purple: #9d50bb;
+            --cyber-pink: #ff0055;
+            --panel-bg: rgba(10, 10, 15, 0.75);
+            --border-color: rgba(0, 210, 255, 0.3);
+        }
+
+        body {
+            background: linear-gradient(135deg, #000000 0%, #000033 50%, #001a33 100%);
+            color: #e5e5e5;
+            font-family: 'Inter', 'Orbitron', sans-serif;
+            height: 100vh;
+            overflow: hidden;
+            margin: 0;
+            position: relative;
+        }
+
+        body::before {
+            content: "";
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle at center, transparent 0%, rgba(0, 210, 255, 0.05) 30%, rgba(157, 80, 187, 0.1) 60%, transparent 100%);
+            animation: aurora 20s infinite linear;
+            z-index: -1;
+            filter: blur(80px);
+        }
+
+        @keyframes aurora {
+            0% {
+                transform: rotate(0deg) scale(1);
+            }
+            50% {
+                transform: rotate(180deg) scale(1.2);
+            }
+            100% {
+                transform: rotate(360deg) scale(1);
+            }
+        }
+
+        .cyber-panel {
+            background: var(--panel-bg);
+            backdrop-filter: blur(15px);
+            border: 1px solid var(--border-color);
+            box-shadow: 0 0 20px rgba(0, 210, 255, 0.1);
+            border-radius: 4px;
+            position: relative;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .cyber-panel:hover {
+            border-color: var(--accent-blue);
+            box-shadow: 0 0 30px rgba(0, 210, 255, 0.2);
+        }
+
+        .cyber-panel::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--accent-blue), transparent);
+            animation: scan 4s infinite linear;
+            opacity: 0.3;
+        }
+
+        @keyframes scan {
+            0% {
+                top: 0;
+            }
+            100% {
+                top: 100%;
+            }
+        }
+
+        .exit-door {
+            transition: all 0.3s ease;
+            filter: drop-shadow(0 0 5px var(--accent-blue));
+        }
+
+        .exit-door:hover {
+            transform: scale(1.1) translateX(-3px);
+            filter: drop-shadow(0 0 15px var(--cyber-pink));
+            color: var(--cyber-pink);
+        }
+
+        .dark-input, .dark-select {
+            background: rgba(0, 0, 0, 0.6);
+            border: 1px solid var(--border-color);
+            color: #fff;
+            transition: 0.3s;
+        }
+
+        .dark-input:focus {
+            border-color: var(--accent-blue);
+            box-shadow: 0 0 10px rgba(0, 210, 255, 0.4);
+        }
+
+        ::-webkit-scrollbar {
+            width: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--accent-blue);
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="p-6">
+<div id="app" class="h-full flex flex-col relative z-10">
+
+    <header class="relative flex items-center justify-center mb-8">
+        <div class="absolute left-0">
+            <button @click="confirmExit" class="exit-door flex items-center gap-2 text-blue-400 group">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                          d="M11 16l-4-4m0 0l4-4m-4 4h14m-5 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h7a3 3 0 013 3v1"/>
+                </svg>
+                <span class="text-xs uppercase tracking-widest opacity-0 group-hover:opacity-100 transition-opacity">Exit System</span>
+            </button>
+        </div>
+        <h1 class="text-3xl font-bold tracking-[0.3em] text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-500 uppercase">
+            知识库数据管理
+        </h1>
+    </header>
+
+    <div class="flex-1 flex gap-8 h-[calc(100vh-140px)]">
+
+        <div class="w-1/4 cyber-panel flex flex-col p-5">
+            <div class="flex items-center gap-2 mb-6 border-l-2 border-purple-500 pl-3">
+                <h2 class="text-xs font-bold uppercase tracking-tighter text-purple-400">Extracted Assets /
+                    已抽取文档</h2>
+            </div>
+            <div class="flex-1 overflow-y-auto space-y-3">
+                <div v-for="doc in extractedDocs" :key="doc"
+                     class="flex items-center justify-between p-3 bg-white/5 border border-white/5 hover:bg-white/10 transition group">
+                    <div class="flex items-center gap-3 overflow-hidden">
+                        <div class="w-1 h-4 bg-purple-500 shadow-[0_0_8px_rgba(157,80,187,0.8)]"></div>
+                        <span class="text-sm font-light truncate text-gray-300 tracking-wide">[[ doc ]]</span>
+                    </div>
+                    <div class="flex items-center gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <button @click="viewExtractedDoc(doc)" class="text-xs hover:text-blue-400">预览</button>
+                        <button @click="viewGraph(doc)" class="text-xs text-purple-400">图谱</button>
+                        <button @click="deleteExtractedDoc(doc)" class="text-xs text-red-500">×</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="w-1/4 cyber-panel flex flex-col p-5">
+            <div class="flex items-center gap-2 mb-6 border-l-2 border-blue-500 pl-3">
+                <h2 class="text-xs font-bold uppercase tracking-tighter text-blue-400">Storage Repository /
+                    已入库文档</h2>
+            </div>
+            <div class="flex-1 overflow-y-auto space-y-3">
+                <div v-for="doc in uploadedDocs" :key="doc"
+                     class="flex items-center justify-between p-3 bg-white/5 border border-white/5 hover:border-blue-500/50 transition-all group">
+                    <div class="flex items-center gap-4 overflow-hidden">
+                        <input type="checkbox" :value="doc" v-model="selectedUploaded"
+                               class="w-4 h-4 accent-blue-500 cursor-pointer">
+                        <span class="text-sm font-light truncate">[[ doc ]]</span>
+                    </div>
+                    <div class="flex items-center gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <button @click="viewUploadedDoc(doc)" class="text-blue-400 text-xs">View</button>
+                        <button @click="deleteUploadedDoc(doc)" class="text-red-500 text-xs">Del</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="flex-1 flex flex-col gap-8">
+            <div class="h-2/5 cyber-panel p-6 flex flex-col group">
+                <h2 class="text-xs font-bold mb-4 text-gray-500 uppercase tracking-widest">New Transmission /
+                    上传新文档</h2>
+                <div class="flex-1 flex flex-col items-center justify-center border-2 border-dashed border-white/10 hover:border-blue-500/50 transition-all rounded-sm cursor-pointer"
+                     @dragover.prevent="dragOver = true" @dragleave.prevent="dragOver = false"
+                     @drop.prevent="handleDrop"
+                     @click="$refs.fileInput.click()">
+                    <div class="z-10 text-center">
+                        <svg class="w-12 h-12 mx-auto mb-3 text-blue-500 opacity-50 group-hover:opacity-100 transition-all"
+                             fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"
+                                  stroke-width="1.5"></path>
+                        </svg>
+                        <p class="text-xs tracking-[0.2em] text-blue-400">WAITING FOR DATA INPUT</p>
+                    </div>
+                    <input type="file" class="hidden" ref="fileInput" @change="handleFileSelect" multiple>
+                </div>
+            </div>
+
+            <div class="h-3/5 cyber-panel p-8 flex flex-col"
+                 :class="{'opacity-30 grayscale': selectedUploaded.length === 0}">
+                <div class="flex justify-between items-end mb-8">
+                    <h2 class="text-xs font-bold text-gray-500 uppercase tracking-widest">Extraction Config /
+                        抽取超参数配置</h2>
+                    <div class="text-right">
+                        <p class="text-[10px] text-blue-500/50 uppercase">Queue Status</p>
+                        <p class="text-lg font-mono"
+                           :class="selectedUploaded.length > 0 ? 'text-blue-400' : 'text-gray-600'">
+                            已选中 [[ selectedUploaded.length ]] 个文档
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex-1 space-y-6">
+                    <div class="grid grid-cols-3 gap-4">
+                        <div class="space-y-2">
+                            <label class="text-[10px] text-gray-500 uppercase">Chunk Size</label>
+                            <input type="number" v-model="config.chunkSize"
+                                   class="dark-input p-3 rounded-none w-full font-mono text-sm text-center">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-[10px] text-gray-500 uppercase">Overlap</label>
+                            <input type="number" v-model="config.overlap"
+                                   class="dark-input p-3 rounded-none w-full font-mono text-sm text-center">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-[10px] text-gray-500 uppercase">Sim Threshold</label>
+                            <input type="number" step="0.01" v-model="config.similarity"
+                                   class="dark-input p-3 rounded-none w-full font-mono text-sm text-center text-purple-400">
+                        </div>
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-[10px] text-gray-500 uppercase">Core Intelligence / 驱动模型选择</label>
+                        <select v-model="config.llm"
+                                class="dark-select p-3 rounded-none w-full font-mono text-sm text-center">
+                            <option value="deepseek-chat">DeepSeek-Chat (当前主引擎)</option>
+                            <option value="qwen-max">QWEN-MAX (Industrial Grade)</option>
+                            <option value="local-ollama">Local-Ollama (Qwen2.5-7B)</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div v-if="isExtracting" class="mt-4 p-4 bg-blue-900/20 border border-blue-500/30 rounded">
+                    <div class="flex justify-between text-xs text-blue-400 mb-2 font-mono">
+                        <span class="truncate pr-4">[[ progressData.message ]]</span>
+                        <span>[[ progressData.percent ]]%</span>
+                    </div>
+                    <div class="w-full h-1 bg-gray-800 rounded-full overflow-hidden">
+                        <div class="h-full bg-blue-500 transition-all duration-300 shadow-[0_0_10px_#00d2ff]"
+                             :style="`width: ${progressData.percent}%`"></div>
+                    </div>
+                </div>
+
+                <button @click="startBatchExtraction"
+                        :disabled="selectedUploaded.length === 0 || isExtracting"
+                        class="relative group overflow-hidden mt-6 py-4 bg-transparent border text-center tracking-[0.3em] transition-all"
+                        :class="(selectedUploaded.length > 0 && !isExtracting) ? 'border-blue-500/50 text-blue-400 hover:bg-blue-500 hover:text-black hover:font-bold' : 'border-gray-700 text-gray-600 cursor-not-allowed'">
+                    <span class="relative z-10" v-if="!isExtracting">
+                        [[ selectedUploaded.length > 1 ? 'CONFIRM_BATCH_EXTRACTION / 批量抽取' : 'CONFIRM_EXTRACTION / 确认抽取' ]]
+                    </span>
+                    <span class="relative z-10 flex items-center justify-center gap-2" v-else>
+                        <svg class="animate-spin h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <circle cx="12" cy="12" r="10" stroke-width="3" class="opacity-25"></circle>
+                            <path class="opacity-75" fill="currentColor"
+                                  d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                        </svg>
+                        SYS_PROCESSING / 正在处理...
+                    </span>
+                    <div class="absolute inset-0 bg-blue-500 translate-y-full group-hover:translate-y-0 transition-transform duration-300"
+                         v-if="!isExtracting"></div>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <transition name="modal">
+        <div v-if="modal.show"
+             class="fixed inset-0 bg-black/90 backdrop-blur-md flex items-center justify-center z-50 p-12">
+            <div class="cyber-panel w-full h-full flex flex-col overflow-hidden">
+                <div class="flex justify-between items-center p-6 border-b border-white/10 bg-black/40">
+                    <div class="flex items-center gap-6">
+                        <h3 class="text-xl font-bold tracking-widest text-blue-400">[[ modal.title ]]</h3>
+                        <div v-if="modal.type === 'extracted'" class="flex border border-white/10 p-1">
+                            <button @click="switchExtractedTab('json')"
+                                    :class="modal.subType === 'json' ? 'bg-blue-500 text-black font-bold' : 'text-gray-500'"
+                                    class="px-4 py-1 text-xs uppercase">JSON
+                            </button>
+                            <button @click="switchExtractedTab('parquet')"
+                                    :class="modal.subType === 'parquet' ? 'bg-blue-500 text-black font-bold' : 'text-gray-500'"
+                                    class="px-4 py-1 text-xs uppercase">Parquet
+                            </button>
+                        </div>
+                    </div>
+                    <button @click="modal.show = false"
+                            class="text-gray-500 hover:text-white transition-colors text-2xl font-light">CLOSE ×
+                    </button>
+                </div>
+                <div class="flex-1 p-8 overflow-y-auto bg-black/20 font-mono">
+                    <pre v-if="modal.type !== 'graph'"
+                         class="text-sm text-blue-100/80 whitespace-pre-wrap leading-relaxed">[[ modal.content ]]</pre>
+                    <iframe v-else :src="modal.iframeUrl" class="w-full h-full border-0"></iframe>
+                </div>
+            </div>
+        </div>
+    </transition>
+</div>
+
+<script>
+    const {createApp} = Vue;
+    createApp({
+        // 修改分隔符，防止与 Flask/Jinja2 冲突
+        delimiters: ['[[', ']]'],
+        data() {
+            return {
+                uploadedDocs: [],
+                extractedDocs: [],
+                selectedUploaded: [], // 修复未定义问题
+                dragOver: false,
+                config: {
+                    chunkSize: 500,
+                    overlap: 50,
+                    similarity: 0.5,
+                    llm: 'deepseek-chat'
+                },
+                modal: {
+                    show: false,
+                    title: '',
+                    type: 'raw',
+                    subType: 'json',
+                    content: '',
+                    iframeUrl: '',
+                    currentDoc: ''
+                },
+                pollInterval: null,
+                isExtracting: false, // 【新增】防止重复点击的状态锁
+                progressData: {      // 【新增】进度条数据
+                    percent: 0,
+                    message: ''
+                },
+                progressTimer: null  // 【新增】轮询定时器
+            }
+        },
+        methods: {
+            confirmExit() {
+                if (confirm("返回主页不会保留入库前的数据，确定要返回主页吗？")) {
+                    window.location.href = '/catalog';
+                }
+            },
+            async fetchUploadedDocs() {
+                const res = await fetch('/api/uploaded_docs');
+                const data = await res.json();
+                this.uploadedDocs = data.docs;
+            },
+            async fetchExtractedDocs() {
+                const res = await fetch('/api/extracted_docs');
+                const data = await res.json();
+                this.extractedDocs = data.docs;
+            },
+            async uploadFile(file) {
+                const formData = new FormData();
+                formData.append('file', file);
+                const res = await fetch('/api/upload', {method: 'POST', body: formData});
+                if (res.ok) this.fetchUploadedDocs();
+            },
+            async handleFileSelect(e) {
+                const files = Array.from(e.target.files);
+                for (const file of files) {
+                    await this.uploadFile(file)
+                }
+            },
+            handleDrop(e) {
+                this.dragOver = false;
+                if (e.dataTransfer.files.length > 0) {
+                    this.uploadFile(e.dataTransfer.files[0]);
+                }
+            },
+            async viewUploadedDoc(filename) {
+                const res = await fetch(`/api/read_doc/${filename}`);
+                const data = await res.json();
+                this.modal = {
+                    show: true,
+                    title: filename,
+                    type: 'raw',
+                    content: data.content
+                };
+            },
+            async deleteUploadedDoc(filename) {
+                await fetch(`/api/uploaded_docs/${filename}`, {method: 'DELETE'});
+                this.fetchUploadedDocs();
+            },
+            async startBatchExtraction() {
+                if (this.selectedUploaded.length === 0 || this.isExtracting) return;
+
+                // 上锁并初始化 UI
+                this.isExtracting = true;
+                this.progressData = {percent: 0, message: '向服务器提交任务指令...'};
+
+                try {
+                    const res = await fetch('/api/batch_extract', {
+                        method: 'POST',
+                        headers: {'Content-Type': 'application/json'},
+                        body: JSON.stringify({
+                            filenames: this.selectedUploaded,
+                            config: this.config
+                        })
+                    });
+                    const data = await res.json();
+
+                    if (data.status === 'started') {
+                        // 服务器返回了任务ID，开始轮询进度
+                        this.pollProgress(data.task_id);
+                    } else {
+                        throw new Error(data.msg);
+                    }
+                } catch (e) {
+                    alert("启动任务失败: " + e.message);
+                    this.isExtracting = false;
+                }
+            },
+
+            // 【新增】每隔1秒轮询一次任务进度
+            pollProgress(taskId) {
+                this.progressTimer = setInterval(async () => {
+                    try {
+                        const res = await fetch(`/api/extract_progress/${taskId}`);
+                        const data = await res.json();
+
+                        if (data.status === 'error') {
+                            clearInterval(this.progressTimer);
+                            this.isExtracting = false;
+                            alert("抽取发生错误: " + data.message);
+                        } else {
+                            // 更新 Vue 绑定的进度数据，触发前端 UI 的响应式更新
+                            this.progressData.percent = data.progress;
+                            this.progressData.message = data.message;
+
+                            if (data.status === 'completed') {
+                                clearInterval(this.progressTimer);
+                                // 留给用户 1.5 秒钟的时间看满进度条，然后复位
+                                setTimeout(() => {
+                                    this.isExtracting = false;
+                                    this.selectedUploaded = []; // 清空已选
+                                    this.fetchExtractedDocs();  // 刷新左侧列表
+                                    alert("抽取任务全部完成！");
+                                }, 1500);
+                            }
+                        }
+                    } catch (e) {
+                        console.error("进度查询失败", e);
+                    }
+                }, 1000);
+            },
+            viewExtractedDoc(docname) {
+                this.modal = {
+                    show: true,
+                    title: `RESULT_STREAMS // ${docname}`,
+                    type: 'extracted',
+                    subType: 'json',
+                    currentDoc: docname,
+                    content: 'SYSTEM LOADING...'
+                };
+                this.loadExtractedContent(docname, 'json');
+            },
+            async loadExtractedContent(docname, type) {
+                const res = await fetch(`/api/extracted_content/${docname}/${type}`);
+                const data = await res.json();
+                this.modal.content = data.content;
+                this.modal.subType = type;
+            },
+            switchExtractedTab(type) {
+                this.loadExtractedContent(this.modal.currentDoc, type);
+            },
+            viewGraph(docname) {
+                this.modal = {
+                    show: true,
+                    title: `KNOWLEDGE_GRAPH // ${docname}`,
+                    type: 'graph',
+                    iframeUrl: `/api/graph/${docname}`
+                };
+            },
+            async deleteExtractedDoc(docname) {
+                await fetch(`/api/extracted_docs/${docname}`, {method: 'DELETE'});
+                this.fetchExtractedDocs();
+            }
+        },
+        mounted() {
+            this.fetchUploadedDocs();
+            this.fetchExtractedDocs();
+            this.pollInterval = setInterval(this.fetchExtractedDocs, 3000);
+        },
+        beforeUnmount() {
+            if (this.pollInterval) clearInterval(this.pollInterval);
+        }
+    }).mount('#app');
+</script>
+</body>
+</html>

@@ -1,0 +1,1183 @@
+2026-03-12 18:49:50
+
+≦ 1 ≧
+电工技术学报
+TRANSACTIONSOF
+CHINA ELECTROTECHNICAL SOCIETY
+电工技术学报 
+Transactions of China Electrotechnical Society  ISSN 1000-6753,CN 11-2188/TM 
+   
+ 
+《电工技术学报》网络首发论文   
+题目：  作者： 
+收稿日期： 
+网络首发日期：  引用格式： 
+       
+ 
+nki中国知網
+ 
+考虑长程依赖性的永磁同步电机滚动轴承可靠性评估  牛峰，桑瑜浩，赵昌东，项石虎，陈建林 
+2025-12-10  2026-03-05 
+牛峰，桑瑜浩，赵昌东，项石虎，陈建林．考虑长程依赖性的永磁同步电机滚动轴承可靠性评估[J/OL]．电工技术学报. 
+https://link.cnki.net/urlid/11.2188.TM.20260305.1357.004   
+网络首发：在编辑部工作流程中，稿件从录用到出版要经历录用定稿、排版定稿、整期汇编定稿等阶
+段。录用定稿指内容已经确定，且通过同行评议、主编终审同意刊用的稿件。排版定稿指录用定稿按照期刊特定版式（包括网络呈现版式）排版后的稿件，可暂不确定出版年、卷、期和页码。整期汇编定稿指出版年、卷、期、页码均已确定的印刷或数字出版的整期汇编稿件。录用定稿网络首发稿件内容必须符合《出版管理条例》和《期刊出版管理规定》的有关规定；学术研究成果具有创新性、科学性和先进性，符合编辑部对刊文的录用要求，不存在学术不端行为及其他侵权行为；稿件内容应基本符合国家有关书刊编辑、出版的技术标准，正确使用和统一规范语言文字、符号、数字、外文字母、法定计量单位及地图标注等。为确保录用定稿网络首发的严肃性，录用定稿一经发布，不得修改论文题目、作者、机构名称和学术内容，只可基于编辑规范进行少量文字的修改。 
+出版确认：纸质期刊编辑部通过与《中国学术期刊（光盘版）》电子杂志社有限公司签约，在《中国学术期刊（网络版）》出版传播平台上创办与纸质期刊内容一致的网络版，以单篇或整期出版形式，在印刷出版之前刊发论文的录用定稿、排版定稿、整期汇编定稿。因为《中国学术期刊（网络版）》是国家新闻出版广电总局批准的网络连续型出版物（ISSN 2096-4188，CN 11-6037/Z），所以签约期刊的网络版上网络首
+发论文视为正式出版。   
+
+≦ 2 ≧
+网络首发时间：2026-03-05 16:28:11       网络首发地址：https://link.cnki.net/urlid/11.2188.TM.20260305.1357.004
+ 
+ 
+ 
+电工技术学报 
+TRANSACTIONS OF CHINA ELECTROTECHNICAL SOCIETY 
+考虑长程依赖性的永磁同步电机 
+滚动轴承可靠性评估 
+牛峰1，2  桑瑜浩1，2  赵昌东1，2  项石虎1，2  陈建林1，2 （1. 河北工业大学智能配用电装备与系统全国重点实验室  天津  300401 
+2. 河北工业大学电气工程学院  天津  300401） 
+摘要  滚动轴承故障是永磁同步电机最常见的故障类型之一，极大地威胁着电机运行稳定性与
+安全性，因此对其进行可靠性评估具有重要意义。大量研究表明，轴承退化过程具有长程依赖性，即非重叠时间间隔内退化过程增量是非独立的。基于Wiener 过程的模型常被用于描述退化过程，但由于其独立增量假设，无法刻画轴承退化过程的长程依赖性；同时，针对轴承，现有退化特征量提取方法依赖于振动信号，需要安装额外的加速度传感器，实用性受限。为解决上述问题，本文提出了一种基于定子电流特征的，并考虑长程依赖性的电机轴承加速退化模型。首先基于电机定子电流信号提取退化特征，避免安装额外加速度传感器，提升工程实用性，在此基础上，结合振动特征与电流特征之间的正相关性，基于电流特征构建电机轴承退化模型，并引入分形布朗运动以刻画长程依赖性。同时考虑到电机轴承属于长寿命、高可靠产品，因此通过加速退化试验在合理时间内获取充足的退化数据，并利用逆幂律加速模型外推不同应力水平下电机轴承的可靠度。经实例分析，本文所提退化模型与现有退化建模方法相比具有更高的可靠性评估准确性。 
+关键词：电机轴承  电流信号  长程依赖性  分形布朗运动  可靠性评估  中图分类号：TM34;TB114.3 
+ 
+0 引言 
+随着电力电子与新能源技术的发展，永磁同步电机在轨道交通、风力发电及电动汽车等领域的应用日益广泛[1-2]。滚动轴承作为支撑电机旋转的核心部件，在长期服役过程中持续承受径向应力并逐渐发生性能退化。轴承故障作为电机最常见的故障类型之一，会影响电机运行稳定性和安全性[3-4]。因此，开展电机轴承可靠性评估，对优化运行维护策略、提升电机系统整体可靠性具有重要意义。 
+滚动轴承的退化过程通常展现出长程依赖性，即在非重叠时间间隔内退化过程增量具有相关性。常用统计指标Hurst 指数H 来衡量退化过程是否具有长程依赖性，当H∈(0.5, 1)时表明该退化过程具有长程依赖性。累积损伤理论[5]指出，轴承在循环载荷作用下产生的损伤具有非独立性，历史损伤会对后续退化进程产生影响，这为长程依赖性的形成提供了机理依据。此外，研究[6]和[7]分别基于 PRONOSTIA 数据集和IMS 轴承数据集计算了退化过程的Hurst 指数，结果均位于(0.5, 1)区间，从而
+验证了轴承退化过程具有长程依赖性。 
+   
+Wiener 过程是一种由布朗运动（Brownian  motion， BM）驱动的随机过程，广泛用于电机系统部件的退化建模。文献[8]基于Wiener 过程构建轴承退化模型，采用最大似然法估计模型参数，并基于逆高斯分布建立剩余寿命预测模型；文献[9] 将Wiener 过程与阿伦尼乌斯加速模型相结合，用于外推电机绝缘材料在常应力下的可靠性；文献[10] 提出了Wiener-Inverse Gaussian (IG)融合模型，用以刻画电机绝缘材料的局部放电峰值非线性退化特征；文献[11]为解决噪声干扰对Wiener 过程退化模型拟合精度的影响，提出了一种基于改进卡尔曼滤波与自适应修正算法的建模方法。然而，基于Wiener 过程的退化模型假设退化过程增量相互独立，忽略了轴承退化过程中的长程依赖性[7]，导致对实际退化行为建模产生偏差，进而可能影响可靠性评估准确性。 
+振动信号特征量是直接评估轴承状态的常用指标，然而该方法通常需要安装额外的加速度传感器，不仅会引入一定的侵入性，影响电机正常工作，还
+国家自然科学基金（52322702，U25B20181）、天津市自然科学基金（24JCJQJC00280，23JCZDJC00350）、河北省省级科技计划资助项目
+ 
+（25364501D）和河北省自然科学基金（E2024202298）资助项目。  收稿日期 2025-12-10  改稿日期 2026-03-02 
+
+≦ 3 ≧
+  电工技术学报     
+为以电源频率fs 为中心、以转子旋转频率fr 为间隔将增加系统成本，使其在工程实践中受到限制[12-13]。
+的边带频率分量，表示为fs±fr，这些边带频率分量研究表明，振动特征的增大会引起定子电流特征量
+是识别气隙偏心的重要特征。  的升高，即二者具有正相关性，因此电流特征可作
+如式（2）所示，当定子电流基波幅值保持恒定，为轴承状态的间接评估指标，与振动信号相比，定
+随着电机轴承退化程度加深，振动幅度增大，气隙子电流信号提供了一种非侵入且成本更低的监测替
+偏心程度增大，导致调制系数α 增大，进而使边带代方案[14]。 
+频率分量的幅值升高，且振动幅度与电流边带频率针对上述问题，本文提出一种基于定子电流特
+分量幅值存在正相关性。因此，边带频率分量的幅征并考虑长程依赖性的电机轴承可靠性评估方法。
+值可以作为表征轴承退化过程的特征量。本文对三首先，从电机定子电流信号中提取退化特征量；其
+相定子电流分别进行快速傅里叶变换，取三相电流次，针对电机轴承高可靠、长寿命的特点，采用加
+在边带频率处幅值的平均值构建退化特征量，其定速退化试验，以在合理时间内获取充分的可靠性数
+义如下：  据。在此基础上，结合振动特征与电流特征之间的
+(3)     r f  s I f 
+ 
+r
+f  s I f 
+ I
+ 
+正相关性，基于电流特征构建电机轴承退化模型，
+引入分形布朗运动（fractional Brownian motion, 
+其中I 表示电流退化特征量，I(fs+fr)和I(fs-fr)分别表 FBM）以刻画长程依赖性。进一步地，通过逆幂律
+示三相电流边带频率fs+fr 和fs-fr 处幅值的平均值。  加速模型，实现不同应力水平下的可靠性评估。最
+2 考虑长程依赖性的加速退化模型 
+后，通过与现有方法对比，验证了本文所提模型具
+有更高的可靠性评估准确性，并在常应力条件下对
+根据第1 节机理分析，本文所提取的电流特征电机轴承的可靠性进行了评估。 
+（即边带频率幅值I(fs±fr)）本质上是在电流频域反映
+电机轴承的退化状态。轴承退化会导致振动与转子
+1 基于定子电流的退化特征量提取 
+径向位移，进而引起气隙偏心并产生电磁调制效应，根据文献[13]和[15]，电机轴承退化通常表现为
+最终在定子电流中体现为幅度调制现象，表现为特滚道和滚动体表面的严重磨损、疲劳剥落及结构变
+征边带频率分量幅值随退化程度增加而升高。因此，形等。当轴承滚动体经过退化区域与滚道接触时，
+电流特征与振动特征不仅呈现正相关性，也源于同将引发振动，进而导致转子产生径向位移并引起气
+一物理退化过程。进一步地，由于轴承退化过程本隙偏心。随着轴承退化程度的加剧，振动幅值增大，
+身具有长程依赖性，该性质会通过上述机理同步传气隙偏心的幅度也相应增加。气隙偏心使转子与定
+递至振动信号与调制后的电流信号中，因此用电流子之间的气隙分布不均，导致电机磁场出现不对称，
+特征表征的退化过程，在物理本质上同样应具备长在电机运行过程中，气隙导磁率和磁通密度随转子
+程依赖性。基于此，本文基于电流特征构建考虑长旋转产生周期性变化，进而使定子电流的幅值产生
+程依赖型的电机轴承退化模型。  周期性变化，该现象称为定子电流的幅度调制，此
+2.1  基于振动信号的电机轴承退化模型  时，定子电流可表示为： 
+首先，利用振动信号均方根值（Root mean 
+square, RMS）作为振动特征量构建电机轴承的退化
+(1)      s
+ t  s
+ cos    t  r
+ cos   1  
+0
+I   i t
+ 
+模型。为描述退化过程中的长程依赖性，采用分形其中，i 为定子电流，I0 是基波分量的幅值，α 为与
+布朗运动作为扩散项，所提退化模型如下：  偏心率成正比的调制系数，ωr 为机械角速度，ωs
+(4)     t H B H     t   
+  0
+X   X t
+ 
+为电角速度，t 为时间，φs 为相位角。对于健康电机，
+α=0，因此定子电流中不会出现幅度调制。利用三
+其中X(t)表示t 时刻轴承振动特征量，X(0)表示初始角函数公式，可将电流表达式（1）改写如下： 
+时刻振动特征量，为漂移系数，表示轴承退化速
+为扩散系数。BH(t) H 率，β 为幂律模型的指数项，
+为分形布朗运动，服从均值为0，方差为t2H 的正态
+(2)   )  s
+ t 
+r f
+)
+
+ s
+s f
+
+ 
+f t s
+cos(2 
+cos(2 0
+I
+2
+ 0
+I
+
+  i t
+ 
+分布，即BH(t)~N(0, t2H)。当H∈(0.5, 1)时，该随机式中，fs 和fr 分别表示电源频率和转子旋转频率。
+过程为具有长程依赖性的非马尔可夫过程，Hurst 根据式（2）可以发现在频域中，幅度调制效应表现
+ 
+
+≦ 4 ≧
+  牛峰等  考虑长程依赖性的永磁同步电机滚动轴承可靠性评估   
+为随机误差，表征电流特征提取过程中由于工况波指数H 决定了其过去与未来任意两个时刻的协方差，
+动、采样误差等引入的随机波动。将模型(7)代入至对于任意两个时刻t 和s，分形布朗运动的协方差函
+该线性关系，可以得到基于电流特征的加速退化模数如下： 
+型I(t)，其表达式如下: 
+  s
+H B,  t
+H B
+ Cov
+(9)     t    t
+H B H    t 
+b 
+k aF   0
+I   t
+I  
+。且 H   H ，  a
+，a  (0) X   其中，(0) I
+分形布朗运动BH(t)在经线性变换后，仍然保留了由
+(5)       s
+H B  
+E    t
+H
+
+B
+H
+ 
+2
+E
+s 
+
+t
+ 
+
+
+s
+H 2
+H t B
+s
+
+ H
+H
+2
+B
+t
+ 
+
+E
+2
+1
+
+
+ 
+Hurst 指数H 刻画的长程依赖性，因此，以电流特 2.2  基于振动信号的电机轴承加速退化模型 
+征I(t)作为退化表征，模型所描述的长程依赖性仍为了评估电机轴承在常应力下的可靠性，需要
+得以保留。  通过加速模型将加速应力下获得的退化模型参数外
+3 参数估计 
+推至正常应力水平。根据文献[16]，电机轴承的退
+化速率即漂移系数会受到加速应力的影响，并且在
+加速退化模型待估参数如下：  加速退化试验中，选取径向载荷这一机械应力作为
+(10)     H,  , H ,
+0 , , , a b
+ I   
+ 
+加速应力，根据文献[17]，逆幂律加速模型适用于
+描述机械应力对轴承退化速率的影响，因此漂移系
+第k 个应力下第j 个样品的退化量观测向量为：  数与加速应力之间的关系可表示为： 
+(11)      
+
+jk jk n
+I t 
+, , 
+ijk I t 
+,...,  jk 2 I t 
+, 
+jk 1 I t 
+
+ 
+ jk I
+ (6) 
+ 
+b 
+k
+a F 
+ 
+k
+F   
+ 
+表示第k 个应力下第j 个样品所有采样时刻对应的电其中Fk 表示第k 个加速应力，a 和b 表示逆幂律加
+流特征量，相应的采样时间向量为：  速模型参数。将上述加速模型代入退化模型（4），
+(12)    
+jk jk n
+t, ,
+ijk t,..., jk 2 t,
+jk 1 t
+
+ jk t
+ 
+即可得到加速退化模型： 
+其中tijk 表示第k 个应力下第j 个样品的第i 个采样时
+(7)     t H B H     t 
+b 
+k
+a F 
+  0
+X   X t
+ 
+刻，采用等间隔采样。这里k=1,2,…,n，j=1,2,…,nk， 2.3  基于定子电流的电机轴承加速退化模型 
+i=1,2,…,njk，其中n 是加速应力水平个数，nk 为第k 为建立基于定子电流的退化模型，需构建电流
+个加速应力下的样品个数，njk 为第k 个应力下第j 个特征与振动特征之间的数学关系。线性模型作为一
+样品的采样次数。所有加速应力下所有样品的加速退种常见的关联模型，常用于描述具有明显正相关性
+化数据表示为：  的变量间关系；同时，采用线性关系有助于降低模
+(13)     k n 1,2,. .,.
+ n j 1,2,..., ,  k, jk I 
+I  
+型复杂度，便于参数估计与后续可靠性分析。此外，
+本研究开展了4 个应力水平下的加速退化试验，所
+根据分形布朗运动性质，第k 个应力下第j 个样有16 个样品的采样次数加在一起，共计358 个采样
+品的加速退化数据Xjk 服从均值为ηjk，协方差为Σjk 时刻，与这些采样时刻相对应，图5 展示了358 组
+的多维联合正态分布，表示如下：  振动与电流退化数据的散点图，并计算得到相关系
+(14)     jk , jk   N ~ jk I
+ 
+数r=0.9752。结果表明，在大量试验数据支撑下，
+振动特征量与电流特征量之间呈现显著的线性正相
+其中均值向量为：  关性，从而为本文采用线性模型刻画二者关系提供
+(15)    
+k j
+jk
+ n
+t, ,
+ ijk
+t,..., jk  2 t,
+jk  1 t
+
+b 
+k aF   0
+I 
+jk 
+ 
+了充分的数据支撑。因此本文采用线性关系来描述
+电流特征与振动特征之间的正相关性： 
+协方差矩阵为： (8) 
+   t
+     X t    I t
+ 
+其中ρ 为线性系数，表示振动特征量与电流特征量
+)
+ 2
+(0, N( ) ~ t  之间的线性正相关关系，ξ 为常数项，
+ 
+
+≦ 5 ≧
+  电工技术学报     
+(20)     B t d   t
+  t d 1   t  
+b 
+k aF   Y t d
+ 
+其中时变扩散系数为： (16)   
+ H 2  0
+lim 
+
+  t
+
+
+
+
+
+
+
+
+jk n 1
+ 12  11 
+jk n 2
+ 22  21 
+jk n jk n
+ 2 jk n
+ 1 jk n
+
+
+
+
+ 
+
+
+jk 
+ 
+ (21) 
+
+
+
+ 
+
+
+
+
+ 
+2
+2
+
+
+
+
+
+
+
+
+u s
+u s
+d d
+d d
+2
+1
+2
+1
+
+
+H
+H
+u
+u
+3
+2
+3
+2
+
+
+H
+H
+)
+)
+s
+s
+
+
+u
+u
+(
+(
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   
+t
+t
+t
+
+
+
+
+
+
+s
+
+
+2
+1
+2
+1
+c s
+c s
+H
+H
+
+
+
+
+1)
+
+
+
+
+
+
+ 
+
+
+i
+ 
+i
+(
+
+t 
+t
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+1
+
+
+t
+
+i
+ 
+
+
+
+ 
+
+
+
+
+   
+(17)   
+
+2  pq  
+
+H 2
+q t 
+p t 
+H 2
+q t  H
+p
+2
+t
+
+H
+2 
+2
+ pq 
+jk n 1,2,...,  p q,  ,
+q  p
+1
+q  p
+0
+
+
+
+ pq 
+ 
+基于加速退化数据的分布，可以得到第k 个应力下第j 个样品加速退化数据的似然函数： 
+并且 
+(22)   
+ H 2
+
+
+
+
+H
+2
+
+ 
+2
+3
+
+
+
+
+
+ 
+H
+H
+
+2
+2
+1 
+
+ 
+ H c
+ 
+(18)    
+
+
+
+jk  
+jk I
+ 1
+k 
+j 
+2
+1
+
+T
+
+jk
+
+jk
+2
+n
+
+  2 
+)
+jk I( | 
+L
+jk  
+jk I
+
+2
+1
+ 
+
+ exp 
+ 
+然后，利用所有应力下所有样品的加速退化数据
+Г(.)为伽马函数。因此，退化过程{X(t), t≥0}的寿命构造整体对数似然函数： 
+分布可近似为退化过程{Y(t), t≥0}的寿命分布。同时，
+文献[17]已对该类弱收敛近似在寿命分布推导中的 jk  ln
+1
+准确性进行了验证，并指出其适用前提为退化过程(19)   
+在连续时间下建模，本文所建立的退化模型为连续
+时间退化模型，尽管后续加速退化试验采用等时间
+
+
+
+jk 
+2
+   ln 2 
+jk
+2
+n
+ 
+
+
+ 1
+k n
+n
+ ln ( | ) I
+ L
+ j
+1  k
+ jk I
+ 1
+jk
+  T 
+jk  
+jk I
+
+2
+1
+                  
+ 
+间隔采样，在离散时刻对退化状态进行测量，但退为了求解模型中未知参数的极大似然估计，通常
+化过程本身仍然是在连续时间上持续发生的，因而需要针对式(19)各个参数求偏导，进而得到使似然函
+满足弱收敛定理的适用前提。  数最大化的参数值。然而，式(19)所对应的目标函数
+根据文献[20]，具有时变扩散系数的布朗运动结构较为复杂，难以判断其连续性与可微性，从而使
+退化过程的寿命分布可通过时空映射转化为具有时基于数值梯度的常规方法在实际求解中可能出现梯
+变阈值的标准布朗运动退化过程的寿命分布。因此，度不稳定、收敛困难等问题；同时，此类方法对初值
+过程{Y(t), t≥0}的寿命概率密度函数可近似为：  较为敏感，初值选择不当易陷入局部最优或产生收敛
+ (23)   t  d  
+
+ 
+ 2
+t
+
+2
+2
+  
+
+
+
+
+
+ 
+exp
+ 
+t S t 
+ 2
+d
+d
+
+
+1
+2
+
+ t
+S t 
+ t
+
+
+ 
+t 
+d
+ t
+d 
+
+
+
+
+1
+ 
+t
+t
+2
+
+2 S
+2
+
+
+
+
+
+
+ 
+
+exp
+ t
+
+T
+   
+f
+停滞。因而，直接通过求导获取解析解具有较大难度。
+为此，本文将参数估计问题转化为以模型参数为决策
+变量、以似然函数最大化为目标的优化问题。遗传算
+法作为一种常用的全局优化方法，具有不依赖梯度信
+息、对初值不敏感等特点，适用于目标函数可能存在
+其中  非光滑性或多局部最优的情形[18]。因此，本文采用遗
+(24)    1/2 t 
+ 
+b
+
+
+0
+k aF
+  
+
+ t
+
+1/2
+
+ 
+ 
+0
+0
+
+I
+ 
+    S t
+  传算法求解上述优化问题，从而获得模型未知参数的极大似然估计值。 
+(25)    s d
+1/2  
+ s
+  
+t
+0
+ 1/2
+  1
+0   
+  t
+  
+由于基于分形布朗运动的退化模型难以得到其
+4 可靠性评估 
+寿命概率密度函数的解析解[19]，为此，本研究参照
+这里ω 为失效阈值。因此，电机轴承的可靠度函数文献[20]所提方法，基于弱收敛定理，将基于分形
+可表示为：  布朗运动的退化模型I(t)近似为具有时变扩散系数
+的布朗运动退化模型Y(t)： 
+ 
+
+≦ 6 ≧
+   
+ R t
+
+牛峰等  考虑长程依赖性的永磁同步电机滚动轴承可靠性评估 
+
+t
+f
+T
+d s s
+电机轴承的期望寿命可表示为： 
+ 
+5 实例分析 
+T
+5.1  加速退化试验 
+
+
+0
+ R t
+d
+t
+ 
+ 
+(26) (27) 
+为验证所提方法的有效性，本文设计并开展了电机轴承加速退化试验，同步采集振动信号与定子电流信号，并从中提取相应的退化特征量。由于轴承属于长寿命、高可靠性产品，为在有限时间内获取充足的退化数据，本文采用径向载荷作为加速应力对电机轴承进行加速退化试验。根据文献[21]的常应力计算方法，研究对象在正常工况下的常应力约为90 N，因此加速应力水平应尽可能贴近常应力，以降低外推偏差并避免失效机理改变。根据GB/T  24607-2023《滚动轴承寿命与可靠性试验及评定方法》，寿命与可靠性试验中施加的应力通常取额定动载荷的20%～35%，对应的应力范围为2.56～4.48  kN，明显高于常应力水平，直接采用可能导致工况偏离过大、样本过早失效，进而影响退化数据代表性。综合考虑到加速应力尽可能贴近常应力，同时试验周期可接受，本文在正式试验前开展了不同应力条件下的退化试验，最终确定2.0~0.8 kN 为加速应力范围，并以0.4 kN 为间隔设置1.2 kN 与1.6 kN，使应力水平均匀分布，符合加速退化试验应力水平设置的一般做法[22]。 
+如图1 所示，将轴承安装至加速退化试验台上，以1h 为一个退化周期，持续运行直至轴承失效，期间同步采集振动信号。每个循环结束后，将轴承装配至永磁同步电机采集定子电流信号。计算振动信号均方根值作为振动退化特征X(t)，对定子电流信号进行快速傅里叶变换，提取边带频率幅值作为电流退化特征I(t)。此外，为确定试验终止条件，本文采用XJTU-SY 滚动轴承加速寿命试验数据集提出的相对阈值法给出失效判据[23]：以试验初始电流特征值为基准，当电流特征值增长至其初始值的10 倍时判定轴承失效，并据此确定试验终止时刻。加速退化平台与电流采集平台如图 1 和图 2 所示，完整试验条件汇总于表 1。图 3 与图4 分别给出了在4 个加速应力水平下每个样本的振动退化特征量与电流退化特征量的演化轨迹。 
+为验证振动特征与电流特征之间的相关性，利  
+用所有应力水平下的振动和电流退化数据进行了相关性分析，如图5 所示。结果显示二者具有显著的线性正相关关系，验证了振动特征与电流特征之间的相关性。 
+温度传感器
+工控机
+速度与转矩传感器
+压力传感器
+径向伺服电缸
+驱动电机
+加速度传感器
+ 
+图1  轴承加速退化试验平台 
+Fig.1  Bearing accelerated degradation test platform 
+调压器
+变频器
+电流钳
+示波器
+永磁同步电机
+张力控制器
+磁粉制动器
+图2  定子电流采集平台 
+Fig.2  Current‑acquisition platform 
+表1  试验条件 
+Tab.1  Experimental conditions 
+试验条件  轴承型号  加速应力 
+加速应力水平(kN) 
+样本数量  测试周期(h) 
+12 振动均方根值 (m/s2) 10
+8  
+6 4 2 0 0
+12 振动均方根值 (m/s2) 10
+8  
+6 4 2 0 0
+2.0kN-1 2.0kN-2 2.0kN-3 2.0kN-4
+2
+4
+6
+8
+时间 (h)
+10
+12
+12 振动均方根值 (m/s2) 10
+8  
+6 4 2 0 0
+2
+ 
+设置 
+球轴承 6204  径向载荷  2.0, 1.6, 1.2, 0.8  每个应力下4 个样本 
+1 
+1.6kN-1 1.6kN-2 1.6kN-3 1.6kN-4
+4
+6
+8 10 12 14 16 18 时间 (h)
+（a）                 （b） 
+1.2kN-1 1.2kN-2 1.2kN-3 1.2kN-4
+5
+10
+15
+时间 (h)
+20
+25
+12 振动均方根值 (m/s2) 10
+8  
+6 4 2 0 0
+0.8kN-1 0.8kN-2 0.8kN-3 0.8kN-4
+5
+10
+15
+20
+时间 (h)
+（c）                 （d） 
+25
+30
+图3  不同加速应力水平下的振动退化特征量 
+35
+   
+ 
+
+≦ 7 ≧
+ 
+ 
+(a) 2.0 kN (b) 1.6 kN (c) 1.2 kN (d) 0.8 kN 
+电工技术学报 
+化模型AIC 值最低，表明该模型对轴承退化过程具
+Fig.3  Vibration degradation features under different 
+accelerated stress levels 
+12 10 电流特征量 (A) 8
+ 
+6  
+4 2
+10-3
+2.0kN-1 2.0kN-2 2.0kN-3 2.0kN-4
+0 0
+12 10
+电流特征量 (A)
+8
+ 
+6  
+4 2
+0 0
+10-3
+2
+4
+6 时间 (h)
+8
+10
+12
+12 10 电流特征量 (A) 8
+ 
+6  
+4 2
+0 0
+10-3
+1.6kN-1 1.6kN-2 1.6kN-3 1.6kN-4
+2
+4
+6
+8 10 12 14 16 18 时间 (h)
+（a）                 （b） 
+12
+1.2kN-1 1.2kN-2 1.2kN-3 1.2kN-4
+5
+10
+15 时间 (h)
+20
+25
+10
+电流特征量 (A)
+8
+ 
+6  
+4 2
+0 0
+10-3
+0.8kN-1 0.8kN-2 0.8kN-3 0.8kN-4
+5
+10
+15
+20 时间 (h)
+（c）                 （d） 
+25
+30
+图4  不同加速应力水平下的电流退化特征量 (a) 2.0 kN (b) 1.6 kN (c) 1.2 kN (d) 0.8 kN 
+35
+Fig.4  Current degradation features under different 
+accelerated stress levels  10-3
+10 8
+电流特征 (A)  
+6 4 2
+2
+3
+4
+5
+6
+7
+8
+振动特征  (m/s2)
+9
+10
+ 
+图5  振动退化特征量与电流退化特征量相关性分析 
+   
+Fig.5  Correlation analysis between vibration and current 
+degradation features 
+5.2  模型比较 
+为了比较本文所提退化模型与Wiener 过程退化模型、Wiener- Inverse Gaussian 退化模型对电机轴承退化过程的拟合能力，采用赤池信息量准则（Akaike  information criterion, AIC）对三者进行评估。AIC 定义为： 
+ 
+AIC
+
+2
+p
+
+2ln
+L
+ 
+(28) 
+其中p 为模型参数个数，lnL 为对数似然函数[20]。 AIC 值越小，表明模型拟合优度越高。利用四个加速应力水平下所有样品的全部退化数据计算模型的 AIC 值，结果如表2 所示，基于分形布朗运动的退
+ 
+有更好的拟合效果。此外，基于分形布朗运动的退化模型估计出的Hurst 指数大于0.5，进一步验证了轴承退化过程具有长程依赖性。 
+表2  模型评估 
+模型 
+Tab.2  Model evaluation 
+H 
+本文所提模型 
+Wiener 
+Wiener-Inverse Gaussian 
+0.834 - - 
+AIC -309.233 -289.442 -293.569 
+图6 分别基于三种退化模型对轴承在0.8 kN 应力水平下第一个样品的实际退化轨迹进行拟合，其中各拟合曲线均为相应退化模型的期望退化轨迹。表3 为实际退化轨迹与三个模型的期望退化轨迹的均方根误差，可定量比较拟合偏差。可以看出，与 Wiener 退化模型和Wiener-IG 退化模型相比，本文所提退化模型给出的期望退化轨迹整体趋势与实际退化轨迹的贴合程度更高，因而能够更准确地刻画该样品的退化轨迹。 
+0.012
+实际退化轨迹
+0.01
+电流特征量 (A)
+0.008 0.006 0.004 0.002 0 0
+所提模型 Wiener模型 Wiener-IG模型
+5
+10
+15
+20
+退化时间 (h)
+25
+30
+35  
+图6  0.8 kN-1 样品实际退化轨迹与均值拟合轨迹 
+Fig.6  Actual degradation trajectory and fitted 
+trajectory for sample 0.8 kN-1 
+ 
+表3  拟合误差  Tab.3  Fit errors 
+模型 
+本文所提模型  Wiener 模型  Wiener-IG 模型 
+均方根误差  4.69×10-4  6.72×10-4  5.67×10-4 
+然后，基于上述三种退化模型分别计算不同加速应力下电机轴承的寿命估计值，并与实际寿命进行对比。其中，估计寿命为模型推导的期望寿命，
+ 
+实际寿命取对应应力水平下四个样本寿命的平均值。
+
+≦ 8 ≧
+ 
+牛峰等  考虑长程依赖性的永磁同步电机滚动轴承可靠性评估 
+如表4 所示，本文所提退化模型的寿命估计值与实际寿命更为接近，进一步证明了其具有更高的预测精度。 
+表4  估计寿命 
+Tab.4  Estimated lifetimes 
+所提模型 
+应力  水平 
+2.0 kN  1.6 kN  1.2 kN  0.8 kN 
+实际 
+估计 
+寿命 
+寿命 
+11h  16h  24.5h  34h 
+相对  误差 
+Wiener 模型 
+估计  寿命 
+相对  误差 
+Wiener-IG 模型 
+估计  寿命 
+相对  误差 
+10.73h -2.45% 10.43h -5.18% 10.54h -4.18%  15.66h -2.13% 14.95h -6.56% 15.21h -4.94%  24.22h -1.14% 23.35h -4.69% 23.95h -2.24%  33.56h -1.29% 31.74h -6.65% 32.03h -5.79% 
+5.3  可靠性评估准确性检验 
+为了评估本文所提加速退化模型在不同应力水平下外推可靠度函数的准确性，采用四组加速应力下的退化数据进行交叉验证。以2.0 kN 为例：首先将加速项aFk-b 视为一个整体，仅用2.0 kN 的退化数据，简化应用第 3 和4 节的方法直接估计出模型参数并计算得到可靠度曲线R1(t)；然后利用剩余三个应力水平的数据，估计加速退化模型参数，并外推获得2.0 kN 下的可靠度曲线R2(t)。通过比较R1(t) 与R2(t)，即可评估外推准确性。对其余应力水平分别重复上述步骤，结果如图7 所示，每个应力水平下外推曲线R2(t)均与直接获得的曲线R1(t)高度重合，表明所提可靠性评估方法具有较高的外推精度。 
+1 0.9 0.8 0.7 0.6
+可靠度
+0.5 0.4 0.3 0.2 0.1 0 5
+10
+15
+20
+25
+30 时间 (h)
+35
+图7  可靠度曲线 
+2.0kN R1(t) 2.0kN R2(t) 1.6kN R1(t) 1.6kN R2(t) 1.2kN R1(t) 1.2kN R2(t) 0.8kN R1(t) 0.8kN R2(t)
+40
+Fig.7  Reliability curves 
+5.4  常应力下可靠性评估 
+45
+50
+ 
+根据文献[21]中电机轴承在正常运行工况下径向载荷的计算公式，本研究所用电机轴承在正常工况下的径向载荷约为 90 N。基于第2 节与第4 节所述方法，可求得常应力下轴承的可靠度函数及估计寿命。然后分别利用本文所提退化模型、Wiener 过程退化模型和Wiener-Inverse Gaussian 融合退化模
+ 
+型计算常应力下的可靠度函数与估计寿命，如图8 所示。在常应力下三个模型的估计寿命分别为 45032.76 h、41836.12 h、40637.84h。结合第5.2 节分析可知，基于分形布朗运动的退化模型可靠性评估结果更为准确，因此Wiener 过程退化模型低估了常应力下电机轴承的可靠性。这是由于基于分形布朗运动的退化模型考虑了长程依赖性，任意两时刻的退化增量之间存在相关性，使退化过程更平滑，显著抑制了剧烈跳变和大幅波动，从而降低了穿越失效阈值的概率。相比之下，Wiener 过程基于独立增量假设，退化波动更为频繁剧烈，更容易较早达
+ 
+到失效阈值，因此导致可靠性评估结果偏于保守。 
+1 0.9 0.8 0.7
+可靠度
+0.6 0.5 0.4 0.3 0.2 0.1
+0
+0
+1
+所提模型 Wiener Wiener-IG
+2
+3
+4 时间 (h)
+5
+图8  常应力下可靠度曲线 
+6
+7
+104
+ 
+Fig.8  Reliability curves under normal stress level  6 结论 
+本文提出的电机轴承加速退化模型，考虑了轴承退化过程的长程依赖性，能够在不同的应力水平下外推电机轴承可靠度。通过直接从定子电流信号中提取退化特征，所提方法无需额外加速度传感器，从而简化系统部署并降低成本。试验验证表明，基于分形布朗运动的退化模型相比传统Wiener 过程退化模型具有更高的可靠性评估准确度。 
+本研究为基于电流信号的轴承可靠性评估提供了理论方法，但仍有若干方面值得深入探索。首先，当前采用的振动特征与电流特征之间的线性关系模型，虽然在本文试验数据下表现良好，但其物理机理仍需进一步阐释。未来研究将结合电机电磁场耦合机理与转子动力学理论，构建振动与电流信号之间更为精确的理论关系模型，以增强退化特征提取的机理支撑。其次，在退化建模层面，电机轴承的失效过程常呈现明显的两阶段特性。下一步工作将同时融合长程依赖性与两阶段退化特性，建立更完备的退化模型，在机理与数据双重驱动下，进一步
+
+≦ 9 ≧
+ 
+ 
+提升可靠性评估的准确性。 
+参考文献 
+[1] [2] [3] [4] [5] [6] 
+ 
+电工技术学报 
+[7] 
+卢锦玲,张祥国,张伟,等.基于改进辅助分类生成对抗网络的风机主轴承故障诊断[J].电力系统自动化,2021,45(07):148-154. 
+Lu Jinglin, Zhang Xiangguo, Zhang Wei, et al. Fault 
+Diagnosis of Main Bearing of Wind Turbine Based 
+on 
+Improved 
+Auxiliary 
+Classifier 
+Generative 
+Adversarial Network[J]. Automation of Electric  Power Systems, 2021, 45(07): 148-154. 
+罗培恩,尹忠刚,原东昇,等.基于自适应和弦变换旋转蒸发策略的电机轴承未知故障诊断[J].电工技术学报,2026,41(02):499-511. 
+Luo Peien, Yin Zhonggang, Yuan Dongsheng, et al.  Unknown Fault Diagnosis of Motor Bearings Based 
+on 
+Adaptive 
+Chord 
+Transformation 
+Rotation 
+Evaporation Strategy[J]. Transactions of China  Electrotechnical Society, 2026, 41(02): 499-511. 
+王攀攀,李兴宇,张成,等.基于角域重采样和特征强化的电机滚动轴承故障迁移诊断方法[J].电工技术学报,2025,40(12):3905-3916. 
+Wang Panpan, Li Xingyu, Zhang Cheng, et al. Fault  Transfer Diagnosis Method for Motor Rolling  Bearings Based on Angular Domain Resampling and  Feature Enhancement[J]. Transactions of China  Electrotechnical Society, 2025, 40(12): 3905-3916.  迟连强,张殿海,赵俊清,等.旋转电机轴承电蚀损伤机理与缓解措施研究进展[J]. 电工技术学报,2024,39(20):6409-6430. 
+Chi Lianqiang, Zhang Dianhai, Zhao Junqing, et al.  Research Progress on the Mechanism and Mitigation  Measure of Electrical Corrosion Damage in Rotating 
+Motor 
+Bearings[J]. 
+Transactions 
+of 
+China 
+Electrotechnical Society, 2024, 39(20): 6409-6430.  Yu Aodi, Huang Hongzhong, Li Yanfeng, et al. A  modified nonlinear fatigue damage accumulation  model for life prediction of rolling bearing under  variable loading conditions[J]. Fatigue & Fracture of  Engineering Materials & Structures, 2022, 45:  852-864. 
+Zhang Hanwen, Zhou Donghua, Chen Maoyin, et al. 
+Predicting 
+remaining 
+useful 
+life 
+based 
+on 
+a 
+generalized degradation with fractional Brownian 
+[8] [9] 
+motion[J]. 
+Mechanical 
+Systems 
+Processing, 2019, 115: 736-752. 
+and 
+  Signal 
+Zhang Hanwen, Chen Maoyin, Shang Jun, et al.  Stochastic process‑based degradation modeling and  RUL prediction: from Brownian motion to fractional  Brownian motion[J]. Science China Information  Sciences, 2021, 64: 1-20. 
+Hu Yaogang, Li Hui, Shi Pingping, et al. A  prediction method for the real‑time remaining useful  life of wind turbine bearings based on the Wiener  process[J]. Renewable Energy, 2018, 127: 452-460.  李贵衡,张健,黄少坡,等.基于Wiener 过程的电机主绝缘材料寿命预测方法[J]. 电机与控制学报,2023,27(11):40-47,57. 
+Li Guiheng, Zhang Jian, Huang Shaopo, et al. Life  Prediction Method of Motor Ground-Wall Insulation  Material Based on Wiener Process[J]. Electric  Machines and Control, 2023, 27(11): 40-47, 57. 
+[10] Xiang Shihu, Li Guiheng, Zhou Feng, et al. Life 
+Prediction of Ground Wall Insulation Material in  Electric Motors Based on Accelerated Degradation  Test under Different Failure Mechanisms[J]. IEEE  Journal of Emerging and Selected Topics in  Industrial Electronics, 2025, 6: 654-663. 
+[11] Li Yuxiong, Huang Xianzhen, Ding Pengfei. Wiener 
+based remaining useful life prediction of rolling  bearings using improved Kalman filtering and  adaptive modification[J]. Measurement, 2021, 182:  109706. 
+[12] 李兵,梁舒奇,单万宁,等.基于改进正余弦算法优化
+堆叠降噪自动编码器的电机轴承故障诊断[J].电工技术学报,2022,37(16):4084-4093. 
+Li Bing, Liang Shuxi, Shan Waning, et al. Motor  Bearing Fault Diagnosis Based on Improved Sine and 
+Cosine 
+Algorithm 
+Autoencoders[J]. 
+for 
+Stacked 
+Transactions 
+of 
+Denoising 
+China 
+Electrotechnical Society, 2022, 37(16): 4084-4093. 
+[13] Blödt 
+Martin, 
+Distinguishing 
+Regnier 
+Load 
+Jérémi, 
+Torque 
+Faucher 
+Oscillations 
+Jean.  and 
+Eccentricity Faults in Induction Motors Using Stator  Current Wigner Distributions[J]. IEEE Transactions  on Industry Applications, 2009, 45: 1991-2000. 
+[14] 宋向金,王卓,胡静涛,等.Hilbert 解调制方法诊断异
+步
+电
+机
+轴
+承
+故
+障
+[J]. 电
+工
+技
+术
+学
+
+≦ 10 ≧
+ 
+牛峰等  考虑长程依赖性的永磁同步电机滚动轴承可靠性评估 
+报,2018,33(21):4941-4948. 
+Song Xiangjin, Wang Zhuo, Hu Jingtao, et al.  Diagnosis of Bearing Fault in Induction Motors 
+Using 
+Hilbert 
+Demodulation 
+Approach[J]. 
+Transactions of China Electrotechnical Society, 2018,  33(21): 4941-4948. 
+[15] Stack J R, Habetler T G, Harley R G. Fault 
+Classification and Fault Signature Production for  Rolling Element Bearings in Electric Machines[J].  IEEE Transactions on Industry Applications, 2004,  40: 735-739. 
+[16] Liao H, Elsayed E A. Reliability inference for field 
+conditions from accelerated degradation testing[J].  Naval Research Logistics, 2006, 53(6): 576-587. 
+[17] 李晗.基于加速退化试验的机械密封性能研究[D].
+青岛:中国石油大学(华东),2020. 
+[18] Levitin G, Xing L, Xiang Y. Optimal multiple 
+replacement and maintenance scheduling in two-unit  systems[J]. Reliability Engineering and System  Safety, 2021, 213: 107803. 
+[19] Xiaopeng Xi, Maoyin Chen, Hanwen Zhang, et al. An 
+improved non-Markovian degradation model with 
+long 
+term 
+dependency 
+and 
+item‑to‑item 
+uncertainty[J]. Mechanical Systems and Signal  Processing, 2018, 105: 467-480. 
+[20] Zhang Hanwen, Chen Maoyin, Xi Xiaopeng, et al. 
+Remaining Useful Life Prediction for Degradation   
+ 
+Processes with Long‑Range Dependence[J]. IEEE 
+Transactions on Reliability, 2017, 66: 1368-1379. [21] 李晓阳.动车组牵引电机轴承游隙对载荷的影响及
+轴承寿命分析[D].北京:北京交通大学,2019. 
+[22] 刘帼巾,李想,王泽,等.基于Wiener 过程电子式漏电
+断路器的剩余寿命预测[J]. 电工技术学报,2022,37(02):528-536. 
+Liu Guojin, Li Xiang, Wang Ze, et al. Remaining  Life Prediction of Electronic Residual Current Circuit  Breaker Based on Wiener Process[J]. Transactions of 
+China 
+Electrotechnical 
+528-536. 
+Society, 
+2022, 
+37(02): 
+[23] 雷亚国,韩天宇,王彪,等.XJTU-SY 滚动轴承加速寿
+命试验数据集解读[J]. 机械工程学报,2019,55(16):1-6. 
+Lei Yaguo, Han Tianyu, Wang Biao, et al. XJTU-SY  Rolling Element Bearing Accelerated Life Test  Datasets: A Tutorial[J]. Journal of Mechanical  Engineering, 2019, 55(16): 1-6. 
+ 
+作者简介 
+牛峰  男，1986 年生，教授，博士生导师，研究方向为电机系统可靠性。 
+E-mail：niufeng@hebut.edu.cn 
+项石虎  男，1992 年生，博士，研究方向为电器可靠性等。  E-mail：2020070@hebut.edu.cn（通信作者）
+Reliability Assessment of Permanent Magnet Synchronous Motor Rolling 
+Bearings Considering Long-Range Dependence 
+Niu Feng1, 2  Sang Yuhao1, 2  Zhao Changdong1, 2  Xiang Shihu1, 2  Chen Jianlin1, 2 （1. State Key Laboratory of Smart Power Distribution Equipment and System 
+ Hebei University of Technology  Tianjin  300401  China 
+2. School of Electrical Engineering  Hebei University of Technology  Tianjin  300401  China） 
+Abstract Rolling bearing failures are a primary cause of malfunctions in permanent magnet synchronous  motors (PMSMs), impairing operational stability and safety. Bearing degradation processes exhibit long -range  dependence (LRD), meaning increments over non-overlapping time intervals are non-independent, while  traditional Wiener process degradation models rely on an independent increment assumption and thus fail to  characterize LRD. Additionally, conventional bearing degradation feature extraction methods depend on vibration  signals, requiring extra accelerometers and limiting engineering applicability. To address these issues, an  accelerated degradation model for PMSM rolling bearings based on stator current features and accounting for  LRD is proposed to improve the accuracy of bearing reliability assessment. 
+ 
+
+≦ 11 ≧
+ 
+ 
+电工技术学报 
+ 
+Firstly, degradation features are directly extracted from PMSM stator current signals, eliminating the need 
+for additional sensors and improving the engineering feasibility of bearing condition monitoring. Secondly,  fractional Brownian motion (FBM) is adopted to characterize the LRD inherent in the bearing degradation  process, and an inverse power law acceleration model is used to correlate degradation rate with stress level,  which allows model parameter extrapolation from accelerated stress conditions to normal operating conditions. A  linear mapping is established between vibration and current features as well, enabling the degradation model to  be formulated based on current features while retaining the LRD property of the original degradation process.  Thirdly, maximum likelihood estimation is applied for model parameter identification, with a genetic algorithm  utilized to solve the global optimization problem caused by the complex structure of the likelihood function.  Finally, the weak convergence theorem and space-time transformation are combined to derive an analytical  expression for the lifetime probability density function of the proposed degradation model, providing a  theoretical basis for the quantitative reliability assessment of PMSM rolling bearings. 
+To verify the effectiveness of the proposed method, accelerated degradation tests are conducted on 16  samples under four radial load levels, with synchronous acquisition of vibration and stator current signals. A  strong linear correlation is observed between vibration root mean square values and current-based features.  Parameter estimation results show that the Hurst index H is greater than 0.5, confirming the presence of LRD in  the bearing degradation process. Furthermore, model comparison based on the Akaike information criterion  demonstrates that the proposed model outperforms the traditional Wiener and Wiener-Inverse Gaussian models.  Cross validation across different stress levels verifies the high extrapolation accuracy of the proposed method,  and lifetime predictions under normal operating conditions differ significantly from those of traditional  independent-increment models, which highlights the notable impact of LRD on bearing reliability assessment. 
+Some specific conclusions are summarized as follows: (1) Extracting degradation features from the stator  current signal of the motor avoids the need for additional acceleration sensors, which reduces the system  deployment cost and invasiveness, and the established linear correlation between current features and vibration  features ensures the effectiveness of current features as an indirect evaluation index for bearing degrad ation  states. (2) The proposed accelerated degradation model for PMSM rolling bearings can accurately characterize  the LRD of the bearing degradation process by introducing FBM, and combined with the inverse power law  acceleration model, it can realize the extrapolation of motor bearing reliability from accelerated stress levels to  normal stress levels. (3) Experimental validation results confirm that the proposed degradation model achieves  higher accuracy in bearing reliability assessment compared with traditional degradation models based on the  Wiener process. 
+Keywords：Motor bearings, current signals, long-range dependence (LRD), fractional Brownian motion (FBM), reliability assessment
+   
+

@@ -1,0 +1,1051 @@
+2026-03-12 18:49:35
+
+≦ 1 ≧
+中国公路学报
+AEAS
+中国公路学报 
+China Journal of Highway and Transport  ISSN 1001-7372,CN 61-1313/U 
+   
+ 
+《中国公路学报》网络首发论文   
+题目：  作者： 
+收稿日期： 
+网络首发日期：  引用格式： 
+       
+ 
+nki中国知網
+ 
+故障树–贝叶斯网络耦合的车辙风险监测与养护决策  董侨，马子亮，孙晨浩，杨金，李睿琦，黄明隆 
+2025-08-24  2026-02-02 
+董侨，马子亮，孙晨浩，杨金，李睿琦，黄明隆．故障树–贝叶斯网络耦合
+的车辙风险监测与养护决策[J/OL]．中国公路学报.  https://link.cnki.net/urlid/61.1313.U.20260131.1307.004 
+ 
+网络首发：在编辑部工作流程中，稿件从录用到出版要经历录用定稿、排版定稿、整期汇编定稿等阶
+段。录用定稿指内容已经确定，且通过同行评议、主编终审同意刊用的稿件。排版定稿指录用定稿按照期刊特定版式（包括网络呈现版式）排版后的稿件，可暂不确定出版年、卷、期和页码。整期汇编定稿指出版年、卷、期、页码均已确定的印刷或数字出版的整期汇编稿件。录用定稿网络首发稿件内容必须符合《出版管理条例》和《期刊出版管理规定》的有关规定；学术研究成果具有创新性、科学性和先进性，符合编辑部对刊文的录用要求，不存在学术不端行为及其他侵权行为；稿件内容应基本符合国家有关书刊编辑、出版的技术标准，正确使用和统一规范语言文字、符号、数字、外文字母、法定计量单位及地图标注等。为确保录用定稿网络首发的严肃性，录用定稿一经发布，不得修改论文题目、作者、机构名称和学术内容，只可基于编辑规范进行少量文字的修改。 
+出版确认：纸质期刊编辑部通过与《中国学术期刊（光盘版）》电子杂志社有限公司签约，在《中国学术期刊（网络版）》出版传播平台上创办与纸质期刊内容一致的网络版，以单篇或整期出版形式，在印刷出版之前刊发论文的录用定稿、排版定稿、整期汇编定稿。因为《中国学术期刊（网络版）》是国家新闻出版广电总局批准的网络连续型出版物（ISSN 2096-4188，CN 11-6037/Z），所以签约期刊的网络版上网络首
+发论文视为正式出版。   
+
+≦ 2 ≧
+网络首发时间：2026-02-02 10:56:44       网络首发地址：https://link.cnki.net/urlid/61.1313.U.20260131.1307.004
+ 
+基金项目：:国家自然科学基金项目(52478448，52578524);西藏自治区2024 年科技重大专项
+(XZ202402ZD0008);西藏自治区2024 年重点研发计划项目(XZ202401ZY0082)。  作者简介：:董侨(1982-),男,江苏宿迁人,教授,博士研究生导师,工学博士。 *通讯作者：董侨 
+Funding: National Natural Science Foundation of China under Grant No. 52478448 and 52578524, the Tibet  Autonomous Region 2024 Major Science and Technology Special Project under Grant No.  XZ202402ZD0008, and the Tibet Autonomous Region 2024 Key Research and Development Plan under  Grant No. XZ202401ZY0082. 
+故障树–贝叶斯网络耦合的车辙风险监测与养护决策 
+*1,2，马子亮1,2，孙晨浩3，杨金3，李睿琦1,2，黄明隆1,2  董侨
+（1. 东南大学 交通学院，江苏 南京 211189；2. 道路交通工程国家级实验教学示范中心（东南大学），江苏 南京 211189；3. 中交第二公路勘察设计研究院有限公司，湖
+北 武汉 430000） 
+ 
+摘要：本文针对高速公路车辙病害风险，构建了融合显式逻辑推理与动态概率更新的故障树–贝叶斯网络监测评估与养护决策体系。以车辙“超阈值”为顶事件，建立了具备因果可解释性的分层故障树结构。通过将故障树映射为动态贝叶斯网络，实现概率推理与风险的实时预警。结合风险优先数与风险矩阵构建风险评价体系，并以三目标优化模型生成远期养护策略。结果表明，加权故障树预测拟合度显著提升，决定系数由传统模型的0.78 增至0.93；通过多模型集成实现多尺度数据融合，高温与交通量致灾因子预测精度均超0.94；动态贝叶斯网络展现出更强的时序推理能力，在3 个月的预测中精度达 0.85，较静态网络提升0.12，代表性单元在两次养护后风险概率分别下降45%和30%，与实测车辙深度变化一致。养护决策优化中，采用NSGA-III 与TOPSIS 方法筛选出10 组最优方案，五年规划期内年度养护费用下降55%，并识别出多个重点风险断面。本文提出的故障树-贝叶斯网络耦合框架，可实现融合高频环境、交通等监测数据的车辙风险预警，提升了路面病害实时预警及风险评价能力，为车辙病害的主动防控与养护决策提供了新的技术支撑。 
+关键词：道路工程；养护决策；故障树；车辙风险监测；贝叶斯网络 
+Rutting Risk Monitoring and Maintenance Decision-Making Based on 
+Fault Tree–Bayesian Network Coupling 
+DONG Qiao*1,2, MA Zi-liang1,2, SUN Chen-hao3, YANG Jin3, LI Rui-qi1,2, HUANG Ming-long1,2 (1. School of Transportation, Southeast University, Nanjing 211189, Jiangsu, China; 2. National 
+Demonstration Center for Experimental Road and Traffic Engineering Education (Southeast University),  Nanjing 211189, Jiangsu, China; 3. CCCC Second Highway Consultants Co., Ltd., Wuhan 430000, Hubei, 
+China)   
+Abstract: This study addresses the risk of rutting distress on expressways by developing a fault tree– Bayesian network–based framework for monitoring, assessment, and maintenance decision-making that  integrates explicit logical reasoning with dynamic probabilistic updating. Rutting “exceeding the threshold”  is defined as the top event, and a hierarchical fault tree with clear causal interpretability is established. By  mapping the fault tree into a dynamic Bayesian network, probabilistic inference and real-time risk early  warning are achieved. A risk evaluation system is constructed by combining the risk priority number and a 
+
+≦ 3 ≧
+risk matrix, and long-term maintenance strategies are generated using a tri-objective optimization model. The  results indicate that the predictive goodness of fit of the weighted fault tree is significantly improved, with  the coefficient of determination increasing from 0.78 in the conventional model to 0.93. Multi-model  integration enables multi-scale data fusion, achieving prediction accuracies exceeding 0.94 for the hazard-inducing factors of high temperature and traffic volume. The dynamic Bayesian network demonstrates  superior temporal inference capability, attaining an accuracy of 0.85 in three-month-ahead predictions, which  is 0.12 higher than that of the static network. For representative units, risk probabilities decrease by 45% and  30% after two maintenance interventions, respectively, consistent with observed changes in rut depth. In  maintenance decision optimization, ten optimal solutions are selected using the NSGA-III and TOPSIS  methods. Over a five-year planning horizon, annual maintenance costs are reduced by 55%, and several  critical high-risk sections are identified. The proposed fault tree–Bayesian network coupled framework  enables rutting risk early warning through the integration of high-frequency environmental and traffic  monitoring data, enhances real-time pavement distress risk assessment, and provides technical support for  proactive rutting control and maintenance decision-making. 
+Keywords：roadway engineering; maintenance decision-making; fault tree; rutting risk monitoring; bayesian  network 
+Received August 24, 2025 
+中图分类号：U418.6       文献标识码：A  0.引言 
+随着路网规模扩大、服役周期延长及气候异常频发，多因素耦合作用下的道路性能退化呈现高度不确定性与系统复杂性[1, 2]。截至2024 年底，中国高速公路里程达19.07 万公里，居世界首位[3]。在此背景下，车辙作为高速公路最具代表性的病害之一，是路面性能退化风险的集中体现[4]，由其引发的维修与罩面工程占比高达80%以上[5]。车辙不仅加速道路结构损耗、提升养护成本，还会导致排水不畅并在雨雪条件下引发积水结冰，严重威胁行车安全与舒适性[6, 7]。因此，建立科学的风险评估与实时预警方法，实现对车辙病害的精细化管理，对于提升道路服务水平与优化养护资源配置具有重要意义。 
+车辙的形成受交通荷载、环境条件等多因素长期作用影响，精准的预测模型是进行风险评估与养护决策的关键。目前常用的路面性能预测模型有以下三种：确定型模型依赖经验公式与统计回归，如基于路龄、累计重车量及结构参数所构建的国际粗糙度指数预测模型（R2=0.795）[8]，虽具备良好可解释性，但对区域校准依赖较强。不确定型模型在表征系统随机性方面表现更佳，如采用灰色马尔可夫模型对路面质量指数进行预测，平均相对误差可低至0.41%，精度优于传统灰色模型[9]，但该方法对数据波动与状态转移概率估计较为敏感。机器学习模型凭借其强大的非线性拟合与高维特征处理能力，在复杂关系挖掘中表现突出。如采用随机森林等方法预测沥青加铺层疲劳裂缝，精度可达R2=0.87[10]，但此类方法对特征工程与超参数调优依赖较大，同时难以明确表达风险因素的因果关系。在此背景下，融合模型逐渐成为提升综合预测性能的重要研究方向。例如，采用布谷鸟搜索优化的贝叶斯神经网络在路面状况指数预测中取得了较高精度[11]。然而，该模型依赖低频年度采集数据或上一年度指标（如AADTT），未能有效整合高频实时交通数据，因而难以对路面短期劣化快速响应。也有研究提出了融合因果图卷积与长短期记忆网络的细粒度路面病害预测模型，在高频多源数据上表现出较好的预测精度[12]。然而，该模型核心仍为数据驱动的黑箱结构，缺乏显式因果解释与路径追溯能力，限制了其在养护决策中的可信度。此外，当前沥青路面车辙预测模型主要基于定期巡检数据[13, 14]，虽能在长期性能演变分析中取得较好效果，但未能充分整合环境、交通等可高频监测的多源致灾因素数据，导致模型难以实现车辙风险的即时推理与动态更新。同时，多数模型未充分考虑养护行为对车辙风险的削减效应，进一步限制了对多因素驱动下的车辙风险演化过程及实
+
+≦ 4 ≧
+时状态的精准表征。 
+为此，本文引入系统可靠性工程中的故障树分析方法，构建面向车辙病害的结构化因果建模与实时预警框架。故障树可通过显式逻辑推理刻画风险因子的致灾路径与作用逻辑[15, 16]，能够清晰量化交通、环境等各致灾因素对车辙风险的贡献程度，并将领域知识直接嵌入模型结构，形成具备因果可解释性的半参数化模型框架[17-19]。该方法以白箱化方式呈现多因素的风险传递机制，并支持对关键底事件进行动态权重调整，从而显著提升模型的解释性与动态响应能力[20, 21]。在此基础上，引入动态贝叶斯网络对故障树进行拓展。通过在故障树结构中嵌入条件概率、时间切片及状态转移机制[22, 23]，模型能够融合不同时间尺度的监测数据，实现风险状态的动态预测与实时更新。进一步地，该耦合模型能够有效表征养护措施对风险传递路径的调控作用，定量反映不同处治方式对车辙风险的削减效果。在此基础上，本文将病害发生概率映射至风险分级体系，建立风险等级与具体处置措施的定量关联，并引入多目标优化方法，构建以动态风险概率为核心的养护决策机制，实现基于风险状态动态评估的养护方案与资源分配自适应调整，最终形成从机理解析、动态预警到养护效果反馈的闭环体系，显著提升了养护管理的时效性与决策科学性。 
+本文提出的面向车辙病害显式因果建模与风险实时预警的核心创新包括：（1）提出加权故障树-贝叶斯网络耦合方法，揭示车辙病害的多因素致灾机理，实现了融合不同时间尺度监测数据的风险概率实时推理；（2）构建风险分级可视化体系，将风险评估结果动态映射至养护措施与资源消耗；（3）建立基于风险预警的多目标优化决策体系，实现养护方案的实时调整与风险驱动的资源优化配置。 
+1.总体研究框架 
+本文首先构建了融合故障树、动态贝叶斯网络与养护决策优化的综合研究框架（图1），实现从风险机理解析到决策反馈的系统化建模。首先基于交通与环境等关键影响因素及领域知识识别主要致灾因子，建立分层故障树以揭示车辙形成的因果机制并量化风险权重；随后将其拓展为动态贝叶斯网络，通过条件概率确定与数据融合实现风险状态的提前预警与实时更新；最后结合顶事件风险概率构建风险分级体系，并以此驱动多目标养护优化，实现风险评估结果与养护资源配置的关联与反馈优化。 
+风险提前预警
+致灾机理揭示
+风险权重量化功能
+分层故障树车器超过规范危许范图
+构建
+npit您
+特征重要性筛选
+交通
+环境
+机器学习
+车辙相关底事件
+拓扑映射多尺度数据
+解释
+输出
+动态贝叶斯耦合结构
+多源数据融合
+领域知识
+条件概率确定
+更新缓解
+工程经验
+养护决策分析
+反馈
+驱动
+顶事件风险概率
+输入风险分级
+关联
+风险等级养护对策库
+ 
+图1 研究框架 
+Fig.1 Research Framework 
+2.故障树建模  2.1 故障树结构 
+本文以“病害指标超出阈值”为顶事件，构建了三层次的车辙风险故障树，用以刻画多因素共同作用下的致灾路径与逻辑关系。结构统一采用“或门”逻辑关联上下层事件。顶事件定义为病害指标值超过阈值的概率，本研究中对应为车辙深度超过15mm 的概率。中间事件由底事件聚类形成，
+
+≦ 5 ≧
+主要归纳为交通问题与环境问题。底事件作为导致顶事件发生的基本原因单元，在故障树中视为不
+可再分解的最底层变量。  2.1.1 底事件指标筛选 
+在故障树分析中，底事件筛选的可靠性直接决定了风险识别的准确性。本研究基于江苏省高速公路养护与检测数据库，选取宁杭高速江苏段2003–2022 年的周期性检测与长期监测数据，共约3000 个路段单元样本，累计形成约12 万条有效时序数据，提取涵盖交通与环境的15 项关键底事件指标（见表1）。对缺失值采用插值法自动补全，异常值结合统计检验规则与养护记录进行程序化识别与修正，并对连续变量进行标准化处理。数据按时间顺序划分为训练集与测试集，比例为7:3，用于模型构建与验证。 
+表1 底事件相关指标 
+Table 1 Relevant Indicators of Basic Events 
+指标序号  X1  X2  X3  X4  X5  X6  X7  X8  X9  X10  X11  X12  X13  X14  X15 
+名称  ESAL  ESALdiff  MESAL  AESAL  AADT  交通量  超载率  客货比  平均气温  累计降雨量  平均降雨量  平均相对湿度  低温天数比例  高温天数比例  降雨天数比例 
+含义 
+等效单轴载荷  等效单轴载荷差值  月等效单轴载荷  年等效单轴载荷  年平均日交通量  总交通量 
+检测区间内平均超载率  平均客车与货车比例  检测区间内平均气温 
+总降雨量 
+检测区间内日平均降雨量  检测区间内平均相对湿度  日最低气温低于0℃天数占比  日最高气温高于35℃天数占比 
+降雨发生天数占比 
+本文采用多模型集成筛选策略，以应对车辙病害成因的复杂性。车辙发展受交通、环境等多因素耦合作用，其形成机理具有显著的不确定性，单一模型难以全面准确评估。为此，选用逻辑回归、 XGBoost 与随机森林三类机理互补的模型。逻辑回归基于线性假设，为分析提供可解释的基准[24]，模型采用L2 正则化以抑制多重共线性影响，正则化强度C 取0.8；XGBoost 作为梯度提升模型，通过逐步提升优化能够高精度拟合复杂关系[25]，其学习率设置为0.05，最大树深为6，子样本比例为 0.8；随机森林能够稳健评估变量交互作用下的特征贡献[26]，决策树数量设为200，最大深度为15。 
+特征重要性用于量化各指标对预测模型输出的贡献程度，通过五折交叉验证（将数据分为五份轮流训练和验证）计算并统计平均排名。稳定性分数定义为交叉验证中各次特征重要性排名的标准差的反向量化指标，以衡量指标在不同模型中的稳健性。结果如图2 所示：X1 在逻辑回归模型中稳定性较高，且在三种模型中的特征重要性排序相对一致；X5 在随机森林模型中贡献最大，同时在逻辑回归模型中也表现稳健；X7 在XGBoost 模型中稳定性最高，特征重要性在随机森林模型中排名第二；X14 在XGBoost 模型中特征重要性较高，同时在逻辑回归模型中稳健性良好；X15 在三种模型中均表现优异。综合考虑重要性与稳定性结果，以上指标被选为车辙病害的检测类底事件。 
+
+≦ 6 ≧
+x10 x11 x6 x3 X12 x8 x13 x9 x1 x4 x14 x5 x15 x7 X2
+0.0000.0250.0500.0750.1000.1250,1500.1750.200
+特征重要性（a）逻辑回归模型
+0.4
+l
+0.00 0.5
+0.05
+0.10
+0.15
+特征重要性
+（b）XGBoost模型
+0.6
+0.7
+0.8
+0.20
+0.0000.0250.0500.0750.1000.1250.1500.175 0.25
+特征重要性
+（c）随机森林模型
+0.9
+图2 特征重要性与稳定性结果 
+2.1.2 故障树建立 
+1.0
+Fig.2 Results of Feature Importance and Stability 
+ 
+结合底事件筛选结果，本文构建了车辙病害的实例化结构，顶事件设为车辙深度超过规范允许范围。其中，绿色底事件为额外引入的监测类指标，用于增强模型的时效性；蓝色底事件为前述机器学习模型筛选出的关键低频检测指标；黄色底事件与养护有关，施工与材料因不具备动态调控能力，视为未开展事件。车辙故障树结构如图3 所示。 
+车辙超过规范允许范围
+环境问题
+高温持续时间过长
+高温天数比例过大
+降雨天数比例过大
+小时级交通量过大
+交通问题
+ESAL过大
+总超载率过大
+AADT过大
+图3 车辙故障树结构 
+养护状态
+养护措施
+Fig.3 Fault Tree Structure for Rutting 
+2.2 加权逻辑门与动态更新  2.2.1 权重融合机制 
+养护时间间隔
+ 
+本文在传统故障树中引入加权逻辑门机制，通过为各底事件分配静态与动态组合权重，量化其长期贡献与短期波动效应，并对权重进行优化，实现顶事件概率的动态更新，从而提高风险量化的敏感性与预测精度。 
+静态权重作为模型的初始基准，由熵值法[27]与CRITIC 法[28]综合确定，为兼顾两种权重计算方法的评价维度，采用等权平均方式融合两者计算结果。 
+(1) 熵值法基于指标离散程度计算信息熵，信息量越大，权重越高，计算公式如下： 
+   
+式中：
+e
+j
+
+w
+( j
+1 log(
+E
+)
+
+N
+)
+
+N 
+i
+1 
+1
+m 1  k
+
+p ij
+e
+(1
+j
+
+log(
+p ij
+ 
+e
+j
+)
+)
+ 
+(1) (2) 
+je 为指标j 的信息熵；
+p 为标准化后的第i 个研究对象中第j 项指标占比；n 为样本数； ij
+
+≦ 7 ≧
+为熵值法确定的静态权重。 ) E j( w
+(2) CRITIC 法综合考虑指标的波动性与冲突性，信息量越大，权重越高，计算式如下： 
+(3)   )
+tj r (1 
+1 
+n
+t
+j  j C
+ 
+(4)   
+j C 1
+j
+
+C
+n
+j ) C j( w
+ 
+为CRITIC 法确) C j( w C 为第j 个评价指标包含的信息量； j 为标准差； j 式中：tjr 为相关系数；
+定的静态权重。 
+动态权重旨在捕捉短期突变效应，通过滑动窗口计算指标的短期变化率，以突显当前最活跃的
+(5)   ( )) x t n ( ),...,( ) x t i
+x t 
+1
+ max( ( ) i
+w e s
+( ) i
+e
+( ) t
+d
+w 风险因素，计算式如下：   
+动态权重中滑动窗口长度设为14 天，以兼顾路面环境与交通荷载的变化周期，该设置既可平滑  为指标i 在时间窗口内的变化率。 
+( ) ix t
+ 为最终静态权重； s( ) i w e 为动态权重； d ( ) i
+e
+( ) t
+w 式中：
+单日随机扰动，又能保持对持续性高温及阶段性交通量变化的敏感性。进一步的，引入混合权重以
+实现静态与动态的权重融合。其中动态权重与静态权重的占比分别设为0.3 和0.7，以保持特征重要
+性长期稳定的同时，增强模型对短期变化的响应能力。 
+2.2.2 概率预测模型 
+在加权动态故障树中，底事件节点是顶事件概率预测的核心。针对不同采样频率的数据，本文
+根据数据特性选择相应的预测模型。对于低频、周期性检测数据，采用高斯过程回归（GPR）和岭回
+归（Ridge），以充分利用指标间相关性并保证预测平滑性[29, 30]；而对于高频、连续不间断的实时监
+测数据，选取Holt-Winters（H-W）和Prophet 模型，以有效捕捉其时序依赖与波动特征[31, 32]。 
+基于宁杭高速实测样本，对低频检测型底事件构建GPR 和Ridge 模型，并通过斯皮尔曼系数
+（Spearman）、均方误差（MSE）等指标评估预测与实测值的一致性。结果如表2 所示，GPR 模型在
+预测精度与相关性方面均优于Ridge 回归，其中MSE 降低约60%、Spearman 系数提升至0.94，一
+NRMSE  0.0185  0.0428 
+致性指数（C-index）达到0.93，能够更准确且稳定地刻画风险概率变化趋势。  C-index 
+0.9333  0.9042 
+Kendall  0.8667  0.8217  Table 2 Evaluation Metrics  表2 评价指标  Spearman  0.9429  0.9107 
+0.9128  0.8321  R2 
+0.0148  0.0372  MSE 
+Ridge 回归  GPR 回归  模型 
+针对监测数据中存在的周期性波动特征，选取H-W 与Prophet 两类典型时间序列模型，应用于
+高温与交通量的日尺度超阈概率预测。为适应工程应用中的预警响应需求，原始小时级数据被聚合
+R2 达到0.9403，而H-W 模型的R2 仅为0.7768，说明其在拟合温度类数据的整体变化趋势与局部波至天级。如图4 所示，针对高温持续时间过长事件，Prophet 模型的拟合与预测效果优于H-W 模型，
+动特征方面表现更为稳定且精确。图5 为交通量预测结果，相比之下，H-W 模型在日累计交通量预
+测中取得更高的拟合精度（R2= 0.9402），显著优于Prophet 模型（R2= 0.6938），能够更好地捕捉节假
+日和突发事件导致的峰值变化。因此，针对监测型底事件，选取Prophet 和H-W 作为高温持续时间
+与小时级交通量的主预测模型，从而提高超阈风险识别的准确性与及时性。 
+
+≦ 8 ≧
+日累计交通量/PCU
+日最高气温/°C
+50 40 30 20 10 0
+1
+ 实际日最高气温
+ Holt-Winters（R2：0.7768）  Prophet（R2：0.9403）
+ 选择模型：Prophet  高温阈值(35°C)  训练/测试分割点
+2
+3
+4
+5
+6
+7
+8
+月份（2017-2018）
+9
+10
+11
+12
+1
+图4 高温持续时间过长预测结果 
+Fig.4 Prediction Results of Prolonged High-Temperature Duration 
+50000 40000 30000 20000 10000
+0
+1
+ 实际日累计交通量
+ Holt-Winters(R2:0.9402)  Prophet(R2:0.6938)
+ 选择模型:Holt-Winters
+ 交通量阈值（18237 PCU）  训练/测试分割点
+2
+3
+4
+5
+6
+7
+8
+月份（2017-2018）
+9
+10
+11
+12
+  1
+图5 日累计交通量过大预测结果 
+Fig.5 Prediction Results of Excessive Daily Cumulative Traffic Volume 
+2.2.3 顶事件故障概率计算 
+ 
+基于底事件概率，模型利用加权逻辑门由下至上递推计算顶事件风险概率，核心在于权重的合理设定与动态优化。底事件静态权重已通过熵值法和CRITIC 法确定（表3），中间事件权重结合环境和交通风险机理以及专家经验设定（表4）。 
+表3 客观静态权重汇总表 
+Table 3 Summary of Objective Static Weights 
+事件 
+高温持续时间过长  高温天数比例过大  降雨天数比例过大  小时级交通量过大  总超载率过大  AADT 过大  ESAL 过大 
+熵值法权重  0.3842  0.2531  0.3627  0.1976  0.2845  0.1923  0.3256 
+CRITIC 法权重 
+0.4215  0.3182  0.2603  0.1574  0.3124  0.2457  0.2845 
+表4 中间事件初始权重 
+Table 4 Initial Weights of Intermediate Events 
+中间事件  环境问题  交通问题  养护事件 
+初始权重  0.45  0.35  0.20 
+组合权重  0.4029  0.2857  0.3115  0.1775  0.2985  0.2190  0.3051 
+
+≦ 9 ≧
+在动态权重更新中，本研究通过滑动时间窗口选取近期检测数据，并结合梯度下降逐轮优化，实现底事件对顶事件概率的实时修正。图6 显示，中间事件权重随时间变化反映车辙形成的阶段性机理。服役初期，沥青混合料弹性模量受温度影响显著，环境因素权重高达0.9，对车辙初期发展起主要作用。随着服役时间延长，累积交通荷载导致塑性变形和材料疲劳，交通因素权重升至1.0，占据主导地位。在中间到底事件路径中，“环境—高温持续时间”权重上升体现了高温对沥青材料老化及其粘结性能退化的累积影响。各风险路径权重的阶段性调整与收敛表明，所提出的权重优化机制可动态识别主要风险因素，并揭示车辙演化的材料与结构机理。 
+图7 对比了传统故障树、加权故障树与实测故障率的顶事件概率变化趋势。结果显示，加权故障树在2005–2012 年、2013–2018 年等时段与实测数据的拟合度更高，其R2 达到0.9339，显著优于传统故障树的0.7814，预测趋势更接近真实病害演化过程。特别是在2017 年高频监测阶段，加权模型预测结果与实测曲线几乎重合，而传统模型存在明显偏差。同时，加权模型的概率曲线波动幅度更小，表现出更强的稳定性。以上结果表明，引入权重优化机制后，模型对多源风险因子的响应能力显著增强，故障概率预测的准确性与时效性得到提升。 
+ 车辙超阈®环境
+ 环境®高温天数比例
+1.0 0.8
+权重值 1.0 0.9 0.8 0.7 0.6
+概率
+0.5 0.4 0.3 0.2 0.1 0.0
+0.6 0.4 0.2 0.0
+2004
+ 交通®ESAL
+2004
+2006
+2008
+ 车辙超阈®交通
+ 环境®降雨天数比例  交通®AADT
+2010
+2012
+2014
+ 环境®高温持续时间  交通®小时级交通量  交通®总超载率
+2016
+年份
+图6 权重历史变化 
+2018
+Fig.6 Historical Variation of Weights 
+2020
+2022
+ 
+ 实际顶事件
+ 加权故障树（R2=0.9339）  传统故障树（R2=0.7814）
+2017年高频区域
+2006
+2008
+2010
+2012
+2014
+2016
+2018
+2020
+年份
+图7 不同故障树顶事件概率对比 
+2022
+2024
+ 
+Fig.7 Comparison of Top Event Probabilities among Different Fault Trees 
+3.故障树-贝叶斯网络耦合  3.1 拓扑映射 
+为克服加权故障树在不确定性表达、证据更新和反向诊断方面的局限，本文引入贝叶斯网络
+
+≦ 10 ≧
+（Bayesian Network, BN），并结合故障树拓扑特征构建耦合模型。故障树与BN 结构相似：底事件映射为根节点，中间事件为聚合节点，顶事件为目标节点。通过条件概率分布替代逻辑门，将确定性
+逻辑转化为概率依赖，实现故障树的因果清晰性与贝叶斯网络的不确定性推理能力互补。 (1) 先验概率设定 
+底事件先验概率基于历史数据统计与专家经验设定，以反映初始运行状态的风险水平。表5 给出了底事件先验概率分布。 
+表5 底事件节点先验概率分布 
+Table 5 Prior Probability Distribution of Basic Event Nodes 
+底层节点 
+高温持续时间过长(A1)  高温天数比例过大(A2)  降雨天数比例过大(A3)  小时级交通量过大(A4) 
+ESAL 过大(A5)  AADT 过大(A6)  总超载率过大(A7) 
+(2) 条件概率表构建 
+先验概率P(X=1) 
+0.15  0.24  0.28  0.21  0.23  0.26  0.19 
+本研究中条件概率表的建立主要依据历史数据进行统计学习。对于数据较为充分的底层节点，利用最大似然估计进行条件概率参数学习，针对数据相对稀少的中间节点和顶层节点，采用贝叶斯估计方法进行参数学习，引入Dirichlet 先验以提高稳健性。完整概率表见附录表A-1 至表A-3。  3.2 动态贝叶斯网络 
+相比静态贝叶斯网络仅刻画固定依赖关系，动态贝叶斯网络（Dynamic Bayesian Network，DBN）引入时间维度，将底事件概率的时序变化纳入推理，能够反映风险因素的累积效应与演化趋势。DBN 通过对静态结构进行时间展开，并在相邻时间步之间引入状态转移概率构建动态转移概率表。鉴于最大似然估计在样本稀疏节点上易产生零概率问题，本文对相关节点采用贝叶斯平滑处理，通过引入先验计数𝛼（取值为1）提高概率估计的稳定性。完整动态转移概率表见附录表A-4 至表A-6。 
+如图8 所示，在预测精度的对比中，DBN 的优势得到验证。以3 个月为时间步长进行1 步预测时，DBN 的预测精度（R2=0.849）显著高于静态贝叶斯网络（R2=0.732）。随着预测步长增至10 步，两种模型精度均随可用历史信息减少而下降，但DBN 的衰减速率明显更低，其精度仍达到R2=0.413，而静态网络仅为R2=0.190，两者精度差由0.117 扩大至0.223，表明DBN 在长期预测中具备更强的稳健性。这主要源于DBN 能够捕捉风险因素之间的时序依赖与累积效应，而静态模型无法有效表征时间维度上的动态变化。 
+
+≦ 11 ≧
+预测精度
+1.0 0.849 0.8 0.732 0.6
+0.4 0.2
+0.0
+1
+0.784 0.630
+2
+0.724 0.542
+3
+0.668 0.466
+4
+0.617 0.402
+5
+0.569 0.346
+6
+预测步长
+ 动态贝叶斯  静态贝叶斯
+          动态模型优势 0.526
+0.485
+0.297
+0.256
+7
+8
+图8 贝叶斯网络预测精度对比 
+0.448
+0.413
+0.220
+0.190
+9
+10
+ 
+Fig.8 Comparison of Bayesian Network Prediction Accuracy 
+3.3 代表性样本验证 
+以宁杭高速某代表性单元为例(图9)，车辙风险概率与实测车辙深度在整个时间序列上呈现高度一致的变化趋势，体现出良好的拟合与跟踪能力。同时，风险概率还表现出一定的提前预警特性。在2011 年9 月至2012 年5 月期间，车辙深度由9.33mm 增加至10.85mm，对应的风险概率增幅为 15.9%，且在深度跨越轻度车辙阈值（10mm）之前，风险概率已先超过中风险水平，验证了模型的提前预警能力。两次养护干预在模型推理中均得到了准确反映：2012 年11 月养护后，车辙深度显著降低，风险概率由73%降至28%（降幅45%）；2015 年12 月养护后，车辙深度再次下降，风险概率由38%降至8%（降幅30%），随后风险概率随时间缓慢回升。上述结果表明，DBN 能有效捕捉环境与交通因素的时序依赖与累积效应，并可量化养护措施的折减作用，验证了耦合模型在工程场景中的可用性与解释性。 
+ 车辙风险推理概率
+1.0 0.8 车辙风险概率 0.6
+0.4 0.2 0.0
+ 车辙深度测量值  中风险（0.4）  高风险（0.7）
+首次养护后风险下降
+2004
+4.风险分级体系构建  4.1 风险矩阵 
+2006
+2008
+2010
+2012
+养护前风险超标
+二次养护
+2014
+2016
+2018
+年份
+图9 风险概率推理结果 
+2020
+Fig.9 Inference Results of Risk Probability 
+2022
+12 10 8
+6 4 2 0
+车辙深度/mm  
+风险矩阵作为传统风险管理中的广泛工具，其基本形式是通过二维坐标将“概率（P ）”与“严重度（S ）”进行组合，从而划分出不同的风险等级区域。本文构建基于风险概率与严重程度的二维
+
+≦ 12 ≧
+风险矩阵体系，采用如下公式计算： 
+ 
+R
+
+P
+
+S
+ 
+式中：R 为风险等级，P 为发生概率，S 为后果严重程度。  4.2 风险优先数评价 
+(6) 
+在二维风险矩阵的基础上，引入风险优先数（Risk Priority Number, RPN），融合概率、严重度与可探测性三个维度构建三维风险评价体系。其计算公式为： 
+ 
+RPN
+
+S
+
+P
+
+D
+ 
+(7) 
+式中：S 为后果严重程度；P 为发生概率；D 为风险发生前被检测可能性。各参数取值范围为 1–10。 
+发生概率P 已由前述故障树耦合模型获得，本节阐述严重度与可探测度的量化方法。病害严重度用于表征病害对道路结构与功能的破坏程度，本文引入维修工程量（W）、维修时间（T）和维修费
+用（C）三项客观指标，构建如下严重度评分函数： 
+()
+( )
+  
+  
+S
+f W
+f T
+ 
+ 
+式中：
+x min
+( ) f x
+1 9 
+为各指标定义的最小值；
+别为0.5、0.25 和0.25。 
+x max
+x
+
+x max
+
+ 
+x min
+
+x min
+( ) f C
+   
+(8) (9) 
+为各指标定义的最大值；，，为权重系数，分
+病害可探测性用于衡量系统识别病害的能力，本文将预估工程量数据与实际维修工程量数据作比较，采用相对误差的表征方法： 
+ 
+式中：
+W 为预估工程量； e
+4.3 车辙风险等级划分 
+D
+=1+9 W
+e 
+
+W a
+W  
+a
+ 
+W 为实际维修工程量；为误差容忍系数。  a
+(10) 
+风险矩阵与风险优先数RPN 共同构成了风险分级体系。风险矩阵用于判定风险是否需要干预， RPN 则用于确定干预的优先顺序。为使风险评估结果能够直接指导养护管理，本文对宁杭高速公路江苏段既有养护工程实施数据进行统计分析，将不同RPN 水平下实际采用的养护措施类型、对应的单位面积费用及交通占用时长进行归纳汇总，同时建立RPN 值与具体养护对策的对应关系，形成表 6 所示的车辙风险综合分级方案。该方案综合利用风险矩阵与RPN 的判定结果，能够快速识别高风险单元并合理确定处置优先级，从而提高资源利用效率，明确各风险等级对应的处治措施与资源消
+耗标准。 
+风险等级  低风险 
+中风险  高风险 
+表6 综合风险分级方案 
+Table 6 Comprehensive Risk Classification Scheme  
+RPN 范围  1~64 
+65~294  295~1000 
+具体措施  封层  抛丸 
+超薄抗滑磨耗层  复式精表处  就地热再生  精铣刨后重铺  铣刨重铺上面层  铣刨重铺上中面层  铣刨重铺上中下面层 
+薄层罩面  排水罩面 
+铣刨重铺上面层后罩面 
+平均费用/（元·m-2） 平均交通占用时长/h 
+20.23 
+5 
+30.05  54.99  80.33  86.31  95.56  103.38  221.98  374.34  61.60  93.99  193.73 
+7  10  12  15  16  18  27  42  8  14  22 
+此外，将风险矩阵与RPN 结果进行可视化融合，可更直观地支持养护决策。一种典型做法是将 RPN 值映射到风险矩阵中，以气泡图形式呈现（图10），矩阵的横纵坐标分别代表严重度与发生概率得分，气泡大小表示RPN 值，颜色区域对应风险等级：绿色为低风险，黄色为中低风险，橙色为
+
+≦ 13 ≧
+中高风险，红色为高风险。在橙色及以上区域内，RPN 值越大的单元表示优先级越高，应优先干预
+处理。该可视化方式有助于管理者同时掌握风险等级划分与干预排序。 
+概率得分
+10
+8
+6
+4
+2
+Fig.10 Bubble Chart of Comprehensive Risk Levels   
+严重度严重度得分得分
+10
+图10 综合风险等级气泡图  8
+6 4
+2
+5.风险导向的养护决策 
+5.1 多目标优化与方案筛选 
+为在风险控制、经济性与通行效率间取得平衡，本文以车辙病害为研究对象，基于故障树耦合
+模型计算的顶事件概率生成风险优先数，并将其作为多目标优化模型的核心输入。结合表6 中各养
+护措施的平均费用与交通占用时长，依据公式(11)～(13)建立多目标优化模型。 
+在求解方法上，考虑到问题的高维特征与目标间的非线性关系，本文选用NSGA-III 算法。该算
+法作为NSGA 系列的改进版本，能在维持解集多样性与均衡性的同时，显著提升养护决策的优化效
+果与资源配置效率[33]。设置总预算9000 万元、单车道全年养护上限1700 小时，算法迭代300 代，
+共获得五年规划期内的190 组帕累托最优方案，作为车辙养护的候选解集。为进一步筛选，采用
+TOPSIS 方法对解集进行排序，目标权重设置为[0.5, 0.3, 0.2]。该权重设定结合专家意见与江苏省高
+速公路实际养护管理经验确定：经济约束为硬性约束，因此权重最高；风险指标主要用于排序优先
+级，权重次之；施工占道虽影响通行效率，但可通过夜间或错峰施工调节，权重最小。该权重设置
+体现了特定养护管理场景下对各目标的优先侧重，其数值分配具有一定的地域性和应用场景依赖性。
+在其他地区或不同路况条件下，可根据实际管理需求对权重进行适当调整。结果显示，方案评分超
+过0.7 的具备采纳价值，前10 个方案的得分与目标表现如表7 所示。 
+(11)    i A  R
+j
+x C ijt
+ 1
+
+N
+j 1
+M
+ i
+1 
+T
+t
+
+1 F min
+ 
+(12)    i
+A A T 
+
+it R
+ 1
+M
+ i
+1 
+T
+t
+
+2 F min
+ 
+(13)    i A  R
+j
+x P ijt
+ 1
+
+N
+j 1
+M
+ i
+1 
+T
+t
+
+3 F min
+ 
+3F 为交通影响时长；T 为年份跨度；M 为路 2F 为综合风险优先数； 1F 为综合养护成本；式中：
+为决策变量，是否对 ijt x C 为养护对策j 的单位面积成本； R j
+段单元的数量；N 为养护对策的数量；
+jP 为养护对策 R
+R 为单元i 第t 年的风险值； it iA 为路段i 的面积；单元i 在第t 年采用养护对策j；
+Table 7 Objective Performance and TOPSIS Scores of Alternative Strategies  表7 方案各目标水平及TOPSIS 评分表 
+j 的单位面积交通占用时长。 
+
+≦ 14 ≧
+方案编号  138  112  44  121  139  111  186  151  120  184 
+TOPSIS 评分  0.7164   0.7158   0.7149   0.7147   0.7142   0.7139   0.7132   0.7125   0.7123   0.7122  
+5.2 养护方案分析 
+综合风险优先数 
+4.1596   4.0891   4.1827   4.1399   4.1304   4.1740   4.1213   4.1201   4.1318   4.1626  
+综合养护成本/元  37797840.43  37917541.78  37997725.63  38258836.92  38177890.07  37993599.91  38596639.09  38704223.02  37825908.91  38607565.30 
+交通影响时长/小时 
+3000  3120  2952  3024  3048  2976  3048  3048  3072  2976 
+根据TOPSIS 筛选结果，方案编号为138 的被确定为综合评价最优方案。图11 为该方案下五年内各年度的养护费用与交通影响时长变化情况。其中，养护费用由第1 年的1026 万元下降至第5 年的462 万元，降幅约为55%。对应的交通影响时长也从847 小时减少至350 小时，下降约58.7%。表明最优策略通过前期集中干预，有效延缓了病害发展，降低了后期养护投入。 
+图12 为预测期内各年份、各路段断面的养护工时分布情况。由于部分断面可同步施工，因此全断面累计工时大于实际交通影响时长。结果表明，不同断面在同一年度的养护时间差异显著，呈现出较强的空间不均性。同时，单一断面的年度工时需求亦存在明显波动，体现出养护决策对路况时变性的响应能力。整体来看，断面11、12 和14 在多个年份的工时投入持续偏高，尤以第2 年断面 14 最为突出，其工时达到456 小时，为全图最高值。此外，第1 年为整体养护强度最高期，多数断面工时超过200 小时。而至第5 年，工时需求显著下降，各断面均低于200 小时。说明养护决策是依据各断面具体的性能退化趋势与预测结果动态制定的。其中，断面11、12 和14 在五年内累积或阶段性地表现出较高的养护需求，为后续重点养护对象。 
+1500 1000
+养护费用/万元
+500 0
+1026
+847
+第1年
+912
+738
+第2年
+790
+612
+第3年年份
+590
+453
+第4年
+ 养护费用
+ 交通影响时长
+462
+350
+第5年
+图11 年度养护费用与交通影响时长分布 
+1000 800
+交通影响时长/小时 600
+400 200 0
+ 
+Fig.11 Annual Maintenance Costs and Distribution of Traffic Impact Duration 
+
+≦ 15 ≧
+6.结论 
+216 120 120 144 48
+72 216 120 96 48
+264 48 72 144 48
+336 120 120 168 168
+120 216 24 168 144
+72 216 120 24 96
+264 192 216 72 144
+216 96 192 264 96
+168 240 48 72 192
+240 144 192 48 144
+360 192 216 96 192
+图12 各断面养护耗时 
+216 384 240 192 168
+240 168
+72
+144
+408
+96 72
+240 72
+96 192 96 168 72
+Fig.12 Maintenance Time Consumption across Sections 
+ 
+本文提出了一种融合故障树显式逻辑推理与动态贝叶斯网络的车辙风险评估与养护决策框架。该框架通过融合多时间尺度数据，实现了多因素耦合机制解析、风险实时预警与养护决策的动态优化。主要结论如下： 
+（1）故障树清晰揭示了各风险因素如何共同作用并导致车辙的因果机制。通过动态调整逻辑门权重，
+模型进一步反映出环境、交通因素在道路服役各阶段的影响程度变化，从而实现对车辙风险演化过程的量化描述。 
+（2）基于故障树–贝叶斯耦合结构，实现了交通与环境监测数据在多时间尺度上的融合与动态更新。
+通过集成GPR、Holt-Winters 和Prophet 三类预测模型，系统能够持续预测环境与交通参数的变化趋势，并基于显式因果结构进行概率推理，从而实现对车辙风险概率的准确预估与实时预警。 
+（3）动态贝叶斯网络在多源数据条件下展现稳健推理能力，并可量化养护措施对车辙风险的抑制效
+果。在前3 个月预测中，DBN 精度达0.849，较静态网络提升0.117。代表性单元验证显示，两次养护后断面风险概率分别下降45%和30%，与实测车辙深度高度一致，验证了模型在实时风险评估与养护效果反馈方面的可靠性。 
+（4）模型通过动态更新的风险优先数驱动养护决策，实现养护方案与风险水平的自适应匹配。结果
+表明：在五年规划期内，养护成本降低约55%，并精准识别出11、12、14 号等高风险路段，验证了风险管控与资源配置的协同优化效果。 
+尽管本研究在路面车辙风险监测与养护决策方面取得了一定进展，但仍存在不足。受案例范围与数据条件限制，故障树模型在路网尺度及多病害情景下的泛化能力有待进一步检验。此外，本研究尚停留在方法与框架层面，系统化集成与可视化决策支持功能仍需进一步开发，以增强工程应用的可操作性。 
+ 
+参考文献 
+[1] [2] 
+杨 轸, 郑瑞平, 巩 喆. 路网道路服役性能和交通状态耦合仿真预测 [J]. 吉林大学学报(工学版),  2025, 55(6): 1973-1983. 
+YANG Zhen, ZHENG Rui-ping, GONG Zhe. Highway infrastructure performance and traffic state  prediction on road network [J]. Journal of Jilin University (Engineering and Technology Edition), 2025,  55(6): 1973-1983. 
+GHANBARI A, DING J, KIM Y R, et al. Reliability analysis of damage prediction in asphalt pavement 
+
+≦ 16 ≧
+[3] [4] 
+[5] [6] [7] [8] [9] [10] [11] [12] 
+[13] [14] 
+[15] 
+sections using FlexPAVETM program and S-VECD fatigue model [J]. International Journal of Pavement  Engineering, 2023, 24(2):  2276186. 
+2024 年交通运输行业发展统计公报 [R]. 北京：中华人民共和国交通运输部, 2025. 
+Statistical bulletin on the development of the transport industry 2024 [R]. Beijing: Ministry of Transport  of the People's Republic of China, 2025. 
+张 苛, 谢玲儿, 张争奇. 沥青路面现场施工质量检测与评价方法探讨 [J]. 材料科学与工程学报,  2019, 37(4): 604-611. 
+ZHANG Ke, XIE Ling-er, ZHANG Zheng-qi. Detection and evaluation method of construction quality  on-site for asphalt pavement [J]. Journal of Materials Science and Engineering, 2019, 37(4): 604-611.  郎 洪, 陆 键, 陈圣迪, 等. 考虑病害三维特征的沥青路面车辙异常检验方法 [J]. 东南大学学报(自然科学版), 2020, 50(3): 454-462. 
+LANG Hong, LU Jian, CHEN Sheng-di, et al. Asphalt pavement rutting anomaly inspection method  considering 3D characteristics of distress [J]. Journal of Southeast University (Natural Science Edition),  2020, 50(3): 454-462. 
+周兴业, 王旭东, 单伶燕, 等. 基于RIOHTrack 足尺环道全寿命周期试验的沥青路面车辙变形长期演化行为 [J]. 中国公路学报, 2023, 36(12): 12-21. 
+ZHOU Xing-ye, WANG Xu-dong, SHAN Ling-yan, et al. Long-term evolution behavior of rutting  deformation on asphalt pavement based on RIOHTrack full-scale loop life-cycle test [J]. China Journal  of Highway and Transport, 2023, 36(12): 12-21. 
+《中国公路学报》编辑部. 中国路面工程学术研究综述·2024 [J]. 中国公路学报, 2024, 37(3): 1-81. 
+EDITORIAL DEPARTMENT OF CHINA JOURNAL OF HIGHWAY AND TRANSPORT. Review on  china's pavement engineering research: 2024 [J]. China Journal of Highway and Transport, 2024, 37(3):  1-81. 
+GURRUTXAGA I, ALONSO-SOLÓRZANO A, ISASA M, et al. IRI performance models for flexible,  semi-rigid and composite pavements in double-carriageway roads [J]. Civil Engineering Journal, 2025,  11(5): 1712-1738. 
+商博明, 刘帅锋, 王陕郡, 等. 基于灰色马尔可夫的市政道路路面使用性能预测 [J]. 公路, 2022,  67(3): 312-318. 
+SHANG Bo-ming, LIU Shuai-feng, WANG Shan-jun, et al. Pavement performance prediction of  municipal road based on grey Markov model [J]. Highway, 2022, 67(3): 312-318. 
+ZHAO J N, WANG H. Machine learning based pavement performance prediction for data-driven decision  of asphalt pavement overlay [J]. Structure and Infrastructure Engineering, 2025, 21(6): 940-955. 
+XIAO F, SHI B Y, GAO J, et al. Enhanced probabilistic prediction of pavement deterioration using  Bayesian neural networks and cuckoo search optimization [J]. Scientific Reports, 2025, 15(1): 8665.  CAI W Y, SONG A D, DU Y C, et al. Fine-grained pavement performance prediction based on causal-temporal graph convolution networks [J]. IEEE Transactions on Intelligent Transportation Systems, 2024,  25(5): 4606-4619. 
+Li M, Li Z X, SHI X L, et al. Research on driving factors of the RIOHTrack rutting prediction model  based on interpretable ensemble learning [J]. Applied Mathematics and Mechanics, 2025, 46(1): 92-104.  EKMEKCI M, SINANMIS R, WOODS L. Predictive modeling for highway pavement rutting: a  comparative analysis of auto-machine learning and structural equation models [J]. Transportation  Research Record, 2024, 2678(6): 724-737. 
+CARPIGNANO A, POUCET A . Computer assisted fault tree construction: a review of methods and  concerns [J]. Reliability Engineering & System Safety, 1994, 44(3): 265-278. 
+
+≦ 17 ≧
+[16] [17] [18] [19] [20] 
+[21] [22] [23] [24] [25] 
+[26] [27] 
+毕彩霞. 基于数据和知识双驱动的储气库地面管道腐蚀风险评价 [J]. 油气藏评价与开发, 2024,  14(4): 657-666. 
+BI Cai-xia. A corrosion risk assessment method for underground gas storage ground pipeline based on  data and knowledge dual drivers [J]. Petroleum Reservoir Evaluation and Development, 2024, 14(4):  657-666. 
+杨春雨, 曹博仕, 张 鑫, 等. 带式输送机系统故障诊断方法综述 [J]. 工矿自动化, 2023, 49(6):  149-158. 
+YANG Chun-yu, CAO Bo-shi, ZHANG Xin, et al. Summary of fault diagnosis methods for belt conveyor  systems [J]. Journal of Mine Automation, 2023, 49(6): 149-158. 
+宋龙飞, 陈玉清, 金振俊. 基于故障树和产生式规则的故障诊断专家系统设计 [J]. 中国舰船研究,  2024, 19(增刊1): 84-92. 
+SONG Long-fei, CHEN Yu-qing, JIN Zhen-jun. Design of fault diagnosis expert system based on fault  tree and production rules [J]. Chinese Journal of Ship Research, 2024, 19(Sup 1): 84-92. 
+LEE W S, GROSH D L, TILLMAN F A , et al. Fault tree analysis, methods, and applications - a review [J]. IEEE Transactions on Reliability, 1985, R-34(3): 194-203. 
+姜 琪, 李双洋, 赵建沅, 等. 基于T-S 模糊故障树的寒区水库大坝冻害风险分析 [J]. 冰川冻土,  2023, 45(1): 165-177. 
+JIANG Qi, LI Shuang-yang, ZHAO Jian-yuan, et al. Frost damage risk analysis of reservoir dam in cold  regions based on T-S fuzzy fault tree [J]. Journal of Glaciology and Geocryology, 2023, 45(1): 165-177.  文志杰, 姜青林, 蒋宇静, 等. 川西地区高地应力岩爆风险动态评估方法与应用研究 [J]. 岩石力学与工程学报, 2024, 43(2): 308-321. 
+WEN Zhi-jie, JIANG Qing-lin, JIANG Yu-jing, et al. Study on dynamic assessment method and  application of rockburst risk under high crustal stresses in western Sichuan [J]. Chinese Journal of Rock  Mechanics and Engineering, 2024, 43(2): 308-321. 
+CHEN J, ZHONG P A, AN R, et al. Risk analysis for real-time flood control operation of a multi-reservoir  system using a dynamic Bayesian network [J]. Environmental Modelling & Software, 2019, 111: 409-420. 
+陈轶钦, 黄淑萍. 一种基于路网抗震韧性的路段重要度评价方法 [J]. 上海交通大学学报, 2023,  57(10): 1250-1260. 
+CHEN Yi-qin, HUANG Shu-ping. An evaluation method for link importance based on seismic resilience  of road network [J]. Journal of Shanghai Jiaotong University, 2023, 57(10): 1250-1260. 
+LUO X H, WANG F, WANG N N, et al. Factor analysis of maintenance decisions for warranty pavement  projects using mixed-effects logistic regression [J]. International Journal of Pavement Engineering, 2022,  23(3): 683-694. 
+陈乙方, 李 峰, 周思齐, 等. 基于机器学习算法的沥青路面原位密度预测模型 [J]. 中国公路学报, 2023, 36(12): 333-344. 
+CHEN Yi-fang, LI Feng, ZHOU Si-qi, et al. In-situ density prediction model for asphalt pavement based  on machine learning algorithm [J]. China Journal of Highway and Transport, 2023, 36(12): 333-344.  张金喜, 郭旺达, 宋 波, 等. 基于随机森林的沥青路面性能预测 [J]. 北京工业大学学报, 2021,  47(11): 1256-1263. 
+ZHANG Jin-xi, GUO Wang-da, SONG Bo, et al. Performance prediction of asphalt pavement based on  random forest [J]. Journal of Beijing University of Technology, 2021, 47(11): 1256-1263. 
+王亚妮, 李子林, 刘 璇, 等. 基于熵值法-模糊综合评价的管网水质静态风险评价研究 [J]. 给水排水, 2025, 61(11): 160-168. 
+WANG Ya-ni, LI Zi-lin, LIU Xuan, et al. Study on static risk assessment of water quality in pipeline 
+
+≦ 18 ≧
+[28] [29] [30] 
+[31] [32] [33]  附表 
+network based on entropy method and fuzzy comprehensive evaluation [J]. Water & Wastewater  Engineering, 2025, 61(11): 160-168. 
+胥 明, 许 杰, 万友生, 等. 基于CRITIC 法与TOPSIS地铁车站施工安全评价 [J]. 自然灾害学报,  2022, 31(3): 157-166. 
+XU Ming, XU Jie, WAN You-sheng, et al. Safety evaluation of subway station construction based on  CRITIC method and TOPSIS [J]. Journal of Natural Disasters, 2022, 31(3): 157-166. 
+KUZIN D, ISUPOVA O, MIHAYLOVA L. Spatio-temporal structured sparse regression with hierarchical  Gaussian process priors [J]. IEEE Transactions on Signal Processing, 2018, 66(17): 4598-4611. 
+任维雅, 李国辉. 面向监督学习的稀疏平滑岭回归方法 [J]. 国防科技大学学报, 2015, 37(6): 121-128. 
+REN Wei-ya, LI Guo-hui. Sparse smooth ridge regression method for supervised learning [J]. Journal of  National University of Defense Technology, 2015, 37(6): 121-128. 
+晏 凯, 吴佳晔, 张应迁, 等. ARIMA 模型和Holt-Winters 方法在边坡土体深层水平位移预测中的比较 [J]. 科学技术与工程, 2020, 20(4): 1567-1573. 
+YAN Kai, WU Jia-ye, ZHANG Ying-qian, et al. Comparison between ARIMA method and Holt-Winters  methods in forecasting of deep horizontal displacement of slope soil [J]. Science Technology and  Engineering, 2020, 20(4): 1567-1573. 
+杜红兵, 邢梦柯, 赵德超. Prophet-LSTM 组合模型在运输航空征候预测中的应用 [J]. 安全与环境学报, 2024, 24(5): 1878-1885. 
+DU Hong-bing, XING Meng-ke, ZHAO De-chao. Application of Prophet-LSTM combined model in  prediction of air transportation incidents [J]. Journal of Safety and Environment, 2024, 24(5): 1878-1885.  YI J H, DEB S, DONG J Y, et al. An improved NSGA-III algorithm with adaptive mutation operator for  Big Data optimization problems [J]. Future Generation Computer Systems, 2018, 88: 571-585. 
+表A-1 环境问题条件概率表 
+A1  0  0  0  0  1  1  1  1 
+A4  0  0  0  0  0  0  0  0  1  1  1  1  1  1  1  1 
+Table A-1 Conditional Probability Table for Environmental Issues 
+A2 
+A3 
+0  0  1  1  0  0  1  1 
+0  1  0  1  0  1  0  1 
+正常概率  0.97  0.697  0.53  0.048  0.553  0.264  0.256  0.061 
+表A-2 交通问题条件概率表 
+Table A-2 Conditional Probability Table for Traffic Issues 
+A5  0  0  0  0  1  1  1  1  0  0  0  0  1  1  1  1 
+A6  0  0  1  1  0  0  1  1  0  0  1  1  0  0  1  1 
+A7  0  1  0  1  0  1  0  1  0  1  0  1  0  1  0  1 
+正常概率  0.923  0.357  0.91  0.404  0.895  0.419  0.469  0.09  0.888  0.347  0.46  0.145  0.347  0.267  0.159  0.081 
+超阈概率  0.03  0.303  0.47  0.952  0.447  0.736  0.744  0.939 
+超阈概率  0.077  0.643  0.09  0.596  0.105  0.581  0.531  0.91  0.112  0.653  0.54  0.855  0.653  0.733  0.841  0.919 
+
+≦ 19 ≧
+Table A-3 Conditional Probability Table for the Top Event  表A-3 顶事件条件概率表 
+车辙超标概率  0.031  0.516  0.306  0.832 
+车辙正常概率  0.969  0.484  0.694  0.168 
+交通问题  0 
+1 
+0 
+1 
+环境问题  0 
+0 
+1 
+1 
+Table A-4 Dynamic Transition Probability Table of Environmental Issues at t = 1 
+表A-4 t=1 时环境问题动态转移概率表 
+超阈概率  0.019  0.393  0.599  0.247  0.658  0.515  0.856  0.202  0.712 
+0.845  0.838 
+0.27 
+0.62  0.88  0.71 
+0.92 
+正常概率  0.981  0.607  0.401  0.753  0.342  0.485  0.144  0.798  0.288 
+0.155  0.162 
+0.73 
+0.38  0.12  0.29 
+0.08 
+A3  A2  A1 
+0 
+1 
+0 
+1 
+0 
+1 
+0 
+1 
+0 
+1 
+0 
+1 
+0 
+1 
+0 
+1 
+0 
+0 
+1 
+1 
+0 
+0 
+1 
+1 
+0 
+0 
+1 
+1 
+0 
+0 
+1 
+1 
+0 
+0 
+0 
+0 
+1 
+1 
+1 
+1 
+0 
+0 
+0 
+0 
+1 
+1 
+1 
+1 
+环境问题(t=0)  0 
+0 
+0 
+0 
+0 
+0 
+0 
+0 
+1 
+1 
+1 
+1 
+1 
+1 
+1 
+1 
+Table A-5 Dynamic Transition Probability Table of Traffic Issues at t = 1  表A-5 t=1 时交通问题动态转移概率表 
+超阈概率  0.001  0.224  0.481  0.235  0.577  0.696  0.725 
+0.539  0.713 
+0.703  0.884  0.323  0.615  0.754  0.845  0.732  0.779  0.871  0.883 
+0.775  0.908  0.819 
+0.878  0.966 
+0.36 
+0.26 
+0.55  0.85 
+0.72 
+0.91 
+0.4 
+0.9 
+正常概率  0.999  0.776  0.519  0.765  0.423  0.304  0.275  0.461 
+0.64 
+0.74 
+0.6 
+0.287 
+0.297  0.677  0.385  0.246  0.155  0.268  0.221  0.129 
+0.116 
+0.117 
+0.45  0.15 
+0.28 
+0.225  0.092  0.181 
+0.122  0.034  0.09 
+0.1 
+A7  0 
+1 
+0 
+1 
+0 
+1 
+0 
+1 
+0 
+1 
+0 
+1 
+0 
+1 
+0 
+1 
+0 
+1 
+0 
+1 
+0 
+1 
+0 
+1 
+0 
+1 
+0 
+1 
+0 
+1 
+0 
+1 
+A6  0 
+0 
+1 
+1 
+0 
+0 
+1 
+1 
+0 
+0 
+1 
+1 
+0 
+0 
+1 
+1 
+0 
+0 
+1 
+1 
+0 
+0 
+1 
+1 
+0 
+0 
+1 
+1 
+0 
+0 
+1 
+1 
+A5  0 
+0 
+0 
+0 
+1 
+1 
+1 
+1 
+0 
+0 
+0 
+0 
+1 
+1 
+1 
+1 
+0 
+0 
+0 
+0 
+1 
+1 
+1 
+1 
+0 
+0 
+0 
+0 
+1 
+1 
+1 
+1 
+A4  0 
+0 
+0 
+0 
+0 
+0 
+0 
+0 
+1 
+1 
+1 
+1 
+1 
+1 
+1 
+1 
+0 
+0 
+0 
+0 
+0 
+0 
+0 
+0 
+1 
+1 
+1 
+1 
+1 
+1 
+1 
+1 
+交通问题(t=0)  0 
+0 
+0 
+0 
+0 
+0 
+0 
+0 
+0 
+0 
+0 
+0 
+0 
+0 
+0 
+0 
+1 
+1 
+1 
+1 
+1 
+1 
+1 
+1 
+1 
+1 
+1 
+1 
+1 
+1 
+1 
+1 
+Table A-6 Dynamic Transition Probability Table of Rutting Exceedance at t = 1  表A-6 t=1 时车辙超标动态转移概率表 
+车辙超标概率  0.021 
+车辙正常概率  0.979 
+交通问题  0 
+环境问题  0 
+车辙超标(t=0)  0 
+

@@ -1,0 +1,416 @@
+2026-03-12 18:54:06
+
+≦ 1 ≧
+第30 卷第8 期 2 0 2 0 年8 月
+中
+国
+China
+安
+全
+Safety
+科
+学
+Science
+学
+报
+Journal
+Vol．30
+No．8
+Aug ．2 0 2 0
+中文引用格式: 李念思，刘小勇，李亮，等．无人机锂离子电池高低温极端环境适应性研究［J］．中国安全科学学报，2020，30( 8) : 177－182．
+英文引用格式: LI Niansi，LIU Xiaoyong，LI Liang，et al．Ｒesearch on the environmental adaptability of lithium-ion battery used in UAV under extreme high and low temperature［J］．China Safety Science Journal，2020，30( 8) : 177－182．
+无人机锂离子电池高低温极端环境适应性研究
+李念思
+1，2工程师，刘小勇
+＊＊1，3高级工程师，李亮
+1，徐坚强
+1，余本东
+4
+*
+( 1 清华大学合肥公共安全研究院检验检测中心，安徽合肥230601; 2 灾害环境人员安全安徽省
+重点实验室，安徽合肥230601; 3 安徽泽众安全科技有限公司，安徽合肥230601;
+4 南京工业大学城市建设学院，江苏南京210009)
+中图分类号: X968
+文献标志码: A
+DOI: 10. 16265/j．cnki．issn1003－3033. 2020. 08. 026
+资助项目: 国家重点研发计划项目( 2018YFC0810600) 。
+【摘
+要】为有效指导无人机( UAV) 开展极端环境应急救援工作，利用极端高低温环境试验舱，开
+展高温10～60℃和低温－30～0℃环境下无人机飞行试验，探究极端环境对无人机电池性能的影响。研究表明: 高温环境对电池性能的影响出现在50 ℃以上，当环境温度超过50 ℃时，电池温度不能得到很好控制; 当环境温度低于－15℃时，无人机起飞耗费较大电量; 当环境温度低于－25℃，无人机将无法正常飞行。
+【关键词】无人机( UAV) ;
+锂离子电池;
+环境适应性;
+应急救援;
+设备安全
+Ｒesearch on environmental adaptability of lithium-ion battery
+used in UAV under extreme high and low temperature
+LI Niansi
+1，LIU Xiaoyong
+1，2，LI Liang
+1，XU Jianqiang
+1，YU Bendong
+3
+( 1 Inspection and Testing Center，Hefei Institute for Public Safety Ｒesearch，Tsinghua University， Hefei Anhui 230601，China; 2 Anhui Province Key Laboratory of Human Safety，Hefe Anhui 230602， China; 3 Anhui Theone Safety Technology Co．，Ltd．，Hefei Anhui 230601，China; 4 College of
+Urban Construction，Nanjing Tech University，Nanjing Jiangsu 210009，China)
+Abstract:
+In order to provide UAVs with effective guidance for its rescue works under extreme
+environment conditions，flight experiments of it at high temperature of 10 to 60 ℃and low temperature of 0 to －40 ℃were conducted in an extreme environment chamber，and effects of extreme temperature on battery performance of UAVs were investigated．The research shows that its performance will be affected when temperature is above 50 ℃at which battery temperature could not be well managed．When it is below－15 ℃，UAV will consume a lot of power for taking off and will not be able to fly normally when temperature goes below －25 ℃．
+Keywords:
+unmanned aerial vehicle ( UAV) ;
+emergency rescue;
+device security
+lithium-ion battery;
+environmental adaptability;
+文章编号: 1003－3033( 2020) 08－0177－06;
+收稿日期: 2020－05－17;
+修稿日期: 2020－07－12
+*
+＊＊通信作者: 刘小勇( 1980—) ，男，江苏吉安人，博士，高级工程师，主要从事应急资源装备环境适应性等方面的研究。E-mail: liuxiaoyong@ gsafety．com。
+
+≦ 2 ≧
+· 0
+1
+7
+8
+·
+引
+言
+中
+国
+China
+安
+全
+Safety
+近年来，随着世界人口不断增加，自然灾害、事
+故灾害呈现指数增长，如2008 年特大低温雨雪冰冻
+［1］、2008 年汶川“5·12”特大地震
+［1］、2015 年天
+灾害
+［2］、2017 年连云港
+津港“8·12”重大爆炸事故
+［2］、2019 年4 月大凉山火
+“12·9”重大爆炸事故
+［3］等各类事故频发。灾害事件具有突发性、破坏灾
+性、危险性、条件恶劣等特点，因此在灾害环境下往往不适宜救援人员直接参与营救，通常会调用一些应急救援装备参与人员营救、物资保障、通信保障及照明保障等。面对日趋严峻和复杂的救援环境，无人机( Unmanned Aerial Vehicle，UAV) 以其成本低、体积小、活动范围广、使用便捷、操作智能等优点，在
+［4－5］。在近年来
+应急救援中越来越展现其自身优势
+发生的汶川地震、雅安地震等大型灾害的突发灾害事故救援中，无人机均具有不可忽视的表现，其已成
+［6－7］。随着无人机在
+为有效、安全救援的有力武器
+应急救援中被赋予越来越高的期望，无人机在特殊救援环境，如森林火灾、低温冰冻灾害、强降雨灾害等恶劣环境条件下的环境适用性成为人们关注的重点。然而国内对于无人机的研究还处于起步阶段，主要侧重于无人机系统改进、评估和结构设计方［8－10］; 对于无人机应用于救援环境的研究寥寥无面
+［11］，而对于无人机的极
+几，主要集中在研究案例上端环境适应性研究更是极少。
+评估无人机性能主要从无人机的续航时间、载重量、动力系统、飞控系统等方面进行，而其中续航时间、载重量、动力系统主要取决于无人机电池性能。众所周知，无人机电池多采用锂聚合物电池( 锂离子电池的一种) ，主要由于其具有能量密度高、重量轻、寿命长，更能满足无人机的使用需［12］; 在锂离子电池的研究方面，目前大多数研究要
+［13］以
+均侧重于新能源汽车用锂离子电池性能研究
+［14］等方面，关于无人机用锂离子电池
+及电池热管理
+［15］。
+研究很少
+因此，笔者着眼于无人机在应急救援工作中可能遇到的极端高低温环境，拟通过搭建高低温环境试验平台进行极端高低温环境无人机飞行试验，探究极端环境条件下，无人机电池系统与环境间的相互关系，从而得到无人机锂离子电池的环境适应性，以便于有效指导无人机开展极端环境救援工作。
+科
+学
+Science 1 1. 1
+学
+报
+Journal
+试验部分试验平台
+第30卷 2020年
+为了测试极端环境条件下无人机飞行状态及电
+池性能，搭建试验测试平台，如图1 所示。试验台包含无人机、环境舱体和数据采集模块等3 部分。
+无人机
+高低温试验平台
+数据采集仪
+图1
+Fig．1
+试验原理
+热电偶1、2、3
+负极
+正极
+测点布置
+Schematic diagram of experimental set-up
+试验所用无人机采用消费级无人机，无人机所用电池为长8. 6 cm、宽4. 0 cm、高1. 7 cm，额定电压 3. 8 V，电池容量1 500 mAh，额定功率5. 7 W 的锂聚合物电池。高温组环境条件由高温试验舱提供，高温试验舱长6 m、宽5 m、高4. 7 m，可实现温度调节20～80 ℃，湿度调节30 ～95%; 低温组环境条件由低温试验舱提供，低温试验舱长6 m、宽5 m、高 4. 6 m，可实现－40 ～30 ℃温度范围调节，湿度调节范围30～95%，同时可提供降雨降雪环境条件。数据采集设备使用温度、电压多功能数据采集仪，可采集不同类型热电偶传输的温度数据，同时可采集 100 mV～100 V 的电压数据。试验中采用T 型热电偶进行温度数据采集，使用铜线采集无人机电池的放电电压数据。试验所用测量仪器精确度见表1。
+表1
+Tab．1 测量仪器热电偶高温试验舱低温试验舱
+测量仪器及准确度
+Measuring apparatus and accuracy
+型号铜－康铜定制定制
+准确度 ±0. 5 ℃
+±0. 2 ℃，± 5%相对湿度 ±0. 5 ℃，± 5%相对湿度
+试验分为2 组，分别为高温组和低温组，高温组温度设置范围为30～60 ℃，同时为有效比较高温30 ～60 ℃与常温之间的区别，将高温组温度下限延伸至10 ℃，因此，设置探究温度范围为10 ～60 ℃，温度间隔为10 ℃; 低温组温度设置为－30 ～0 ℃，温度间隔为5 ℃。电池放电电压和表面温度是反映锂离子电池性能的2 个重要参数，文中为探究不同环境温度对无人机电池性能影响，主要采集试验过程中( 即无人机飞行过程中) 电池放电电压及电池表面
+
+≦ 3 ≧
+第8 期
+李念思等: 无人机锂离子电池高低温极端环境适应性研究
+温度2 个参数; 其中对于温度数据采集，沿无人机电池纵向布设前端、中部、后端等3 个温度测点用于采集电池表面温度数据，最终对3 个温度测点数据求取平均值作为电池表面温度。
+为了保证试验数据的稳定性和试验结论的可靠性，选取－25、－15、－10、0、30、40 和60 ℃共7 个环境温度点对无人机飞行试验进行重复性试验，每个温度点重复测试3 次。
+数据分析
+1. 2
+无人机电池表面传热方程为
+Q = Q1 －Q2 = cmΔt
+( 1)
+式中: Q 为电池内能，J; Q1 为电池自身产热，J; Q2 为电池与环境间换热，J; c 为电池材料比热容， J/( kg·℃) ; m 为电池质量，kg; Δt 为电池表面与环境间温度差，℃。
+电池与环境间换热的主要方式有自然换热和强对流换热，可表示为
+Q2 = Q21 + Q22
+( 2)
+式中: Q21为电池与环境温度间的自然换热( 即被动换热) ，J; Q22为无人机旋翼对电池表面的强对流换热( 即主动换热) ，J。
+结果与分析 2
+2. 1
+常规温度电池性能
+为了探究不同环境温度下无人机电池性能，设
+定待机状态( 对照组) 及飞行状态( 试验组) 2 种状态，选取30 ℃时无人机待机及飞行状态作为基准数据进行比较。图2a 显示了30 ℃环境条件下无人机放电电压变化，从图2a 中可以看出，对照组电压呈线性变化; 试验组电压呈非线性变化，其中620 s 左右出现的拐点为无人机停止飞行状态点。
+图2b 显示了30 ℃环境条件下无人机电池表面温度变化情况; 从图2b 中可以看出，对照组电池表面温度出现持续上升，500 s 左右开始下降。对于对照组，从式( 1) 分析可知: 电池表面主要由电池自产热Q1 和环境温度换热Q21等2 部分组成; 当待机时间小于500 s 时，Q1 ＞Q21，因此温度持续升高，随着电池电量损耗Q1 逐渐降低; 当待机时间大于500 s 时，Q21 ＞Q1，电池表面温度逐渐降低。对于试验组，从式( 1) 可知: 影响试验组电池表面温度的也是电池自身产热Q1 和环境温度换热Q2，但由于四旋翼无人机飞行时旋翼高速旋转导致环境温度与电池表面出现强对流换热Q22，因此出现飞行段温度下降
+·
+1
+7
+9
+·
+的现象; 620 s 左右无人机停飞，由于温度的响应较电压有所延迟，因此在650 s 左右温度开始出现急速上升。
+4.4r 4.3 4.2
+4.1 V
+4.0
+压电
+℃ 度温
+图2 Fig．2
+2. 2
+3.9 3.8 3.7 3.6 3.5 0
+50 48 46
+44 42 40 38 36 34 0
+100 100
+200 200
+300
+-— 对照组　
+试验组
+400 时间/s
+500
+(a)电压变化
+600
+-一 试验组　  对照组
+300
+400 时间/s
+500
+(b）电池表面温度变化
+600
+700 700
+800 800
+无人机30 ℃放电状态下电压和电池表面温度变化。 Change of voltage and battery surface temperature
+under discharge condition of UAV at 30 ℃ 高温环境电池性能
+图3a 为无人机在环境温度10 ～60 ℃下飞行时放电电压变化曲线。可以看到，当环境温度为10 ～ 30 ℃时，随着温度升高续航时间逐渐增加，环境温度为10 ℃时，续航时间为400 s，飞行环境温度为 30 ℃时出现最长续航时间620 s; 环境温度30 ～ 60 ℃时，随着温度升高，续航时间逐渐降低，飞行环境温度为60 ℃时，续航时间为540 s。由图3a 可知: 随着环境温度升高，无人机起飞时刻压降逐渐降低，说明高温环境( ＞30 ℃) 无人机启动耗电量较10 ～30 ℃要少，表明一定的高温环境更有利于无人机起飞。对各环境温度下无人机飞行结束电压与初始电压差值进行计算，结果如图3a 右上角小图所示，可知: 随着温度升高压降呈现先升高后降低的趋势，在环境温度为50 ℃时达到最大压降0. 687 V。压
+
+≦ 4 ≧
+·
+1
+8
+0
+·
+中
+国
+China
+安
+全
+Safety
+降表示电池电量使用的程度，压降越大说明电池使用越充分，但压降过大即表明电池处于过放电状态，会对电池造成不可逆损害。
+图3b 为无人机在环境温度10 ～60 ℃下飞行时，电池表面温度变化曲线。可以看出，随着温度升高，电池表面温度呈现明显升高。在飞行温度为10～ 40 ℃时，对单一温度曲线进行分析，可以看出无人机运行时由于旋翼运动对电池表面的降温作用( 曲线中间温度降低) 使温度曲线呈现先降低再升高的“U 型”曲线; 而当飞行温度为40 ～60 ℃时，无人机电池表面温度呈现持续升高的现象。根据式( 2) 对温度曲线进行分析可知: 当环境温度比较低时，Q2 主要受无人机旋翼对电池表面进行的主动换热Q22 影响，因此，电池表面温度曲线呈现突然降低并保持较低温度一段时间，当无人机停止飞行时，旋翼也随即停止，Q22 = 0，此时电池表面温度主要受电池与环境温度间的被动换热Q21影响，而Q21＜0，因此，电池表面温度呈上升趋势。对于飞行温度为50 ～60 ℃ 时，Q2 主要受电池与环境温度间的主动换热Q21影响，电池表面温度主要受高温环境影响，出现温度持续升高的现象，最终会接近环境温度或稍高于环境温度。
+2. 3
+低温环境电池性能
+图4a 为无人机在环境温度－30 ～0 ℃飞行时的
+放电电压变化曲线。可以看出，环境温度为－10 ～ 0 ℃时，电池运行时放电电压变化趋势与环境温度 30 ℃时趋势一致，表明低温－10 ～0 ℃对无人机影响较小，无人机可在－10 ～0 ℃正常使用; 当环境温度为－15 ℃时，无人机在起飞时刻出现较大的瞬时压降; 而在－30～－20 ℃环境温度下无人机起飞时刻均出现极低的瞬时电压，而瞬时电压低于飞行截止电压将对电池造成不可逆损害，从图中续航时间急剧变短可以得以证实; 当环境温度为－30 ℃时，出现低温组最短续航时间50 s; 当环境温度为0 ℃时，出现低温组最长续航时间520 s。同时，对不同环境温度下无人机飞行结束电压与初始电压差值( 压降) 进行计算，结果如图4a 右上角小图所示，分析可知: 随着温度下降压降呈现降低的趋势，在环境温度低于－25 ℃时压降几乎为0，当环境温度为0 ℃时，压降为0. 555 V。因此可知: 对于低温组，无人机飞行性能随着温度降低持续下降; 当飞行环境温度低于－25 ℃时，无人机飞行状况异常。
+图4b 为环境温度－30 ～0 ℃时，无人机电池表
+科
+学
+Science
+压电
+学
+报
+Journal
+4.4r 4.3 4.2 4.1 4.0 3.9 3.8 3.7 3.6
+3.5 0
+80 70 60H
+℃
+图3 Fig．3
+50 40 30 20 0
+100
+10℃ 20 ℃ 30℃ 40℃ 50℃ 60℃
+200
+10℃ 20 ℃ 30℃ 40℃ 50℃ 60 ℃
+100
+200
+300
+0.69 0.68 0.67 0.66 降0.65 压0.64 0.63 0.62 0.61
+10
+400 时间/s
+第30卷 2020年
+20 30 40 50 60
+温度/℃
+500
+(a）电压变化
+300
+400 时间/s
+500
+(b)电池表面温度变化
+600 600
+700 700
+800 800
+无人机高温放电状态下电压和电池表面温度变化。 Voltage and battery surface temperature change
+under high temperature discharge condition of UAV
+面温度变化曲线。从低温组电池表面温度变化曲线可知: 低温环境对电池的影响较高温组影响大。当环境温度低于－25 ℃时，电池已不能正常工作; 当环境温度低于－20 ℃时，无人机电池表面温度急剧下降，电池表面温度＜0 ℃，此时电池自产热量较低，电池活性明显下降; 当环境温度为－20 ～ 0 ℃时，电池表面温度随着温度降低而降低。对单一温度曲线进行分析，变化趋势与高温组一致，无人机运行时由于旋翼运动对电池表面的降温作用( 表现在曲线中间温度降低) 使温度曲线呈现先降低再升高的U 型曲线; 而当环境温度低于－25 ℃ 时电池温度明显异常。
+2. 4
+极端环境下典型参数分析
+图5a 和图5b 分别表示不同环境温度无人机电
+池压降及续航时间的变化，图5c 展示了不同环境温度无人机电池表面平衡温度( 稳定飞行电池表面温度) 的变化。同时为了说明试验的可重复性和稳定性，绘制了7 组不同温度试验的误差棒，从图中误差
+
+≦ 5 ≧
+第8 期
+4.4 4.3 4.2 4.1 4.0
+压电
+路端
+℃ 度温
+3.9 3.8 3.7 3.6 3.5 3.4
+0
+25 20 15 10 5
+o 5
+-10 15 0
+图4 Fig．4
+100 100
+o℃--10 ℃-15℃-20 ℃-25 ℃ 30℃
+200 200
+300
+李念思等: 无人机锂离子电池高低温极端环境适应性研究 0.6
+0.5 0.4
+降0.3 压0.2 0.1 0.00
+30-25-20-15-10 -50
+温度/℃
+A
+400 时间/s
+500
+(a)电压变化
+300
+400 时间/s
+500
+(b)电池表面温度变化
+600 600
+700
+800
+0℃-15 ℃-20℃-25 ℃ 30℃
+700
+800
+无人机低温放电状态下电压和电池表面温度变化 Voltage and battery surface temperature change
+under low temperature discharge condition of UAV 可知: 多次重复试验误差在±5%范围内，稳定性和可重复性较好。
+从图5a 和图5b 可以看出，－25 ℃压降接近于 0 V，续航时间月50 s，表明无人机不能在此温度下正常飞行; 随着环境温度的升高，压降和续航时间均出现先增加后缓慢减小的趋势。从图5b 可知: 环境温度为30 ℃时无人机表现出最长续航时间，其次是高温环境( ＞30 ℃) 无人机续航时间受影响较小，但经过高温试验后的电池出现鼓泡现象，说明无人机长时间在高温环境下执行任务将影响电池使用寿命。从图5c 可知: 低温环境下( －30 ～ 0 ℃) 电池表面温度呈近线性升高，高温环境下( 30 ～60 ℃) 呈近线性升高，表明随着环境温度升高，电池活性增加使其自身产热增加; 对于高温( ＞ 30 ℃) 电池主动散热能力已显示出不足，而对于低温则需尽量降低主动散热增加电池工作温度来提高电池工作能力。
+3
+0.7 0.6 0.5 ≥ 0.4 降
+压 0.3 0.2 0.1 0.0
+-30-20-100
+700 600 500
+间
+400 300
+续
+200 100
+0
+30
+70 60
+℃
+50
+度 40
+温
+面表池电
+30 20 10 o
+-20 -10
+而
+·
+1
+8
+1
+10203040506070
+温度/℃(a)压降变化
+20 10
+30
+温度/℃
+(b)续航时间变化
+10
+-30 -20 -10
+图5 Fig．5
+0
+10
+20
+30
+环境温度/℃
+40
+40
+(c)电池平衡温度
+50 50
+60 60
+70 70
+无人机高低温放电状态下压降、续航时间、
+电池平衡温度变化
+Pressure drop，endurance time and battery
+equilibrium temperature change under high and
+low temperature discharge state of UAV
+结
+论
+·
+本文探究无人机在不同环境温度下飞行时电池
+性能，通过采集飞行时电池放电电压和电池表面温度，评价无人机电池环境适应性，通过高温组和低温组等2 组试验，得出如下结论:
+1) 50 ℃以上高温环境对电池性能的影响较大。
+
+≦ 6 ≧
+·
+1
+8
+2
+·
+中
+国
+China
+安
+全
+Safety
+相比于环境温度30 ℃，当环境温度为60 ℃时，续航时间降低12. 9%; 当环境温度超过50 ℃时，电池表面温度接近环境温度，电池温度不能得到有效控制。
+2) 低温环境对电池性能的影响相较于高温环境要大。当环境温度低于－15 ℃时，无人机起飞耗
+科
+学
+Science
+学
+报
+Journal
+第30卷 2020年
+费较大电量; 当环境温度低于－25 ℃，无人机无法正常飞行。在低温环境条件下，应尽量减少电池表面与环境之间的主动换热从而维持电池温度以提高电池工作能力。
+参考文献
+［1］［2］［3］［4］
+［5］［6］［7］［8］［9］
+钟开斌．中国应急管理体系建设［J］．当代中国史研究，2009，16( 4) : 120．
+ZHONG Kaibin．Construction of China＇s emergency management system［J］．Contemporary China History Studies，2009， 16( 4) : 120．
+胡万吉．2009—2018 年我国化工事故统计与分析［J］．今日消防，2019，4( 2) : 3－7．
+HU Wanji．Statistics and analysis of chemical accidents in China from 2009 to 2018［J］．Fire Protection Today，2019， 4( 2) : 3－7．
+白夜，李晖，王博，等．森林雷击火成因与防控对策［J］．林业资源管理，2019，5( 6) : 7－11．
+BAI Ye，LI Hui，WANG Bo，et al．Ｒeview on causes to forests struck by lightning and countermeasures［J］．Forest Ｒesearch Management，2019，5( 6) : 7－11．
+雷添杰，李长春，何孝莹．无人机航空遥感系统在灾害应急救援中的应用［J］．自然灾害学报，2011，20( 1) : 178－183．
+LEI Tianjie，LI Changchun，HE Xiaoying．Application of aerial remote sensing of pilotless aircraft to disaster emergency rescue［J］．Journal of Natural Disasiers，2011，20( 1) : 178－183．
+朱易峰，蔡喜洋．无人机在危化品事故应急救援的应用研究［J］．当代化工研究，2018，17( 9) : 103－104．
+ZHU Yifeng，CAI Xiyang．A research on the application of UAV in the hazardous chemicals emergency rescue［J］． Chenmical Intermediate，2018，17( 9) : 103－104．
+李德仁，李明．无人机遥感系统的研究进展与应用前景［J］．武汉大学学报: 信息科学版，2014，39( 5) : 505－540． LI Deren，LI Ming．Ｒesearch advance and application prospect of unmanned aerial vehicle remote sensing system［J］． Geomatics and Information Science of Wuhan University，2014，39( 5) : 505－540．
+金伟，葛宏立，杜华强，等．无人机遥感发展与应用概况［J］．遥感信息，2009，1( 1) : 88－92．
+JIN Wei，GE Hongli，DU Huaqiang，et al．A review on unmanned aerial vehicle remote sensing and its application［J］．Ｒemote Sensing Information，2009，1( 1) : 88－92．
+XIANG Haitao，TIAN Lei．Development of a low-cost agricultural remote sensing system based on an autonomous
+unmanned aerial vehicle ( UAV) ［J］．Biosystems Engineering，2011，108( 2) : 174－190．
+CHAO Haiyang，CAO Yongcan，CHEN Yangquan．Autopilots for small unmanned aerial vehicles:
+a survey［J］．
+International Journal of Control，Automation and Systems，2010，8( 1) : 36－44．
+［10］蒋若曦，朱顺应，王磊，等．基于交通冲突的高速公路施工区安全评价［J］．中国安全科学学报，2019，29 ( 6) :
+116－121．
+JIANG Ｒuoxi，ZHU Shunying，WANG Lei，et al．Traffic safety assessment of highway workzone based on traffic conflict［J］．China Safety Science Journal，2019，29 ( 6) : 116－121．
+［11］GOMEZ C，PUＲDIE H．UAV-based photogrammetry and geocomputing for hazards and disaster risk monitoring: a
+review［J/OL］．Geoenvironmental Disasters，2016，23: DOI: 10. 1186/s40677－016－0060-y．
+［12］GUO Ｒui，LU Languang，OUYANG Minggao，et al．Mechanism of the entire overdischarge process and overdischarge-
+induced internal short circuit in lithium-ion batteries［J］．Scientific Ｒeports，2016，6: 30248．
+［13］LU Z，YU X L，WEI L C，et al．A comprehensive experimental study on temperature-dependent performance of lithium-
+ion battery［J］．Applied Thermal Engineering，2019，158: 113800．
+［14］MA Shuai，JIANG Modi，TAO Peng，et al．Temperature effect and thermal impact in lithium-ion batteries: a review［J］．
+Progress in Natural Science: Materials International，2018，28( 6) : 653－666．
+［15］庄淡盛．锂电池在多旋翼无人机应用中的特性［J］．电子技术与软件工程，2018，15( 1) : 78－80．
+ZHUANG Dansheng．The characteristics of Lithium battery in multi-rotor UAV application［J］．Electronic Technology， 2018，15( 1) : 78－80．
+作者简介:
+( 1991—) ，女，湖南湘潭人，硕士，工程师，主要从事应急资源装备环
+李念思
+境适应性等方面的工作。E-mail: liniansi@ gsafety．com。
+

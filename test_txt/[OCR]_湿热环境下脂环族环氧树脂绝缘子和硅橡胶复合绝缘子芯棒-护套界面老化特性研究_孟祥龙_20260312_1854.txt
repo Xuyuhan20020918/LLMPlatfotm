@@ -1,0 +1,471 @@
+2026-03-12 18:54:45
+
+≦ 1 ≧
+第47 卷 第1 期  2023 年1 月 
+电  网  技  术 
+Power System Technology 
+Vol. 47 No. 1 
+Jan. 2023 
+文章编号：1000-3673（2023）01-0396-08    中图分类号：TM 721    文献标志码：A    学科代码：470·40 
+湿热环境下脂环族环氧树脂绝缘子和硅橡胶复合 
+绝缘子芯棒-护套界面老化特性研究 
+孟祥龙1，尚瑞琦2，樊浩楠3，王郑1，崔健1，刁望园1，王黎明2，尹芳辉2 
+（1．中国南方电网有限责任公司超高压输电公司贵阳局，贵州省 贵阳市 550081； 
+2．清华大学深圳国际研究生院，广东省 深圳市 518055； 
+3．国网天津市电力公司城南供电分公司，天津市 城南区 300201） 
+ 
+Aging Characteristics of Core Rod-sheath Interface of Alicyclic Epoxy Insulator and Silicone 
+Rubber Composite Insulator Under Humid and Hot Environment 
+MENG Xianglong1, SHANG Ruiqi2, FAN Haonan3, WANG Zheng1,  CUI Jian1, DIAO Wangyuan1, WANG Liming2, YIN Fanghui2 
+(1. Guiyang Bureau of EHV Power Transmission Company of China Southern Power Grid, 
+Guiyang 550081, Guizhou Province, China; 
+2. Shenzhen International Graduate School, Tsinghua University, Guangdong Province, Shenzhen 518055, China; 
+3. Chengnan Power Supply Branch, State Grid Tianjin Electric Power Company, Chengnan District, Tianjin 300201, China) 
+ABSTRACT: Alicyclic epoxy insulators are expected to be  widely used in transmission lines because of their excellent  electrical properties and good interfacial bonding ability  between core rods and sheaths, which effectively solves the  interfacial problem of the early silicone rubber composite  insulators. At present, there is a lack of comparative studies on  the water absorption aging characteristics of the interfaces  between the rods and housing in composite insulators made by  the epoxy composite insulator and the silicon rubber. This  paper compares the water absorption, dehydration, water  permeability and moisture permeability of the alicyclic epoxy  resin material and the silicone rubber material. The water  diffusion test proved that the alicyclic epoxy resin insulator has  a better mandrel-sheath interface bonding and aging resistance.  Meanwhile, the influence of the ATH filler on water absorption  and seepage characteristics of the epoxy resin is studied, which  provides a theoretical support for determining the ATH particle  sizes and the additive amount in the formulation of the alicyclic  epoxy resin for the insulators. 
+KEY WORDS: aging characteristics; cycloaliphatic epoxy  resin; silicon rubber; interfacial problem; water diffusion test 
+摘要：脂环族环氧树脂绝缘子因其优异的电气性能和良好的芯棒-护套界面粘接能力，有效地解决了早期硅橡胶体系复合绝缘子的界面问题，有望广泛应用于输电线路上。目前缺少对环氧树脂复合绝缘子和硅橡胶复合绝缘子芯棒-护套界面吸水老化特性的对比研究。该文对比了脂环族环氧树脂材料和硅橡胶材料的吸水、脱水、透水和透湿特性，并进行了水扩散试验方法，结果表明脂环族环氧树脂绝缘子具有更好
+的芯棒-护套界面粘接和耐老化性能。该文同时研究了氢氧化铝(alumina trihydrate，ATH)填料对环氧树脂吸水渗水特性的影响，为绝缘子用脂环族环氧树脂配方中ATH 粒径和添加量的确定提供了理论支持。 
+关键词：老化特性；脂环族环氧树脂；硅橡胶；界面问题；水扩散实验 
+DOI：10.13335/j.1000-3673.pst.2021.2491  0  引言 
+复合绝缘子的断裂事故会严重影响电网的安全运行，随着耐酸芯棒的研发与使用解决了由于局部放电、酸雨等因素产生的酸性物质导致的复合绝缘子脆断事故。但近些年通过对断裂复合绝缘子的研究发现复合绝缘子断面处芯棒严重劣化且断面不光滑，芯棒变酥、形如枯朽的木头，绝缘子断裂前存在异常发热的情况，同时断裂绝缘子护套出现多个电蚀孔。水分侵入芯棒是引起复合绝缘子酥朽断裂的重要原因，而护套材料以及护套芯棒界面性能对抵御水分入侵有重要影响。复合绝缘子结构为细长棒型，带电运行时电场分布呈现两端高、中间低的特点，并且高压端电场强度分布最高，因此当高压侧界面存在缺陷时，更容易存在电场强度集中的现象，导致内部放电，造成复合绝缘子高温发热、芯棒酥朽劣化。而当界面处芯棒发生朽化时，其电导率增大，局部缺陷呈现导体性质，缺陷芯棒电气参数的变化会导致电场强度畸变，进一步诱发局部
+
+≦ 2 ≧
+第47 卷 第1 期 
+电  网  技  术 
+放电。综上，复合绝缘子高压侧的护套芯棒界面侵入水分后会导致局部放电以及芯棒材料裂解老化并进一步加剧电场畸变。目前对绝缘子护套材料的老化研究大多集中在紫外老化、电晕老化和盐雾老化[1-4]等方面，而对复合绝缘子芯棒-护套界面老化特性研究相对较少，且集中于硅橡胶材料。从硅橡胶复合绝缘子的运行经验上看，在南方高湿热环境下，由于温度、湿度、电场等因素的影响会导致芯棒-护套界面发生老化，水分穿过绝缘子护套材料进入界面区域，产生芯棒水解、局部放电和异常发热等不良现象。 
+曾磊磊[5]通过水煮老化试验发现湿热老化使得硅橡胶材料电气性能、表面形貌、表面化学基团均发生了劣化现象，且水煮26 天的硅橡胶样品与实际运行老化10 年的硅橡胶样品老化程度相近。蒋沙沙[6]对比了硅橡胶材料的热氧老化和湿热老化，发现湿度的增加会加速硅橡胶材料的劣化。Xu  Huasong 等[7]对硅橡胶材料同时施加了电、湿、热3 个老化因素，结果表明与湿热老化试样相比，电湿热老化后试样的相对重量、拉伸强度、断裂伸长率和击穿场强显著降低，温度和水的存在促进了硅橡胶材料的电子注入，加深了硅橡胶材料的陷阱能级和陷阱密度。 
+绝缘子的芯棒-护套界面对绝缘子的安全稳定运行起至关重要的作用，护套材料作为保护这一界面的关键屏障能否有效的阻止外界的水分进入成为必须研究的课题。水在环氧树脂材料中主要有两种存在形式：以游离水的形式存在于材料的微孔隙中或者以结合水的形式与材料基体形成化学键合。在高温环境下，水分会对环氧树脂材料的力学、电学等性能产生较大的影响。牛一凡[8]等对碳纤维/ 环氧树脂复合材料分别在单一温度场、单一湿度场和温湿度耦合场下进行了老化试验，得出湿热因素的叠加使得环氧树脂复合材料弯曲强度下降速度加快，且下降程度不是单一湿、热场的线性叠加。申瑞[9]设计了一种研究硅橡胶材料透水特性的装置，说明了水分确实能够透过硅橡胶材料进入到复合绝缘子芯棒-护套界面。高岩峰等[10]研究了水分在硅橡胶材料中的扩散特性，水分在硅橡胶材料中的扩散可以用Langmuir 模型来描述，随着外界温度的升高，硅橡胶材料中的自由水含量增多，结合水含量减少。王黎明等[11-12]研究了硅橡胶材料和环氧树脂材料的渗水性，发现随着试验样品厚度的增加，材料的渗水速率变慢，且环氧树脂材料的渗水速率远小于硅橡胶材料。Y Diamant 等[12]研究了环氧树脂材料透水性的影响因素，提出材料的交联密
+397 
+度、极性分子的数量、高湿环境下微裂纹的扩展速度会极大地影响环氧树脂材料的透水速率。 
+传统的硅橡胶复合绝缘子为了弥补玻璃纤维/ 环氧树脂芯棒和硅橡胶护套界面粘接不良的缺点，在生产时会对芯棒表面进行一些处理[13]。首先是对芯棒整体进行预烘以提高芯棒的固化度，清除残存的脱模剂；其次对芯棒进行打磨，增加表面粗糙度，加大芯棒和护套接触面积，提高反应活化能。最重要的是在芯棒表面涂上适当的偶联剂，使得芯棒-护套界面产生化学键合。王仲[14]研究了偶联剂对硅橡胶复合绝缘子芯棒-护套界面粘接性能的影响，未涂覆偶联剂的绝缘子样品水扩散泄漏电流明显大于涂覆偶联剂的绝缘子样品，同时指出了偶联剂的涂覆次数也会影响界面性能，并给出了偶联剂的最佳涂覆次数。文献[15]讲述了硅烷偶联剂的化学键理论，硅烷偶联剂分子的一端与环氧树脂芯棒脱水缩合形成化学键连接，另外一端与护套硅橡胶分子进行交联，从而使得芯棒和护套的界面能够承受一定的电气和机械应力作用。 
+绝缘子芯棒-护套界面质量较差会严重影响正常运行使用，降低使用寿命。华奎[16]对两只芯棒-护套界面存在缺陷的复合绝缘子进行了电气性能和机械性能的测试，试验结果表明两只界面存在缺陷的绝缘子电气耐受能力和机械耐受能力均有降低，同时用COMSOL 软件仿真了界面存在气隙和水汽时的绝缘子轴向电场分布，仿真结果表明气隙和水汽的存在畸变了周围的电场，加剧了绝缘子的老化程度。J Andersson 等[17]首先在环氧树脂和硅橡胶界面设置了一个小缺陷，然后在高湿环境下研究界面缺陷对界面老化的影响，研究结果表明界面处的缺陷加快了界面的老化速度，界面的老化使得环氧树脂和硅橡胶之间的粘接力逐渐下降。袁田等[18] 分析了一起500kV 复合绝缘子芯棒脆断事故，结果表明由于芯棒-护套界面质量存在问题，导致复合绝缘子内部存在水分，在电场的作用下芯棒发生水解现象，从而出现脆断事故。 
+由于硅橡胶复合绝缘子芯棒和护套所用材料不同以及水分容易透过硅橡胶材料进入芯棒-护套界面处，导致其界面质量较差，在运行过程中经常出现异常发热现象，影响绝缘子正常工作。袁之   康[19]对现场500kV 异常发热的复合绝缘子进行试验分析，得出结论：复合绝缘子的异常温升可以分为点温升和段温升。点温升是由于硅橡胶材料在高湿环境下吸水后极化损耗引起的，段温升是由于水分侵入复合绝缘子内部，引起芯棒劣化，介质损耗
+
+≦ 3 ≧
+398     孟祥龙等：湿热环境下脂环族环氧树脂绝缘子和硅橡胶复合绝缘子芯棒–护套界面老化特性研究 
+角正切值加大，极化损耗和电导损耗共同引起发热。卢明等[20]分析了陕瀛线复合绝缘子异常发热原因，分析结果表明这起异常发热事故是由于这批复合绝缘子在出厂时芯棒-护套界面存在缺陷引发水分侵入、局部放电等不良现象，从而导致芯棒酥朽、异常发热，影响线路的正常运行。对于脂环族环氧树脂绝缘子在湿热环境下运行是否会出现异常发热现象，目前缺乏相关研究。 
+目前存在许多方法来评价绝缘子芯棒-护套界面质量，使用最多的是GB/T 19519—2014[21]中规定的水扩散试验方法。水扩散试验是将绝缘子短试样放入沸水中老化，通过测量泄漏电流的变化评估绝缘子芯棒-护套界面的质量。脂环族环氧树脂绝缘子是采用自动压力凝胶成型工艺制成。这种工艺类似于热塑性塑料注射成型，因此在环氧树脂绝缘子上会存在2 条竖直合模缝。张福林等[22]研究了硅橡胶复合绝缘子合模缝处材质结构、耐老化性能等，发现合模缝处材料的机电性能和憎水性都较差。合模缝对脂环族环氧树脂绝缘子水扩散试验是否会产生影响以及影响的效果如何尚缺乏相关研究。 
+除了水扩散试验，许多研究人员也给出了其他评价绝缘子芯棒-护套界面性能优劣的方法。张福增[23]等参考憎水性分级方法提出了一种实用的解剖分级法，根据对绝缘子解剖过程中的难易程度，以及芯棒上护套材料残留程度区分不同样品的界面质量。Wang Jianguo 等[24]用红外热像仪记录干工频电压试验后的试样表面温度，根据每个样品的温度水平定义加热段，总结了加热段的温度分布特征，包括加热段的位置、长度和最高温度点等，提出了一种基于红外热像轴向温度分布的复合绝缘子界面缺陷定量表征方法。 
+本文对比考察了在高湿热环境下脂环族环氧树脂绝缘子和硅橡胶复合绝缘子的芯棒-护套界面特性并对脂环族环氧树脂护套材料对芯棒的保护作用进行了研究。在高湿热环境下，脂环族环氧树脂护套材料不可避免的会发生吸水、脱水、透湿、透水现象，因此通过试验测量了脂环族环氧树脂材料的吸水、脱水、透湿、透水特性。同时用水扩散试验方法评价了两种绝缘子在高湿热环境下的界面性能，最后通过模拟试验，探索了脂环族环氧树
+脂绝缘子高湿环境下的发热特性。  1  试验样品 
+1.1  对比试验样品 
+为对比绝缘子用环氧树脂和硅橡胶的湿热吸
+Vol. 47 No. 1 
+水特性，本文选用某厂家采用自动压力凝胶成型工艺制作的脂环族环氧树脂试样，试验样品的配方及工艺同该厂家生产的整支110kV 脂环族环氧树脂绝缘子护套。硅橡胶试验样品的配方及工艺同该厂家生产的整支110kV 硅橡胶复合绝缘子护套一致。  1.2  填料ATH 影响研究实验样品制备 
+环族环氧树脂绝缘子护套材料中除了环氧树脂基体外，主要包含硅微粉和(alumina trihydrate， ATH)填料，为了研究填料含量对脂环族环氧树脂材料吸水特性的影响，制备了含不同质量份数和不同粒径ATH 的脂环族环氧树脂样品。每种配方制备5 片试验样品并进行吸水率测试，各配方的吸水特性选取5 个试样结果的中位数作为试样的测试结果。 
+首先将聚四氟乙烯模具放入50℃的烘箱进行预热，然后将脂环族环氧树脂、固化剂、促进剂以及ATH 填料按照表1 和表2 所示的配方加入烧杯中。用机械搅拌器在600 r/min 的转速下搅拌1h，再将搅拌之后的混合物放入真空干燥箱中抽真空 0.5h。在之前预热好的聚四氟乙烯模具上涂覆少量脱模剂，将抽真空之后的混合物倒入模具中，按照 100/2h+120/1h+150/2h 的固化工艺制成试验样品，其中184 环氧树脂为六氢邻苯二甲酸二缩水甘油酯，732 环氧树脂为间苯二甲酸二缩水甘油酯，固化剂为甲基六氢苯酐，促进剂为N，N-二甲基苯胺。  表1  含不同ATH 质量份数的环氧树脂试验样品配方  Table 1  Epoxy resin formulations with different ATH 
+contents 
+样品  编号  1  2  3  4 
+184 环氧  树脂/g  50  50  50  50 
+732 环氧  树脂/g  50  50  50  50 
+固化剂/ 
+g  76  76  76  76 
+促进剂/ 
+g  1  1  1  1 
+6 微米ATH/
+g  0  30  60  100 
+表2  含不同粒径ATH 的环氧树脂试验样品配方  Table 2  Epoxy resin formulations with different ATH 
+diameters 
+样品  编号  1  2  3 
+184 环氧树脂/g  100  100  100 
+固化剂/ 
+g  100  100  100 
+促进剂/ 
+g  1  1  1 
+1 微米 ATH/g  0  0  30 
+3 微米 ATH/g  0  30  0 
+6 微米 ATH/g  30  0  0 
+2  脂环族环氧树脂和硅橡胶吸水特性对比  2.1  试验方法及理论模型 
+采用直径为50mm、厚度为2mm 的圆盘状脂环族环氧树脂和硅橡胶试样各五片进行吸水特性试验，取中位数为最终测试结果。根据前人的研究，脂环族环氧树脂和硅橡胶材料的吸水过程大多采
+
+≦ 4 ≧
+399  电  网  技  术  第47 卷 第1 期 
+ 环氧树脂 2.0
+用Langmuir 扩散模型分析。Langmuir 扩散模型将
+ 硅橡胶
+样品吸收的水分在样品中的存在状态分为2 种，一
+ 拟合曲线 1.5
+种是自由态，一种是结合态，其中结合态是考虑了
+1.0 吸水率/%
+水分和材料之间的相互作用。在本文的试验条件
+下，可以采用一维Langmuir 扩散模型分析，模型
+0.5 方程为 
+40 30 20 10 0
+0.0
+  时间/h0.5
+图1  环氧树脂和硅橡胶材料吸水试验结果对比 
+(1)   
+b
+t
+c
+
+
+
+b c 
+f
+t
+c
+
+
+
+
+f c 
+f
+2
+c
+x
+2
+
+
+
+b
+t
+f
+c 
+D
+
+
+
+
+
+ 
+Fig. 1  Comparison of water absorption test results 
+式中：Df 表示扩散系数；表示单位时间单位体积
+between epoxy resin and silicone rubber materials 
+自由态水分转化为结合态水分的吸附系数；为单
+ 环氧树脂吸水 2.0
+位时间单位体积结合态水分转化为自由态水分的
+ 环氧树脂拟合曲线
+ 结合水  自由水
+1.5
+吸附系数；cf 为自由水浓度；cb 为结合水浓度。通
+过式(1)可以推导出吸水质量随吸水时间的关系  
+1.0 吸水率/%
+式为 
+0.5
+ t  
+e  1
+( ) y t
+t  
+e
+ 
+( )
+ m t m
+40 30 20 10 0 0.0
+(2)   
+)
+t  
+e  t  
+(e  
+            
+  时间/h0.5
+其中，y(t)为 
+图2  环氧树脂材料吸水试验结果及拟合曲线 
+Fig. 2  Water absorption test results and fitting curves of 
+epoxy resin materials 
+(3)   
+t 2
+1) π 2
+2
+(2 ) 
+d
+n(2 f D 
+e
+2 1) 
+1
+n(2 0
+ 
+ n
+π
+8
+ 1
+( ) y t
+ 
+ 硅橡胶拟合曲线  硅橡胶吸水
+0.8
+式中：m(t)为t 时刻的吸水量；m∞为饱和吸水量；
+2d 为试验样品厚度。进一步可以推导出自由态水分
+ 自由水
+ 结合水 0.6
+含量随吸水时间的关系式和结合态水分含量随吸
+0.4 吸水率/%
+水时间的关系式： 
+0.2
+(4)   )
+t
+2
+f
+(2 ) D
+d
+2 
+
+e
+2
+8
+π
+(1
+ 
+
+( ) t
+ m
+f m  
+40 30 20 10 0 0.0
+ 1)  t (e 
+1
+[
+t  
+e
+ 
+
+( ) m t
+ m b
+  时间/h0.5
+图3  硅橡胶材料吸水试验结果及拟合曲线 
+Fig. 3  Water absorption test results and fitting curves of 
+(5)    1)] 
+D t 2
+f
+(2 ) d
+2 π
+
+(e 2
+(2 ) d
+f D 4 π
+ 8
+             
+silicone rubber materials  式中：mf(t)为t 时刻试样中自由水含量；mb(t)为t
+表3  吸水试验结果  时刻试样中结合水含量。 
+Table 3  Results of water absorption test 
+2.2  吸水试验结果分析 
+ 
+ 饱和吸水率/% 扩散系数Df/mm2s1  材料 
+1.59103 1.19103 1.34  1.42106  1.93  环氧树脂 
+本小节采用Langmuir 模型拟合脂环族环氧树
+1.31103 2.55103 0.52  2.88105  0.72  硅橡胶 
+脂和硅橡胶材料的吸水率试验数据，对α，β，Df 等
+参数进行分析。图1 为脂环族环氧树脂材料和硅橡
+料的吸水率随吸水时间的变化曲线符合Langmuir 胶材料的吸水试验结果及拟合曲线，图2 和图3 分
+模型，2 条拟合曲线的确定系数均大于0.99。脂环别为脂环族环氧树脂材料和硅橡胶材料自由水和
+族环氧树脂材料和硅橡胶材料的吸水率都是前期结合水拟合曲线。表3 为饱和吸水率Df，α，β 拟
+吸水较快，随着吸水时间的延长，吸水率逐渐趋于合数据。 
+饱和。但是从表3 可以看出脂环族环氧树脂材料的从图1 可以看出，脂环族环氧树脂和硅橡胶材 
+
+≦ 5 ≧
+400     孟祥龙等：湿热环境下脂环族环氧树脂绝缘子和硅橡胶复合绝缘子芯棒–护套界面老化特性研究 
+扩散系数Df 较小，前期吸水较慢，随着吸水时间的增加，吸水率逐渐超过了硅橡胶材料，因此其饱和吸水率较大。根据本文所测数据，当吸水时间超过 48h 时，脂环族环氧树脂材料的吸水率超过了硅橡胶材料。 
+从图2 和图3 可以看出，脂环族环氧树脂和硅橡胶材料的自由水浓度在所测的时间范围内都达到了饱和，但是硅橡胶材料的自由水浓度在13h 时就基本达到了饱和，而脂环族环氧树脂材料的自由水浓度在225h 时才达到饱和。在所测的时间范围内，硅橡胶材料的结合水浓度达到了饱和，而脂环族环氧树脂材料的结合水浓度仍然在上升。参数 α/β 可以表征样品中结合水和自由水的比例。从表3 可以看出脂环族环氧树脂材料的α/β 值明显大于硅橡胶材料，说明脂环族环氧树脂材料吸水后结合水的比例较大，水分吸入样品后，倾向于和材料发生化学吸附。 
+2.3  ATH 填料对脂环族环氧树脂材料吸水试验结果的影响 
+图4 为含不同ATH 质量份数的环氧树脂样品的吸水特性曲线，表4 为含不同ATH 份数的环氧树脂样品的拟合参数。从表4 可以看出，随着环氧树脂样品中ATH 含量的增加，饱和吸水率逐渐下降，α/β 值和扩散系数Df 先增加后减小。这是由于随着环氧树脂中填料含量的增加，自由体积逐渐减小，使得能够储存水分的量减小，所以饱和吸水率逐渐下降。由于ATH 本身含有很多羟基，容易和水分子之间形成氢键，从而使样品中的自由水变成结合水。因此，加入ATH 填料会使得α/β 值增大，但是当ATH 填料含量过多时，填料之间可能发生团聚现象，水分子只和表层的ATH 以氢键的形式连接，同时环氧树脂基体含量下降，因此结合水比 
+ 纯环氧
+ 30wt% Al(OH)3
+2
+吸水率/% 1
+0
+0
+ 60wt% Al(OH)3
+ 100wtl(OH)3  拟合曲线
+5
+10
+时间/h0.5
+15
+20
+ 
+图4  不同ATH 质量份数的环氧树脂样品的吸水特性曲线  Fig. 4  Water absorption curves of epoxy resin samples 
+with different ATH contents 
+Vol. 47 No. 1 
+表4  含不同ATH 质量份数的环氧树脂样品的拟合参数  Table 4  Fitting parameters of epoxy resin samples with 
+different ATH contents 
+样品编号  1  2  3  4 
+饱和吸水率/%  2.29  1.85  1.82  1.73 
+扩散系数 
+Df /(mm2s1)  4.54×106  6.02×106  5.67×106  3.52×106 
+ 
+1.40102  1.40×102  2.00×102  7.99×103 
+ 
+4.28×103  5.41×103  4.98×103  2.89×103 
+/  3.27  3.27  4.02  2.76 
+例反而会下降，即α/β 值有所减小。根据文献[25]，扩散系数越小，材料的防渗水性能越好，因此，从防渗水的角度，在脂环族环氧树脂绝缘子护套材料中添加ATH 填料时，可以适当增加用量。 
+图5 为含不同ATH 粒径的环氧树脂样品的吸水特性曲线，表5 为含不同ATH 粒径的环氧树脂样品的拟合参数。从表5 可以看出，随着ATH 粒径的减小，脂环族环氧树脂样品的饱和吸水率逐渐增加，扩散系数先减小后增加，α/β 值逐渐减小。这是由于随着ATH 粒径的减小，环氧树脂样品中的界面比例增加，使得饱和吸水率和自由水比例增加。因此，从防渗水的角度，填料的粒径不应该过大或者过小。 
+1.5 1.0
+吸水率/%
+ 6m Al(OH)3
+0.5 0.0
+0
+10
+20
+时间/h0.5
+ 3m Al(OH)3  1m Al(OH)3  拟合曲线
+30
+40
+ 
+图5  含不同ATH 粒径的环氧树脂样品的吸水特性曲线  Fig. 5  Water absorption curves of epoxy resin samples 
+with different ATH diameters 
+表5  含不同ATH 粒径的环氧树脂样品的拟合参数  Table 5  Fitting parameters of epoxy resin samples with 
+different ATH diameters 
+样品编号  1  2  3 
+饱和吸水率/%  1.21  1.26  1.38 
+扩散系数  Df /(mm2s1)  3.22×106  1.84×106  3.58×106 
+ 
+5.88×103  5.36×103  5.40×103 
+ 
+1.90×103  1.84×103  1.91×103 
+/  3.09  2.91  2.82 
+3  脂环族环氧树脂和硅橡胶脱水特性对比  3.1  脱水试验方法 
+为了加快脱水的时间，将第2 节饱和吸水后的脂环族环氧树脂和硅橡胶试样放入50℃的真空干
+
+≦ 6 ≧
+第47 卷 第1 期 
+电  网  技  术 
+燥箱中进行脱水，每隔一段时间用精度为0.1mg 的天平称量样品的质量，记录质量变化。定义脱水率
+d t 为 ( )
+m
+ 
+d t( )
+
+1
+ m
+m
+2
+1
+ 
+(6) 
+式中：m1 为脱水前样品的初始质量；m2 为脱水过程中样品的质量。 
+3.2  脱水试验结果分析 
+脱水过程本质上是水分从高浓度区域扩散到低浓度区域的过程，因此采用Fick 模型拟合脂环族环氧树脂和硅橡胶的脱水过程。图6 为脂环族环氧树脂和硅橡胶的脱水拟合曲线，表6 为脱水拟合  
+数据。  脱水率/%
+2.0 1.5 1.0 0.5 0.0
+0
+5
+10
+ 环氧树脂  硅橡胶
+15
+时间/h0.5
+20
+图6  环氧树脂和硅橡胶材料脱水特性曲线 
+ 
+Fig. 6  Dehydration characteristic curves of epoxy resin 
+and silicone rubber materials  表6  脱水试验拟合数据 
+Table 6  Fitting parameters of dehydration test 
+材料  环氧树脂  硅橡胶 
+完全脱水率/% 
+1.85  0.73 
+扩散系数Df /(mm2s1) 
+9.56106  1.02104 
+从图6 可以看出，采用Fick 模型很好的拟合了脂环族环氧树脂和硅橡胶材料的脱水曲线。从表6 可以看出，脂环族环氧树脂材料的脱水扩散系数明显小于硅橡胶材料，说明相较于硅橡胶材料水分难以从脂环族环氧树脂材料中脱出。由于脂环族环氧树脂材料的饱和吸水率较大，完全脱水率也较大。在50℃的真空干燥箱中，2 种材料吸收的水分都可以从材料中脱出，但脱出速率硅橡胶材料明显    较大。 
+4  脂环族环氧树脂和硅橡胶透水特性对比  4.1  透水试验方法 
+脂环族环氧树脂材料和硅橡胶材料的透水性试验采用如图7 所示的试验装置。试验样品的尺寸为直径100mm、厚度2mm。试验样品上方的烧杯中放置高度为40mm 的蒸馏水，下方的烧杯中放置 
+试验样品
+无水氯化钙
+图7  透水测量装置 
+蒸馏水
+硅脂
+Fig. 7  Water permeability measuring device 
+401   
+干燥剂，其中大烧杯的尺寸为直径65mm、高度 85mm，小烧杯尺寸为直径45mm、高度65mm。所  用干燥剂为无水氯化钙，每个测量周期(7 天)更换一次，防止吸水饱和。烧杯和样品的接触处用高真空硅脂进行密封。将透水测量装置放在室温环境下，每隔7 天用精度为0.1mg 的天平测量干燥剂增
+加的质量即为试验样品透水量。  4.2  透水试验结果分析 
+从图8 可以看出，脂环族环氧树脂和硅橡胶材料的透水量都随透水时间线性增加，但是厚度为 2mm 的硅橡胶材料的透水速率为6.69106g/(h·  cm2)，厚度为2mm 的脂环族环氧树脂材料的透水速率为4.18107 g/(h·cm2)，硅橡胶的透水速率远远大于脂环族环氧树脂。 
+0.30
+ 环氧树脂  硅橡胶  拟合曲线
+0.20 透水量/g 0.10
+0.00
+0
+100
+200
+300 时间/h
+400
+500
+ 
+图8  环氧树脂和硅橡胶材料透水特性对比 
+Fig. 8  Comparison of water permeability between epoxy 
+resin and silicone rubber materials 
+5  结论 
+本文对比了脂环族环氧树脂材料和硅橡胶材料的吸水、脱水、透水和透湿特性，并利用水扩散试验说明了脂环族环氧树脂绝缘子具有更好的芯
+
+≦ 7 ≧
+402     孟祥龙等：湿热环境下脂环族环氧树脂绝缘子和硅橡胶复合绝缘子芯棒–护套界面老化特性研究 
+棒-护套界面粘接和耐老化性能，可以有效的抵御水分侵入芯棒进而减少复合绝缘子的酥朽断裂事故发生，得出的主要结论如下： 
+1）相较于硅橡胶材料，脂环族环氧树脂材料的扩散系数较小、α/β 值较大，透水和透湿速率远小于硅橡胶材料，水分不容易进出，因此能更好的防止水分侵入到绝缘子的芯棒-护套界面。 
+2）对于环氧树脂材料，ATH 的添加量和粒径对其吸水和透水特性均有明显影响。ATH 由于具备较多的羟基，可以通过氢键使样品中的自由水变成结合水。但当ATH 填料含量过多时，填料之间可能发生团聚现象，水分子只和表层的ATH 以氢键的形式连接，故α/β 值随ATH 份数先增加后减小。 
+3）ATH 的粒径的减小会导致环氧树脂样品中的界面比例增加，使得饱和吸水率和自由水比例增加，因此，随ATH 粒径减小脂环族环氧树脂样品的饱和吸水率逐渐增加，扩散系数先减小后增加， α/β 值逐渐减小。 
+本文研究的结论对解决复合绝缘子水分入侵导致芯棒护套界面劣化的工程实际问题有指导意义。除了水分作用外，较高的电场强度也对复合绝缘子的芯棒材料酥朽老化有较大影响，因此芯棒护套材料在强电场和水分侵入2 个因素共同作用下的
+性能变化有待进一步研究。  参考文献 
+[1] [2] 
+[3] [4] 
+[5] [6] [7] 
+石倩．不同湿度条件下HTV 硅橡胶材料的紫外老化特性研究[D]．保定：华北电力大学，2014． 
+蓝磊，王汉良，文习山，等．高温硫化硅橡胶加速电晕老化试验分析及其寿命预测[J]．高电压技术，2012，38(4)：782-789． 
+LAN Lei，WANG Hanliang，WEN Xishan，et al．Accelerated corona  aging tests analysis and lifetime prediction of HTV silicone rubber[J]．
+High Voltage Engineering，2012，38(4)：782-789(in Chinese)．  黄新波，杨文博，田毅，等．直流电晕老化对脂环族环氧树脂及 HTV 硅橡胶性能的影响[J]．电网技术，2020，44(11)：4454-4463．  Huang Xinbo，Yang Wenbo，Tian Yi，et al．Effect of DC Corona Aging  on Properties of HTV Silicone Rubber and Alicyclic Epoxy Resin[J]． Power System Technology，2020，44(11)：4454-4463(in Chinese)．  张志劲，李晨，梁田，等．带电盐雾环境对复合绝缘子硅橡胶材料闪络特性的影响[J]．电网技术，2018，42(7)：2153-2159． 
+ZHANG Zhijin，LI Chen，LIANG Tian，et al．Effect of charged salt  fog environment on flashover characteristics of silicon rubber for  composite insulators[J]．Power System Technology，2018，42(7)： 2153-2159(in Chinese)． 
+曾磊磊．复合绝缘子异常发热及湿热老化特性研究[D]．广州：华南理工大学，2019． 
+蒋沙沙．硅橡胶加速老化及失效机理研究[D]．哈尔滨：哈尔滨工业大学，2013． 
+XU Huasong，XIE Congzhen，WANG Rui，et al．Effects of  electrical-hydrothermal aging degradation on dielectric and trap 
+[8] [9] 
+Vol. 47 No. 1 
+properties of high temperature vulcanized silicone rubber materials [J]．RSC Advances，2020，10(7)：3805-3816． 
+牛一凡，李璋琪，朱晓峰．全湿热场下碳纤维/环氧树脂复合材料弯曲性能及寿命预测[J]．复合材料学报，2020，37(1)：104-112．  NIU Yifan，LI Zhangqi，ZHU Xiaofeng．Flexural properties and  life-time estimation of carbon fiber/epoxy composite under  hygrothermal conditions[J]．Acta Materiae Compositae Sinica，2020， 37(1)：104-112(in Chinese)． 
+申瑞．水分侵入复合绝缘子影响因素研究[D]．北京：华北电力大学(北京)，2017． 
+[10] 高岩峰，王家福，阎志鹏，等．水在高温硫化硅橡胶中的扩散特
+性研究[J]．中国电机工程学报，2015，35(1)：231-239． 
+GAO Yanfeng，WANG Jiafu，YAN Zhipeng，et al．Investigation on  water diffusion property into HTV silicone rubber[J]．Proceedings of  the CSEE，2015，35(1)：231-239(in Chinese)． 
+[11] 王黎明，聂章翔，赵晨龙，等．水分在环氧树脂复合绝缘子护套
+中的渗透特性[J]．高电压技术，2019，45(1)：173-180． 
+WANG Liming，NIE Zhangxiang，ZHAO Chenlong，et al．Water  permeation characteristic in cycloaliphatic epoxy resin composite  insulator sheath[J] ．High Voltage Engineering ，2019 ，45(1) ： 173-180(in Chinese)． 
+[12] 樊浩楠，刘育豪，王黎明，等．环氧树脂绝缘子合模缝对水扩散
+试验的影响[J]．电网技术，2021，45(6)：2420-2426． 
+FAN Haonan，LIU Yuhao，WANG Liming，et al．Influence of Closing  Joints of Epoxy Resin Insulator on Water Diffusion Test[J]．Power  System Technology，2021，45(6)：2420-2426(in Chinese)． 
+[13] DIAMANT Y，MAROM G，BROUTMAN L J．The effect of network 
+structure on moisture absorption of epoxy resins[J] ．Journal of  Applied Polymer Science，1981，26(9)：3015-3025． 
+[14] 李想玉，韩晓东，张福林，等．复合绝缘子芯棒与伞套界面胶粘
+剂选择及粘接工艺的确定[J]．电瓷避雷器，2012(6)：7-13． 
+LI Xiangyu，HAN Xiaodong，ZHANG Fulin，et al．The selection of  the interface between composite insulator core rod and housing and  the determination of the bonding process[J]．Insulators and Surge  Arresters，2012(6)：7-13 (in Chinese)． 
+[15] 王仲．复合绝缘子硅橡胶吸水性和透水性及其影响机理研究[D]．
+北京：清华大学，2016． 
+[16] XIE Yanjun，HILL C A S，XIAO Zefang，et al．Silane coupling agents 
+used for natural fiber/polymer composites：a review[J]．Composites  Part A：Applied Science and Manufacturing，2010，41(7)：806-819． 
+[17] 华奎．复合绝缘子芯棒和护套界面缺陷的影响因素及其发展过程
+研究[D]．武汉：华中科技大学，2019． 
+[18] ANDERSSON J，GUBANSKI S M，HILLBORG H．Properties of 
+interfaces between silicone rubber and epoxy[J]．IEEE Transactions  on Dielectrics and Electrical Insulation，2008，15(5)：1360-1367． 
+[19] 袁田，张锐，张勤，等．运行复合绝缘子护套与芯棒界面蚀损问
+题探讨[J]．电瓷避雷器，2015(4)：19-24，31． 
+YUAN Tian，ZHANG Rui，ZHANG Qin，et al．Discussion of the  erosion on the interface between housing and core of composite  insulators[J]．Insulators and Surge Arresters，2015(4)：19-24，31(in  Chinese)． 
+[20] 袁之康．高湿环境下复合绝缘子材料劣化特性及机理[D]．北京：
+华北电力大学，2019． 
+[21] 卢明，张中浩，李黎，等．复合绝缘子酥朽发热老化的原因分析
+[J]．电网技术，2018，42(4)：1335-1341． 
+LU Ming，ZHANG Zhonghao，LI Li，et al．Reason analysis of 
+
+≦ 8 ≧
+第47 卷 第1 期 
+电  网  技  术 
+decay-like aging for composite insulator[J] ．Power System  Technology，2018，42(4)：1335-1341(in Chinese)． 
+[22] 中华人民共和国国家质量监督检验检疫总局，中国国家标准化管
+理委员会．架空线路绝缘子标称电压高于1 000 V 交流系统用悬垂和耐张复合绝缘子定义、试验方法及接收准则：GB/T  19519—2014[S]．北京：中国标准出版社，2015． 
+[23] 张福林．硅橡胶复合绝缘子护套伞裙表面存在竖直合模缝时的结
+构性能差异分析[J]．电网技术，2000，24(9)：5-7． 
+ZHANG Fulin．Analysis on insulation performance discrepency  caused by vertical mold joint on surface of shed and sheath of silicone  rubber composite insulator caused by injection mold[J] ．Power  System Technology，2000，24(9)：5-7(in Chinese)． 
+[24] 张福增，宋磊，李锐海，等．复合绝缘子断裂原因分析及缺陷评
+价方法[J]．高电压技术，2012，38(11)：3093-3100． 
+ZHANG Fuzeng，SONG Lei，LI Ruihai，et al．Evaluation method of  defect and fracture reason for composite insulator[J]．High Voltage  Engineering，2012，38(11)：3093-3100(in Chinese)． 
+[25] WANG Jianguo，XIAO Xiong，FAN Yadong，et al．Interface defect 
+detection for composite insulators based on infrared thermography  axial temperature method[J]．Infrared Physics & Technology，2018， 93：232-239． 
+[26] 黎一杉．复合绝缘子芯棒-护套界面耐老化性能研究[D]．北京：
+ 
+   
+清华大学，2018． 
+在线出版日期：2022-06-29。 
+收稿日期：2021-12-27。  作者简介： 
+403 
+孟祥龙(1989)，男，工程师，专业方向为输
+电线路运行维护，E-mail：309355992@qq.com；
+尚瑞琦(1998)，女，硕士研究生，主要从事高电压技术和复合绝缘材料老化研究，E-mail：  
+孟祥龙 
+1063586735@qq.com； 
+樊浩楠(1996)，男，硕士，工程师，主要从事高电压技术和复合绝缘材料老化研究，E-mail： 15122321435@163.com； 
+王黎明(1963)，男，教授，博士生导师，主要从事高电压外绝缘和电工新技术研究等， E-mail：wanglm@sz.tsinghua.edu.cn； 
+尹芳辉(1983)，男，通信作者，助理教授，博士生导师，主要从事高电压与外绝缘技术研究
+等，E-mail：AndyYinEE@gmail.com。 
+ 
+（编辑  李健一） 
+

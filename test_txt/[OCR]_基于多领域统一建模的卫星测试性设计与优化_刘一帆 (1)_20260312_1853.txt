@@ -1,0 +1,607 @@
+2026-03-12 18:53:28
+
+≦ 1 ≧
+第 46 卷第 8 期  2025 年 8 月
+·青锋论坛·
+宇 航 学 报 Journal of Astronautics
+Vol.46 August
+基于多领域统一建模的卫星测试性设计与优化
+1，2， 叶
+1， 孙光辉
+1， 于虹龙
+1，3， 张
+4
+刘一帆
+东
+犇
+（1.  哈尔滨工业大学航天学院， 哈尔滨 150001； 2.  北京空间飞行器总体设计部， 北京 100094；  3.  航空工业哈尔滨飞机工业集团有限公司， 哈尔滨 150066； 4.  航天科工火箭技术有限公司， 武汉 430040）
+摘
+No.8 2025
+要： 针对卫星测试性设计与验证中传统实物测试存在的局限性，即部分关键特性无法验证且故障检测隔
+离成本高昂的问题，提出一种基于多领域统一建模的卫星数字化测试性设计与优化方法。首先研究多信号流图模型理论，分析多领域统一建模语言的测试性建模能力，构建测试性参数与测试节点等模型元素，实现系统功能与测试性模型的无歧义传递；其次，依据系统测试性模型中组件连接关系，推导故障与测试的相关性并生成矩阵，采用静态分析方法识别系统缺陷；最后，通过测点优选实现故障检测与隔离，并利用启发式搜索AO*算法优化测试序列，有效降低测试成本。以卫星典型供电设备为例验证表明，该方法显著提升了测试性设计与验证的效率和准确性。
+关键词： 测试性建模与分析； 多领域统一建模； 测试序列优化； 多信号流图模型
+中图分类号： V45. 5； TG156   文献标识码： A   文章编号： 1000-1328（2025）08-1709-10  DOI： 10. 3873/j. issn. 1000-1328. 2025. 08. 020
+Testability Design and Optimization of Satellite Based on Unified 
+Multidisciplinary Modeling
+LIU Yifan1，2， YE Dong1， SUN Guanghui1， YU Honglong1，3， ZHANG Ben4
+（1.  School of Astronautics， Harbin Institute of Technology， Harbin 150001， China； 2.  Beijing Institute of Spacecraft System  Engineering， Beijing 100094， China； 3.  AVIC Harbin Aircraft Industry Group Co. ， Ltd， Harbin 150066， China； 
+4.  CASIC Rocket Tech， Wuhan 430040， China）
+Abstract: Satellite systems， as complex engineering entities that span extensive domains and demand stringent  precision， are currently constrained by traditional physical testing methods in testability design and verification， where  critical system characteristics often remain unverifiable and fault detection/isolation processes incur prohibitively high  costs.  To overcome these limitations， a systematic methodology for digital testability design and optimization based on  unified multidisciplinary modeling is developed.  First， multi-signal flow graph theory is investigated to analyze the  testability modeling capabilities of unified modeling languages， enabling testability parameters and test nodes to be  systematically integrated for unambiguous mapping between system functional models and testability models.  Second，  component interconnections within the testability model are analyzed to derive fault-test correlations， from which  correlation matrices are generated， while static analysis techniques are employed to identify system vulnerabilities.  Third，  optimal test point selection is implemented for efficient fault detection and isolation， and the AO* heuristic algorithm is  applied to optimize test sequences， thereby minimizing testing costs.  Experimental validation using representative satellite  power supply equipment demonstrates that this model-driven framework significantly enhances testing efficiency and  accuracy while reducing implementation costs， providing a systematic solution for testability engineering in complex  satellite systems.
+Key words: Testability modeling and analysis； Unified multidisciplinary modeling； Diagnostic strategy optimization；  Multi-signal flow model
+收稿日期：2025-05-13；  修回日期：2025-06-21
+基金项目：国家自然科学基金（62203145）；国家重点研发计划（2021YFC2202900）；黑龙江省自然科学基金（YQ2024F010）；中国博士后科学基金资助项目（2022M710948）
+
+≦ 2 ≧
+1710 0　引 言
+宇航学报
+第 46 卷
+优的测试序列。本文所提方法降低了测试性建模周期与测试成本，为复杂卫星系统提供了一套可扩展
+为了提高复杂卫星的故障检测与隔离能力，面向系统级设计与测试验证需求，开展测试性设计与优化工作［1］，从而提高卫星故障诊断的有效性、可信性。目前装备的测试性设计工作［2］主要分为测试性建模与诊断策略优化两大方向［3］。经过长时间的发展，研究人员们取得了一系列的成就。在测试性建模方面，提出了结构模型，逻辑模型与多信号流图模型［4］等诸多成熟的理论。然而，现有建模方法仍存在显著局限性：传统结构模型与逻辑模型难以表征多领域耦合效应和动态故障传播特性，多信号流图模型对跨领域协同建模支持不足，且缺乏与系统功能模型的双向交互能力。在诊断策略优化方面， Johnson［5］提出了基于信息的启发式搜索方法，但该方法仅在简单模型的策略优化问题中表现良好； Bertsekas 等［6］提出利用动态规划方法进行诊断策略优化，这种方法得到的结果是最优的，但需要遍历诊断树，使得计算十分复杂。Pattipati 等［7］利用 Huffman 编码，提出了AO*算法；Tu 等［8］基于Rollout 方法［9］引入启发式函数，同时实现了降低计算难度与提高优化的效果；赵力等［10］针对测试不确定条件下的诊断策略优化问题，提出了多策略融合改进的鲸鱼优化算法，得到了更好的优化性能和更快的计算能力，但是测试序列优化问题和搜索最小完备测试序列问题不完全等同，群智能算法得到的测试序列和诊断策略存在区别，其应用具有局限性。
+目前由于航天器系统组成较为复杂，涉及多个领域的知识协同，传统建模方法的精确性与效率已经无法满足测试性建模要求。本文采用基于模型的测试性设计方法与传统测试性建模相比，具有建模过程自动化，可实现耦合关系的精准表达以及可追溯性、问题早期发现、建模高效等优势，更适用于此类复杂、动态变化的系统。本文基于多信号流图模型理论，创新性提出基于Modelica 语言［11］的卫星多领域统一测试性建模方法，通过添加测试节点与测试参数构建了功能模型与测试性参数的双向映射机制；然后，利用Warshall算法［12］自动生成故障与测试之间相关矩阵，并基于此矩阵进行自动化地进行静态分析，识别测试冗余与故障盲区，提升缺陷诊断效率；最后，研究了权值优选方法与一种进一步优化测试序列的启发式搜索方法AO*算法，获得了全局最
+的基于模型的测试性设计理论框架与工具链。 1　测试性建模
+1. 1　多信号流图模型
+测试性建模是后续的测试性分析与诊断策略优化的基础。当前常规的测试性建模方法多基于系统结构模型，可能存在系统模型组件连接不一致或重复建模的问题，建模效率低下。美国康涅狄格大学科研团队提出的多信号流图模型在系统结构模型的基础上，分析了系统相关性模型和信息流模型，弥补了传统模型无法分析功能故障以及易结构失真的缺点，综合了几大建模方法的优点，得到了科研人员的广泛应用［13］。
+该模型基于真实系统建造，其节点与真实系统的功能模块具有对应关系，并利用有向图表示各模块之间的连接关系与故障的传播方向。多信号流图模型通过赋予模块单元模型信号，将故障和测试关联起来，以故障、信号和测试3种元素综合分析系
+统测试性，优化诊断策略。 1. 2　系统功能模型
+对于卫星等大型复杂系统，由于其功能模块涉及多领域的知识，往往需要跨领域进行建模。而 Modelica 语言是一种专业的多领域统一建模语言，支持文本、图形等多种建模方式，覆盖基本模块、控制、电子、机械等多个领域，适用于跨学科建模任务。
+Modelica［14］主要有两种建模方式：文本建模与图形建模。对于较简单的系统，即内部机理明确的对象，文本建模可以部分描述对象的物理规律，利用系统中的方程部分构造组件模型；而对于内部机理复杂的系统，利用文本建模过于困难，此时通常采用图形建模的方法，通过拖拽所需元素构造复杂的功能模型，可以大大提高建模效率。
+本文以卫星测试过程中的典型供电设备为例，根据设备功能将其划分为以下若干功能模块，研究测试性建模方法，如图1所示。
+基于Modelica 语言自下而上开展系统建模，由功能子板到母板，实现太阳电池阵模拟器（Solar  array simulator，SAS）供电、状态监视、直流输出、信号传递等功能，如图2所示。例如脉冲控制子板，功能模型支持控制信号与电压信号转化，同时测量子
+
+≦ 3 ≧
+第 8 期太阳电池阵模拟器直流稳压电源
+刘一帆等：基于多领域统一建模的卫星测试性设计与优化
+卫星/卫星等效器
+功率输出功率输出
+电源模块
+功率输出数据传输控制信号
+数据传输控制信号
+有线指令状态量
+脱落插头
+有线指令状态量有线台适配器
+配电功能子板
+控制功能子板
+测量功能子板
+模拟量模拟量脱落分离子板
+控制信号状态量模拟量采集控制设备
+图1　设备功能模块划分示意图
+Fig. 1　Schematic diagram of the division of functional 
+modules of the cable station
+状态测量
+电源切换
+5V
+AC
+SL 30V
+3.3V 12V
+DC28V
+接地
+SAS 供电
+脉冲
+开关信号
+模拟量磁保持
+脉冲控制
+卫星等效器
+配电子板！分离控制
+图2　设备功能模型 Fig. 2　Equipment function model
+板实现实时状态量监测，如图3所示。 1. 3　系统测试性模型
+为基于统一数据源构建系统测试性建模与功能模型，将设备功能模型作为系统测试性建模的基本框架。在此基础上，功能模块划分时预留测试性接口，确定测试节点位置，添加测试节点（用TP表示）、
+各功能模块连接关系等模型元素，如图4所示。分别在设备模型的功能组件单元和测试节点上添加测试性相关信息，包括模块单元属性、测试代价、功能故障与完全故障概率以及组件单元关联信号。添加测试性相关信息后，基于Modelica 语言
+AC2
+信号电压监测/V
+35 30
+mm
+25 20 15 10 5 0 −5
+0
+0.2
+脉冲控制引脚输出信号状态测量信号
+m
+myy
+0.4
+0.6
+仿真时间t/s
+0.8
+y
+1711
+1.0
+图3　脉冲控制子板输出状态量监测 Fig. 3　Pulse control daughter board output status 
+volume monitoring
+TP
+TP
+电源切换
+Tp
+AC
+30 3.3 12V
+DC28V SAS供电
+TP
+信号
+TP
+TP
+开关信号
+状态测量
+模拟量磁保持
+脉冲控制
+配电子板
+工分离控制
+TP TP TP TP
+卫星等效器
+TP
+TP
+TP
+图4　测试建模基本框图
+Fig. 4　Basic block diagram for test modeling
+生成系统对应的文本模型与图形模型。根据建模理论，此时若有组件发生故障，则故障信息可通过搭建好的通路传递到测试节点上，被其中所含的测试信号所检测到，即满足故障传播路径可被观测的建模原则。
+根据多信号流图模型理论，基于模型的连接关系信息自动生成系统多信号流图测试性模型，表达组件间测试信号的流向，如图5 所示。根据多信号流图模型理论基于功能模型完成系统的测试性模型转换，模型无歧义地表明了故障源和测试点的相关性，为后续的测试性分析打下了基础。
+在建模效率方面，与传统测试性建模方法相比，本文采用的基于Modelica 语言生成测试性模型的方法属于多领域统一建模，且参数自动统一更新，整体的建模时间减少了40%，模型迭代周期缩减了 50%，极大地提升了建模效率。
+
+≦ 4 ≧
+1712
+TP13
+信号切换
+分离控制
+TP11
+TP8
+脉冲发生器
+脉冲控制状态测试 TP4
+信号源1
+切换开关 TP3
+TP14
+磁保持控制模拟量测量
+TP5
+交流模块
+AC电源SAS系统
+配电模块
+TP7
+TP9
+TP2
+图5　系统测试性模型的有向图
+TP1
+卫星测试1 TP6
+Fig. 5　Directed graph of system testability model
+2　测试性分析 2. 1　相关性矩阵
+宇航学报 TP12
+建模工作完成后，为分析系统测试性设计方案的合理性，需对系统进行测试性分析。本节根据模型的有向图获取系统组件的一阶因果关系，再根据可达性算法计算系统模型的全局相关性。由此根
+据组件属性获取系统模型的故障-测试相关性，生成故障与测试之间的相关性矩阵，并基于这些矩阵
+信息对测试设计进行静态分析。 1）邻接矩阵
+邻接矩阵可以反映系统中相邻组件间的连接关系。若两个组件模块相邻，则矩阵中的对应元素
+为1，若不相邻，则矩阵中对应元素为0。 2）可达矩阵
+邻接矩阵仅仅包含了相邻组件模块的信息传递关系，无法判断两个不相邻的组件间是否存在连通性。基于邻接矩阵，利用Warshall 算法［15］构造系统的可达矩阵，其流程图如图6所示。
+若可达矩阵中的某一元素为1，则代表这两个组件或节点之间是连通的，由此反映非相邻组件的
+相关性。
+3）故障-测试相关矩阵
+由前述分析可知，故障与测试节点之间是存在传递通路的，即它们之间是可达的。一个测试节点中可能包含很多测试信号，故障源与这些测试都具有相关性。若以系统可达性矩阵为输入，将故障所能达到的测试节点中所含的全部测试信号展开，即可得到系统完全故障矩阵。若矩阵中某一元素为1，代表此测试信号可以检测到此模块是否完全故障。
+在完全故障矩阵的基础上，若功能信号与测试信号存在交集，代表功能故障与测试信号相关。由
+否
+开始
+模型邻接矩阵A(G) 邻接矩阵元素A( j, i)=1
+是
+取矩阵元素A(i, k)和A( j, k)
+1≤k≤n 可达矩阵元素
+P( j, k)=A(i, k)&&( j, k) 模型的可达矩阵P(G)
+结束
+图6　可达矩阵流程示意图 Fig. 6　Reachability matrix flow diagram
+第 46 卷
+此可以生成功能故障矩阵，矩阵中元素为1，代表信号能检查到组件的功能故障。
+以卫星供电设备为例，将系统完全故障矩阵和系统功能故障矩阵结合，可以生成故障-测试相关矩阵D。该矩阵反映了故障与测试的相关性，即表述了测试信号是否能检测到模块的完全故障与功能故障，可用于后续的测试性分析与测试序列优化。其中，左侧初始列代表故障源模块信号的功能故障和完全故障，具体信号的背景信息如表1描述所示。
+表1　典型设备信号
+模块名称交流电源
+电源子板 SAS供电模块测量子板
+控制子板配电子板分离子板
+等效器负载控制信号
+Table 1　Typical device signals 功能描述
+信号
+模拟市电给设备供电
+将交流电源转换为各功能子板所需的
+直流电源
+模拟太阳能板供电
+状态量监测模拟量监测脉冲控制磁保持控制
+控制负载加电状态控制设备与负载的
+连接线
+模拟卫星等效器
+负载状态
+开关和脉冲信号
+s1 s2，s3，s10，s11 s6 s4 s5 s9 s8 s15 s12
+s7，s13 s14
+故障率 0. 18 0. 02/0. 002/ 0. 12/0. 003 0. 002 0. 018 0. 015 0. 002 0. 06 0. 002 0. 002
+0. 003/0. 018 0. 006
+
+≦ 5 ≧
+第 8 期
+2. 2　测试性参数
+刘一帆等：基于多领域统一建模的卫星测试性设计与优化
+故障隔离的模糊度。
+随着测试性设计理论的规范化，在不同的设计
+阶段，定义不同的测试性参数描述系统状态检测和故障诊断能力，反映系统的测试性设计性能。其中最为重要的两个参数为故障检测率（Fault detection  rate，FDR）和故障隔离率（Fault isolation rate，FIR），如图7所示。
+测试性参数
+自身特征
+物理特性
+使用特性
+故障
+故障检测能力
+检测时间
+检测有效性
+能力特征
+故障隔离能力
+故障
+检测率
+故障隔离时间
+隔离有效性
+图7　部分测试性参数
+Fig. 7　Selected testability parameters
+故障隔离率
+故障检测率的定义为在规定时间、规定的测试方法的情况下，被测试单元的被检测到的故障数与其发生的故障总数的比值。表示为
+PFDR = ND NT
+× 100%
+（1）
+式中：NT 为故障总数，即时间T 内发生的故障数；ND 为被检测到的故障数。
+用于系统或设备的测试性分析和预计的数学
+模型为
+λ × 100% = ∑λDi PFDR = λD
+∑λi
+× 100%
+（2）
+式中：λD 为被检测到的故障模式的总故障概率；λ 为系统所有故障的总故障率；λi 为第i 个故障模式的故障率，λDi 为被检测到的第i 个故障模式的故障率。
+故障隔离率的定义为规定时间和测试方法隔离到不大于规定的可更换单元数的故障数与检测到的故障数的比值。表示为
+PFIR = NL ND
+× 100%
+（3）
+式中：NL为隔离到不大于L个可更换单元的故障数； ND 为被检测到的故障数；L 为可更换单元数，又称
+其分析与预计数学模型为
+× 100% = ∑λLi PFIR = λL
+λD
+λD
+× 100%
+1713（4）
+式中：λD 为被检测到的故障模式的总故障概率；λL 为可隔离到不大于L 个可更换单元的故障模式的总故障率；λLi 为被隔离的故障中第i 个故障模式的故障率。
+2. 3　静态分析
+基于故障-测试相关矩阵可对系统进行静态分析，了解测试性设计工作中存在的缺陷，主要包括以下3类。
+1）故障模糊组：指测试信号与多个模块的相关性相同，无法判断出到底是系统中的哪一模块发生
+故障。
+2）未检测故障：某些组件无法被测试信号检测到故障。
+3）冗余测试：多个测试信号同时检测到了同一故障，造成测试代价的提高，或有一个测试信号无
+法检测故障，引起资源的浪费。
+对于故障-测试相关矩阵而言，其与静态分析的关系如图8所示。
+列向量相同全列为0
+相关矩阵
+全行为0 行向量相同
+是
+是是是
+冗余测试未检测故障模糊组
+图8　静态分析与相关矩阵的关系 Fig. 8　Relationship between static analysis and 
+correlation matrices
+分析卫星供电设备的故障-测试相关矩阵D，可以得到该系统存在7 个模糊组，不存在冗余测试和无法检测到的故障，验证了静态分析方法的有效
+性。根据分析算法的数据，简化相关矩阵，或对测试性模型进行相应的处理，弥补测试性设计方案的缺陷，使测试集为完备测试集，测试序列的诊断结果可以满足测试性指标。
+
+≦ 6 ≧
+1714
+3　测试序列优化方法
+宇航学报
+第 46 卷
+取测试的代价和该测试在整个序列中被应用概率的乘积，再对序列中所有测试预期代价求和所得。
+测试性设计的目的是以最小的测试代价实现对系统故障的检测与隔离［16］。故本节基于测试性模型与相关性矩阵等信息，研究测试节点优选方法。在此基础上，应用启发式搜索方法AO*算法解决测试序列的最优化问题。
+以简化后的相关矩阵为输入，明确系统的故障状态，即相关矩阵中不存在模糊组，使故障检测和隔离方法能将系统故障状态隔离并生成对应的测试序列。根据多信号流图模型理论，在进行诊断策略分析时，需作出一定的假设。
+1）单故障假设：系统处于故障状态时，认为只有一个故障模式发生故障，即使同时存在多个故
+障，实际诊断时采用解耦逐一检测隔离策略。 2）测试独立假设：系统进行故障检测和隔离时，测试之间应互不干扰，且每项测试都有其对应
+的测试代价。
+3）故障状态恒定假设：系统故障状态在检测和隔离的时间内不会发生变化，且其信息能被组件单
+元关联的测试检测到。
+基于系统模型的测试性信息，假设系统共有m
+个故障状态和n项测试，可将测试序列问题描述为 1）系统状态有限集S = {s0，s1，s2，⋯，sm}。其中包含m + 1 个系统状态，s0 代表系统的无故障状态，
+si ∈{s1，s2，⋯，sm}代表系统的不同故障状态。 2）与系统状态相关的系统状态概率集P ={p0，p1，p2，⋯，pm}。其中pi ∈{p0，p1，p2，⋯，pm}表示系统状态si的先验概率，由于单故障假设，系统故障状态概率之和∑
+m
+pi = 1。 i = 0
+3）系统可用测试集T = {t1，t2，⋯，tn}。
+4）系统测试集中测试对应的测试代价集（以时间、人力需求或其他经济因素衡量的测试代价向量）C = {c1，c2，⋯，cn}。当测试ti 被选用分割系统故障状态模型集时产生ci的测试代价。
+5）系统的相关性矩阵D = [dij]。如果dij = 1，表示测试tj能检测到系统故障状态si，反之dij = 0。在测试序列问题中，其解决方案根据已选用的
+测试以及当前故障隔离的结果决定下一步测试；由此，系统模糊集的未知状态被确定，且预期的测试代价最小。测试序列的预期代价是根据每个被选
+因此，若系统相关矩阵中不存在相同的行，则系统故障状态可被隔离。最优测试序列即对应最小预期测试代价时的序列，即：
+min{ } Pi
+m ■ | Pi |
+i = 0J =∑ ∑ ■
+cPi[ ]j ■
+m
+i = 0
+■
+■
+j = 1
+■ ■ ■ ■ ■
+p(si)
+（5）
+式中：Pi 代表用于隔离当前系统故障状态si 的测试序列；| Pi |表示测试序列的长度；cPi[ ]j 表示测试序列 Pi中的第j个测试的代价。
+3. 1　基于故障隔离权值的测点优选方法
+综合考虑单元故障概率以及测试代价等影响因素，分析相关矩阵D = [dij]
+m × n，定义第j 个测试的
+故障检测权值（表示相关矩阵中第j 列提供的有用信息的相对度量）和故障隔离权值（表示相关矩阵中第j列提供的有用信息的相对度量）分别为
+WFDj = 1 cj∑ n
+λidij i = 1
+cj(∑ λidij)(∑ WFIj = 1
+λi(
+n
+n
+i = 1
+i = 1
+1 - dij ))
+（6）（7）
+其中，λi表示第i个单元的故障率；cj代表测试tj的综合测试代价；dij为相关矩阵中的元素。
+基于故障检测权值与故障隔离权值，分析系统相关矩阵，即可实现测点优选，包括故障检测［17］的测试序列优化与故障隔离［18］的测试序列优化两部分。
+1）故障检测
+故障检测是指系统的任一模块发生故障时，都可以被及时检测与反映。故障检测的测试序列优化目的是寻找一组测试序列，使得系统以最小的测试代价实现对状态的监测。该方法流程如图9 所示。
+2）故障隔离
+故障隔离是指在检测到系统发生故障后，用一组测试快速确定系统中哪一模块发生故障，并及时将其隔离，以免影响到正常模块的工作。故障隔离测试序列优化的目的是用最小的测试代价对系统进行快速准确的故障隔离。该方法流程如图10 所示。
+
+≦ 7 ≧
+第 8 期
+是
+开始
+刘一帆等：基于多领域统一建模的卫星测试性设计与优化
+t3，t4，t5
+读取相关矩阵D[m][n] 初始化故障检测权值
+数组WFDj
+计算相关矩阵中每个测试的
+故障检测权值WFDj
+]
+T，其相关矩阵为
+■ ■ ■ ■ ■ ■
+A =
+■■■ ■ ■ ■ ■ ■
+0 0 1 1 1
+1 0 0 1 1
+0 1 0 0 1
+0 1 1 0 1
+1 0 1 0 0
+■ ■ ■ ■ ■ ■ ■■■ ■ ■ ■ ■ ■
+1715（8）
+计算所有测试的故障隔离权值，先选取t1 分割相关矩阵，获得[ s1，s2]和[ s3，s4，s5]两个模糊集；再选
+选出故障检测权值最大的测试并输出该测试tj
+是
+所有系统故障都检测到？
+否
+用检测权值最大的测试分割相关矩阵，生成子矩阵
+计算子矩阵中各测试的故障检测权值WFDj
+结束
+图9　故障检测流程图 Fig. 9　Fault detection flowchart
+开始
+读取相关矩阵D[m][n] 初始化故障隔离权值
+数组WFIj
+计算相关矩阵中每个测试的
+故障隔离权值WFIj
+选出故障隔离权值最大的测试并输出该测试tj
+用隔离权值最大的测试分割相关矩阵，生成左右子矩阵
+左右子集的相关矩阵
+能否继续隔离
+否
+结束
+图10　故障隔离流程图 Fig. 10　Fault isolation flowchart
+3）案例分析
+以卫星实际案例来证明测点优选方法的合理
+性，设该系统有5 个故障状态S = [ s1，s2，s3，s4，s5]
+T，
+对应的单元故障概率为P = [0. 01，0. 02，0. 10， 
+T，共有5 个能够使用的测试T = [t1，t2，  0. 05，0. 12
+]
+择t5 分别对两个模糊集进行分割，此时模糊集[ s1，s2]完成故障隔离，而模糊集[ s3，s4，s5]被分割成[ s3]和[ s4，s5]；最后选择t4分割模糊集[ s4，s5]。至此，每一故障都已被隔离，形成的故障诊断树如图11 所示。
+s1, s2, s3, s4, s5
+t1
+s1, s2 t5
+s1
+s2
+s3
+s3, s4, s5 t5
+s4, s5 t4
+s4
+图11　故障隔离诊断树
+s5
+Fig. 11　Fault isolation diagnostic tree 3. 2　AO*算法
+测点优选方法是以总测试代价（数量）最小为标准选取测试序列的，而AO*算法［19］在测点优选方法的基础上，进一步降低了总测试代价。AO*算法［20］是一种启发式搜索方法，其利用启发式函数评估测
+试，选取最优的测试向下分割模糊集生成故障诊断树，最后向上反馈测试的实际代价优化测试序列。
+1）Huffman启发式函数
+Huffman编码［21］常作为AO*算法的启发式函数，将系统状态当作输入的二进制信息，输出的编码代表生成的测试序列，测试序列长度由编码的预期长度表征。Huffman 编码方式如图12 所示，先将事件概率按大小顺序排列，将最小事件概率标记为0，次小事件概率标记为1，然后取最小和次小两个概率相加，得到新的事件概率，并去除原来概率最小
+和次小的事件。以此类推，完成每个事件的 Huffman编码。
+
+≦ 8 ≧
+1716 概率 0.70 0.12 0.10 0.05 0.02 1 0.01 0
+0.70 0.12 0.10 0.05 1 0.03 0
+0.70 0.12 0.10 1 0.08 0
+0.70 0.18 1 0.12 0
+0.70 1 0.30 0
+1.00
+图12　Huffman编码示意图
+Fig. 12　Huffman coding schematic diagram
+平均编码长度为
+宇航学报
+编码 1 00 011 0101 01001 01000
+-1∑ w*( ) si p(si)
+w*(x) = [ p(x) ]
+（9）
+si ∈x
+式中：w*(si)是故障状态si对应的Huffman编码字长； p(si) 为故障si 的先验概率；p(x)为模糊集x 的总故障概率。在此基础上，可以得到启发式函数PHEF：
+PHEF = ∑
+w′( ) x
+j = 1
+cj + [
+w*( )
+x - w′( )
+x
+]
+x + 1 （10） × cw′( )
+式中：w′(x) = [ w*(x) ]是平均编码字长w*(x)的整数部分。
+AO*算法将上式作为启发式函数自上而下选取最优测试生成故障树，而后需要向上反馈实际测试代价，才能实现诊断策略的优化，测试的实际代价
+定义如下：
+Exj = cj +
+P( ) xjp E( )
+xjp + P( )
+xjf E( )
+P( )
+xjp + P( )
+xjf
+xjf
+（11）
+式中：Exj 表示采用测试tj 分隔故障集x 的实际代价； xjp和xjf分别表示模糊集x中，测试tj能或不能检测的故障状态集合；P(xjp)， P(xjf)表示xjp 和xjf 集合的总概率；E(xjp)， E(xjf)分别表示以xjp 和xjf 作为模糊集的实际代价。
+2）算法步骤
+算法步骤如图13所示。
+基于AO*算法分析3. 1 小节的案例，生成故障诊断树如图14所示。
+由上图可以看出AO*算法的搜索方法，先利用启发式函数自上而下估计系统模糊集的测试代价，
+否
+否
+开始
+以根节点作为当前模糊集
+模糊集是否可分隔是
+计算其可用测试评估代价并优选测试
+左子节点可分
+是
+代替当前模糊集计算实际代价实际代价> 评估代价否
+选择此测试为
+右子节点可分是
+是
+最佳测试返回上一层
+当前模糊集为
+根节点是
+结束
+否
+否
+更换测试
+第 46 卷
+选取剩余模糊集
+图13　AO*算法流程图 Fig. 13　AO* algorithm flowchart
+选取估计代价最小的测试用来分隔模糊集，生成潜在的故障诊断树。再自下而上计算测试的实际代价，如果实际代价大于评估代价，则更换其他测试直到满足代价最小。AO*算法逐层向上传递模糊集实际代价并修正代价、替换测试，可以确保系统测试代价尽量小，最终可获取以t2 为第一个测试的诊断树，并生成最优测试序列t2，t4，t1，由图中故障隔离诊断树可知，故障隔离率与故障诊断率均为 100%，且测试代价与基于权值的测试优选算法对比如表2所示。
+由表2 可以明显发现AO*算法在增加了计算节点后，满足故障隔离率与故障诊断率指标的同时，期望测试代价比权值优选算法更低，得到了更优的测试序列。
+
+≦ 9 ≧
+第 8 期
+算法
+s0, s1, s3, s4 
+t3
+1.75 1.98 t2
+s0s2
+2.22 s2, s5 
+ 
+1.74 1.97
+t3
+s1
+s0s1
+刘一帆等：基于多领域统一建模的卫星测试性设计与优化
+s0, s1, s2, s3, s4, s5
+2.18 2.86 t1
+s0, s1, s2
+ 
+1.74 1.98
+t4
+s2
+t5
+1.75 1.98
+s4s5
+s3, s4, s5
+  1.32 1.63 t2
+s3
+s3s4
+s0, s1, s4
+1.32 1.56 t3
+s5
+ 
+t4
+2.18 s2, s3, s5
+ 
+1.37 1.63
+t4 s3s5
+1.32 1.81
+t5 s4
+s0, s2, s3
+t2
+1.84
+t4
+s0  s2
+1.15 s2, s3  t1 s3
+2.18 2.18
+s1, s4, s5
+1.19
+t4 s1, s4  t1 s1
+图14　AO*算法搜索示意图
+Fig. 14　AO* algorithm search schematic diagram
+表2　算法结果 Table 2　Algorithm results
+测试代价
+权值优选算法 AO*算法
+4　结 论
+2. 86 2. 18
+计算节点数量 11 73
+为进一步优化卫星测试性设计，本文主要研究了以下3方面内容：
+1）实现了基于统一数据源的卫星功能模型与测试性模型一体化构建。采用Modelica多领域统一建模语言，开发了支持测试节点可视化植入与多维
+度参数化配置的交互接口，建立了多层级的测试性参数体系与系统多信号流图测试性模型的双向映射机制，实现测试性信息在功能模型中的嵌入式表达和无歧义传递，提高了建模效率。
+2）实现了基于模型元素信息的卫星相关矩阵自动生成与测试性量化分析。在邻接矩阵基础上通过Warshall算法验证了故障模式与测试之间的可达性，对比测试信号，生成故障-测试相关矩阵，通过静态分析方法评估了测试性设计的潜在缺陷。 3）实现了基于权值优选与AO*算法的故障树生成和测试序列优化，分析知AO*算法优化得到了全局最优的测试序列，其在满足测试性指标的同时，
+总测试代价更小，证明了所提出的测试性设计与测试序列优化方法的有效性。
+该方法可从以下方面完善和改进：
+1）对故障模式和测试属性分析较粗略，可根据
+s4
+1.33 s5
+s0, s2, s4, s5 
+t5
+2.26 s1, s3 
+ 
+1717
+实际情况细化故障模式。
+2）方法基于系统功能模型高置信度的前提，可进一步研究信息不完全状态下的测试优化方法。
+参 考 文 献
+［1］石君友.  测试性设计分析与验证［M］.  北京： 国防工业出版
+社， 2011.
+［2］胡泊， 常少莉.  基于TEAMS 的测试性仿真技术与应用研究
+［J］.  计算机测量与控制， 2013， 21（6）： 1434-1436， 1462. HU Bo， CHANG Shaoli.  Research of testability simulation  technology and application based on TEAMS［J］.  Computer  Measurement & Control， 2013， 21（6）： 1434-1436， 1462.
+［3］聂新华， 肖支才， 王朕， 等.  基于相关性模型的诊断策略设
+计现状及展望［C］.  2020 中国航空工业技术装备工程协会年会论文集， 西安， 2020年11月5-6日.
+NIE Xinhua， XIAO Zhicai， WANG Zhen， et al.  Current situation  and prospect of diagnosis strategy design based on dependency  model［C］.  2020 CAITEEA Annual Conference， Xi’an， November  5-6， 2022.
+［4］陆宁云， 李洋， 姜斌， 等.  复杂系统测试性设计与故障诊断
+策略研究进展［J］.  系统工程与电子技术， 2024， 46（7）：  2359-2373.
+LU Ningyun， LI Yang， JIANG Bin， et al.  Overview of design of  testability and dot based fault diagnosis strategy for complex  systems［J］.  Systems Engineering and Electronics， 2024， 46（7）：  2359-2373.
+［5］JOHNSON R A.  An information theory approach to diagnosis
+［J］.  IRE Transactions on Reliability and Quality Control， 2009，  9（1）： 35.
+［6］BERTSEKAS D P.  Dynamic programming： Deterministic and 
+stochastic models［M］.  Upper Saddle River： Prentice Hall， 1987.［7］PATTIPATI K R， ALEXANDRIDIS M G.  Application of heuristic 
+
+≦ 10 ≧
+1718
+宇航学报
+search and information theory to sequential fault diagnosis［J］.   IEEE Transactions on Systems， Man， and Cybernetics， 1990， 
+20（4）： 872-887.
+［8］TU F， PATTIPATI K R.  Rollout strategies for sequential fault 
+diagnosis［J］.  IEEE Transactions on Systems， Man， and  Cybernetics，Part A： Systems and Humans， 2003， 33（1）：  86-99.
+［9］BERTSEKAS D P， TSITSIKLIS J N， WU C.  Rollout algorithms 
+for combinatorial optimization［J］.  Journal of Heuristics， 1997，  3（3）： 245-262.
+［10］赵力， 史贤俊， 秦玉峰.  基于多策略融合改进鲸鱼算法的诊
+断策略优化方法［J］.  舰船电子工程， 2023， 43（10）： 186-193， 199.
+ZHAO Li， SHI Xianjun， QIN Yufeng.  Diagnostic strategy  optimization method based on multi-strategy fusion improved  whale algorithm［J］.  Ship Electronic Engineering， 2023， 43（10）： 186-193， 199.
+［11］滑勇之， 赵博， 沈重.  基于Modelica 的飞行器多专业统一模
+型研究［J］.  计算机仿真， 2024， 41（7）： 85-88， 262.
+HUA Yongzhi， ZHAO Bo， SHEN Zhong.  Research of multi-disciplinary unified model of aircraft based on Modelica［J］.   Computer Simulation， 2024， 41（7）： 85-88， 262.
+［12］刘远宏， 刘建敏， 冯辅周， 等.  基于Rollout 信息启发式算法
+的故障诊断策略［J］.  计算机工程， 2015， 41（8）： 291-295. LIU Yuanhong， LIU Jianmin， FENG Fuzhou， et al.  Fault  diagnostic strategy based on Rollout information heuristic algorithm［J］.  Computer Engineering， 2015， 41（8）： 291-295.
+［13］DEB S， PATTIPATI K R， RAGHAVAN V， et al.  Multi-signal 
+flow graphs： A novel approach for system testability analysis and  fault diagnosis［J］.  IEEE Aerospace and Electronic Systems  Magazine， 1995， 10（5）： 14-25.
+［14］张犇.  基于模型的卫星测试性设计与优化［D］.  哈尔滨： 哈尔
+滨工业大学， 2022.
+ZHANG Ben.  Satellite testability design and optimizaton based  on model［D］.  Harbin： Harbin Institute of Technology， 2022.
+［15］KÁSA Z.  Warshall’s algorithm： Survey and applications［J］.  
+Annales Mathematicae et Informaticae， 2021， 54： 17-31.
+［16］刘允昊.  基于多信号流模型的故障诊断技术研究［D］.  哈尔
+滨： 哈尔滨工业大学， 2020.
+LIU Yunhao.  Research on fault diagnosis technology based on 
+第 46 卷
+multi-signal flow model［D］.  Harbin： Harbin Institute of  Technology， 2020.
+［17］陈硕， 栾小丽， 刘飞.  基于动态受控主元分析模型的故障检
+测［J］.  控制工程， 2024， 31（7）： 1280-1285.
+CHEN Shuo， LUAN Xiaoli， LIU Fei.  Fault detection based on  dynamic controlled principal component analysis model［J］.  Control  Engineering of China， 2024， 31（7）： 1280-1285.
+［18］焦璐， 郭毅， 雷廷万， 等.  多信息融合大气数据系统故障隔
+离技术研究［J］.  测控技术， 2022， 41（9）： 116-120.
+JIAO Lu， GUO Yi， LEI Tingwan， et al.  Fault isolation technology  of atmospheric data system based on multi-information fusion  technique［J］.  Measurement & Control Technology， 2022， 41（9）：  116-120.
+［19］王丽丽， 林海， 包亮， 等.  基于DPSO-AO*算法系统测试序列
+优化问题研究［J］.  测控技术， 2019， 38（5）： 13-17， 22.
+WANG Lili， LIN Hai， BAO Liang， et al.  Research on system  test sequence optimization based on DPSO-AO* algorithm［J］.   Measurement & Control Technology， 2019， 38（5）： 13-17， 22.
+［20］韩露， 史贤俊， 林云， 等.  基于贝叶斯网络模型的测试序列
+优化方法［J］.  电子测量技术， 2020， 43（18）： 169-172.
+HAN Lu， SHI Xianjun， LIN Yun， et al.  Test sequence  optimization method of Bayesian network testability model［J］.   Electronic Measurement Technology， 2020， 43（18）： 169-172.
+［21］赵学良， 刘雪梅， 赵玲玲.  二元Huffman 编码性能变化趋势
+探究［J］.  中国科技信息， 2021（23）： 112-114， 13.
+ZHAO Xueliang， LIU Xuemei， ZHAO Lingling.  Research on  the changing trend of binary Huffman coding performance［J］.   China Science and Technology Information， 2021（23）： 112-
+114， 13. 作者简介：
+刘一帆（1984-），男，博士生，研究员，主要从事航天器故障诊断、基于模型的航天器系统工程、航天器综合测试等方面的研究。
+通信地址：北京市5142信箱372分箱（100094） E-mail： evenlaw7@163. com
+东（1985-），男，博士，教授，博士生导师，主要从事卫星总体叶
+设计、航天器动力学与控制等方面的研究。本文通信作者。
+通信地址：哈尔滨市南岗区西大直街92号（150001） E-mail： yed@hit. edu. cn
+
